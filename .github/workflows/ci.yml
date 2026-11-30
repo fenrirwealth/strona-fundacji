@@ -43,6 +43,9 @@ jobs:
           curl -fsS http://127.0.0.1:18080/o-fundacji > /tmp/about.html
           curl -fsS http://127.0.0.1:18080/jak-pomagamy > /tmp/how.html
           curl -fsS http://127.0.0.1:18080/kontakt > /tmp/contact.html
+          curl -fsS http://127.0.0.1:18080/dla-firm > /tmp/dla-firm.html
+          curl -fsS http://127.0.0.1:18080/pierwsza-gwiazdka > /tmp/pierwsza-gwiazdka.html
+          curl -fsS -o /dev/null http://127.0.0.1:18080/assets/generated/hero-cinematic-v1-640.avif
           curl -fsS http://127.0.0.1:18080/przejrzystosc > /tmp/transparency.html
           curl -fsS http://127.0.0.1:18080/polityka-prywatnosci > /tmp/privacy.html
           curl -fsS http://127.0.0.1:18080/robots.txt > /tmp/robots.txt
@@ -67,6 +70,10 @@ jobs:
           grep -q 'Ta pomoc miała swój blask' /tmp/swieta-2025.html
           grep -q 'FAQPage' /tmp/mikolaj.html
           grep -q 'portal.fundacjalepszydomlepszejutro.pl' /tmp/mikolaj.html
+          grep -q 'Zaświeć dla nich' /tmp/pierwsza-gwiazdka.html
+          grep -q 'FAQPage' /tmp/pierwsza-gwiazdka.html
+          grep -q 'Limity odliczenia darowizn' /tmp/dla-firm.html
+          grep -q 'hero-cinematic-v1-640.avif' /tmp/index.html
           grep -q 'O Fundacji' /tmp/about.html
           grep -q 'KRS 0000971976' /tmp/about.html
           grep -q 'Pomoc przybiera wiele form' /tmp/how.html
