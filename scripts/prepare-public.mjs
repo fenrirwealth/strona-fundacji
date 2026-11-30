@@ -38,6 +38,19 @@ if (existsSync(mediaDir)) {
   }
 }
 
+// Hero strony glownej -> responsywne AVIF/WebP (obraz LCP).
+// Te same szerokosci sa w components/Hero.tsx (srcset).
+const heroWidths = [640, 960, 1280, 1672];
+const heroSource = 'assets/generated/hero-cinematic-v1.jpg';
+if (existsSync(heroSource)) {
+  mkdirSync('public/assets/generated', { recursive: true });
+  for (const width of heroWidths) {
+    const resized = sharp(heroSource).resize({ width, withoutEnlargement: true });
+    await resized.clone().avif({ quality: 50 }).toFile(`public/assets/generated/hero-cinematic-v1-${width}.avif`);
+    await resized.clone().webp({ quality: 72 }).toFile(`public/assets/generated/hero-cinematic-v1-${width}.webp`);
+  }
+}
+
 // Sitemap z wpisami z panelu.
 const posts = getPosts();
 if (posts.length) {

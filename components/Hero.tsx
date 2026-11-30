@@ -1,23 +1,32 @@
 'use client';
 
-import Image from 'next/image';
 import { ArrowDown, ArrowUpRight } from 'lucide-react';
 import { motion } from 'framer-motion';
 import type { ReactElement } from 'react';
 
 const lines = ['Razem zmieniamy', 'jutro.'] as const;
 
+// Warianty generuje scripts/prepare-public.mjs (statyczny eksport nie optymalizuje obrazow).
+const heroWidths = [640, 960, 1280, 1672] as const;
+const heroSrcSet = (format: 'avif' | 'webp'): string =>
+  heroWidths.map(width => `/assets/generated/hero-cinematic-v1-${width}.${format} ${width}w`).join(', ');
+
 export function Hero(): ReactElement {
   return <section className="relative flex min-h-[100svh] items-center overflow-hidden px-5 pb-16 pt-28 sm:px-10 lg:px-16 xl:px-24" aria-labelledby="hero-heading">
     <div className="absolute inset-0 z-0">
-      <Image
-        src="/assets/generated/hero-cinematic-v1.jpg"
-        alt="Uśmiechnięte dziecko patrzące z nadzieją w ciepłym świetle"
-        fill
-        priority
-        sizes="100vw"
-        className="object-cover object-[64%_center] opacity-55"
-      />
+      <picture>
+        <source type="image/avif" sizes="100vw" srcSet={heroSrcSet('avif')} />
+        <source type="image/webp" sizes="100vw" srcSet={heroSrcSet('webp')} />
+        <img
+          src="/assets/generated/hero-cinematic-v1.jpg"
+          alt="Uśmiechnięte dziecko patrzące z nadzieją w ciepłym świetle"
+          width={1672}
+          height={941}
+          fetchPriority="high"
+          decoding="async"
+          className="absolute inset-0 h-full w-full object-cover object-[64%_center] opacity-55"
+        />
+      </picture>
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,8,15,.98)_2%,rgba(5,8,15,.88)_38%,rgba(5,8,15,.24)_76%,rgba(5,8,15,.64)_100%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,8,15,.18),rgba(5,8,15,.04)_52%,#05080f_100%)]" />
     </div>
