@@ -5,6 +5,7 @@ import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { getPost, getPosts } from '@/lib/news-content.mjs';
+import { seoTitle } from '@/lib/seo';
 
 // Wpisy dodane w panelu /admin. Starsze, ręcznie przygotowane relacje mają własne strony.
 export const dynamicParams = false;
@@ -16,10 +17,6 @@ export function generateStaticParams() {
 
 type Props = { params: Promise<{ slug: string }> };
 
-const BRAND = ' | Fundacja Lepszy Dom Lepsze Jutro';
-function seoTitle(title: string) {
-  return `${title}${BRAND}`.length <= 65 ? `${title}${BRAND}` : title;
-}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const post = getPost((await params).slug);

@@ -56,6 +56,8 @@ test("każda indeksowana strona ma spójny canonical, OG i podstawowe SEO", () =
     assert.match(source, /<meta name="twitter:card" content="(?:summary|summary_large_image)">/);
     assert.equal((source.match(/<h1(?:\s|>)/g) || []).length, 1, `strona ${route} powinna mieć dokładnie jeden h1`);
     assert.ok(description.length >= 50 && description.length <= 170, `opis meta ${route} ma ${description.length} znaków`);
+    const pageTitle = attr(source, /<title>([^<]+)<\/title>/, `title: ${route}`);
+    assert.ok(pageTitle.length <= 65, `title ${route} ma ${pageTitle.length} znaków — Google utnie go w wynikach`);
     assert.doesNotMatch(source, /(?:href|src)="http:\/\//);
     assert.doesNotMatch(source, /1[,.]5\s*%/);
     assert.match(sitemap, new RegExp(`<loc>${expected.replace(/[.*+?^${}()|[\]\\]/g, "\\$&")}</loc>`), `brak ${route} w sitemap`);

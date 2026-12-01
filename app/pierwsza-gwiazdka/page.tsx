@@ -17,7 +17,7 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { foundation } from '@/lib/content';
 
-const title = 'Pierwsza Gwiazdka — świąteczny wolontariat pracowniczy | Fundacja Lepszy Dom Lepsze Jutro';
+const title = 'Pierwsza Gwiazdka — wolontariat pracowniczy na Święta';
 const description =
   'Pierwsza Gwiazdka to świąteczny program wolontariatu pracowniczego. Fundacja wskazuje dzieci i rodziny w potrzebie, obejmuje akcję patronatem, a firma realizuje pomoc.';
 
