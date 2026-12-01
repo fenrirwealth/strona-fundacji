@@ -9,7 +9,7 @@ import { ChristmasCampaign } from '@/components/christmas-campaign';
 import { ChristmasSupporter } from '@/components/christmas-supporter';
 import { StoryGrid } from '@/components/StoryGrid';
 import { DonationCard } from '@/components/DonationCard';
-import CinematicBackground from '@/components/webgl/CinematicBackground';
+import CinematicBackground from '@/components/webgl/CinematicBackgroundLoader';
 
 export default function Home() {
   return <>
