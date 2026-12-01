@@ -12,6 +12,7 @@ const topicFromQuery: Record<string, Topic> = {
   wolontariat: 'wolontariat',
   'biezace-potrzeby': 'przekazanie-darow',
   'wspolpraca-firmy': 'wspolpraca-firmy',
+  'pierwsza-gwiazdka': 'wspolpraca-firmy',
   dokumenty: 'inne',
   inne: 'inne',
 };
