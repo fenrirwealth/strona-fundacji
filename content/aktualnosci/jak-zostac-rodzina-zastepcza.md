@@ -97,7 +97,7 @@ Starosta może też przyznać świadczenia dodatkowe, m.in.:
 - dofinansowanie do wypoczynku dziecka poza miejscem zamieszkania;
 - świadczenia związane z wydarzeniami losowymi.
 
-Rodzina zawodowa i prowadzący rodzinny dom dziecka otrzymują dodatkowo wynagrodzenie na podstawie umowy ze starostą. Mogą też uzyskać środki na utrzymanie lokalu mieszkalnego. Szczegółowe zasady i wysokość świadczeń w Twoim powiecie podaje organizator pieczy.
+Rodzina zawodowa i prowadzący rodzinny dom dziecka otrzymują dodatkowo wynagrodzenie na podstawie umowy ze starostą. Mogą też uzyskać środki na utrzymanie lokalu mieszkalnego. Szczegółowe zasady i wysokość świadczeń w Twoim powiecie podaje organizator pieczy. Pełne zestawienie znajdziesz w tekstach [Ile dostaje rodzina zastępcza](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) i [Rodzina zastępcza zawodowa](/aktualnosci/rodzina-zastepcza-zawodowa).
 
 ## Najczęstsze pytania
 
