@@ -1,6 +1,11 @@
 import { mkdirSync, readFileSync, readdirSync, writeFileSync } from 'node:fs';
 
 const site = 'https://fundacjalepszydomlepszejutro.pl';
+
+// Ta sama regula co w lib/seo.ts: nazwe Fundacji dopisujemy tylko, gdy tytul
+// zmiesci sie w limicie wyswietlanym przez Google. Pilnuje tego tests/seo.mjs.
+const BRAND = ' | Fundacja Lepszy Dom Lepsze Jutro';
+const seoTitle = title => `${title}${BRAND}`.length <= 65 ? `${title}${BRAND}` : title;
 const facebook = 'https://www.facebook.com/LEPSZYDOMLEPSZEJUTRO';
 const posts = [
   {
@@ -71,7 +76,7 @@ for (const post of posts) {
   mkdirSync(`aktualnosci/${post.slug}`, { recursive: true });
   const gallery = post.gallery ? `<section class="article-gallery" aria-label="Galeria zdjęć z działania">${post.gallery.map((src, i) => `<figure><img src="${src}" alt="${post.alt} — zdjęcie ${i + 1}" loading="lazy" decoding="async"></figure>`).join('')}</section>` : '';
   const json = {'@context':'https://schema.org','@type':'NewsArticle',headline:post.title,datePublished:post.iso,dateModified:'2026-09-15',image:`${site}${post.image}`,mainEntityOfPage:`${site}/aktualnosci/${post.slug}`,author:{'@type':'Organization',name:'Fundacja Lepszy Dom Lepsze Jutro'}};
-  const html = `${head({title:`${post.title} | Fundacja Lepszy Dom Lepsze Jutro`,description:post.description,url:`${site}/aktualnosci/${post.slug}`,image:post.image,type:'article',json})}${header('news')}<main id="main" class="submain"><article class="article"><nav class="breadcrumbs" aria-label="Okruszki"><a href="/">Strona główna</a><span>›</span><a href="/aktualnosci">Aktualności</a><span>›</span><strong>${post.title}</strong></nav><p class="eyebrow">${post.label} · <time datetime="${post.iso}">${post.date}</time></p><h1>${post.title}</h1><p class="intro">${post.description}</p><figure><img src="${post.image}" alt="${post.alt}" width="1363" height="936"></figure><div class="article-content">${post.body}<p class="source-note">Treść opracowana na podstawie oficjalnej publikacji Fundacji na Facebooku.</p><div class="article-nav"><a class="btn secondary" href="/aktualnosci">← Wszystkie aktualności</a><a class="btn primary" href="${post.source}" target="_blank" rel="noopener noreferrer">Oryginalny post ↗</a></div></div>${gallery}</article></main>${footer}<script src="/assets/site.js" defer></script></body></html>`;
+  const html = `${head({title:seoTitle(post.title),description:post.description,url:`${site}/aktualnosci/${post.slug}`,image:post.image,type:'article',json})}${header('news')}<main id="main" class="submain"><article class="article"><nav class="breadcrumbs" aria-label="Okruszki"><a href="/">Strona główna</a><span>›</span><a href="/aktualnosci">Aktualności</a><span>›</span><strong>${post.title}</strong></nav><p class="eyebrow">${post.label} · <time datetime="${post.iso}">${post.date}</time></p><h1>${post.title}</h1><p class="intro">${post.description}</p><figure><img src="${post.image}" alt="${post.alt}" width="1363" height="936"></figure><div class="article-content">${post.body}<p class="source-note">Treść opracowana na podstawie oficjalnej publikacji Fundacji na Facebooku.</p><div class="article-nav"><a class="btn secondary" href="/aktualnosci">← Wszystkie aktualności</a><a class="btn primary" href="${post.source}" target="_blank" rel="noopener noreferrer">Oryginalny post ↗</a></div></div>${gallery}</article></main>${footer}<script src="/assets/site.js" defer></script></body></html>`;
   writeFileSync(`aktualnosci/${post.slug}/index.html`, html);
 }
 

@@ -4,12 +4,13 @@ import Link from 'next/link';
 import { ArrowLeft } from 'lucide-react';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
+import { seoTitle } from '@/lib/seo';
 
 const title = 'Dzięki Wam 169 dzieci otrzymało wymarzone prezenty';
 const description = 'Podziękowanie dla Darczyńców, Koordynatorów i Przyjaciół Fundacji za paczki przygotowane dla 169 dzieci z 18 placówek oraz rodzin zastępczych.';
 
 export const metadata: Metadata = {
-  title: `${title} | Fundacja Lepszy Dom Lepsze Jutro`,
+  title: seoTitle(title),
   description,
   alternates: { canonical: '/aktualnosci/swieta-2025' },
   openGraph: {

@@ -1,19 +1,16 @@
 'use client';
 
-import Image from 'next/image';
 import { ArrowDown } from 'lucide-react';
+import { BackgroundPicture } from '@/components/ui/BackgroundPicture';
 
 const lines = ['Pomoc przybiera', 'wiele form.'] as const;
 export function HelpHero() {
   return <section className="relative flex min-h-[72svh] items-end overflow-hidden px-5 pb-14 pt-32 sm:px-10 sm:pb-20 lg:px-16 lg:pb-24 xl:px-24" aria-labelledby="help-heading">
     <div className="absolute inset-0" aria-hidden="true">
-      <Image
+      <BackgroundPicture
         src="/assets/generated/hero-wolontariusze-v1.webp"
-        alt=""
-        fill
         priority
-        sizes="100vw"
-        className="object-cover object-[58%_center] opacity-35"
+        className="absolute inset-0 h-full w-full object-cover object-[58%_center] opacity-35"
       />
       <div className="absolute inset-0 bg-[linear-gradient(90deg,rgba(5,8,15,.98)_0%,rgba(5,8,15,.78)_52%,rgba(5,8,15,.38)_100%)]" />
       <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,8,15,.48)_0%,rgba(5,8,15,.08)_44%,#05080f_100%)]" />

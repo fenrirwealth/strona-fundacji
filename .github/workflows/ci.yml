@@ -46,6 +46,8 @@ jobs:
           curl -fsS http://127.0.0.1:18080/dla-firm > /tmp/dla-firm.html
           curl -fsS http://127.0.0.1:18080/pierwsza-gwiazdka > /tmp/pierwsza-gwiazdka.html
           curl -fsS -o /dev/null http://127.0.0.1:18080/assets/generated/hero-cinematic-v1-640.avif
+          curl -fsS -o /dev/null http://127.0.0.1:18080/assets/generated/hero-wolontariusze-v1-640.avif
+          curl -fsS -o /dev/null http://127.0.0.1:18080/assets/generated/rodzina-cinematic-v1-640.avif
           curl -fsS http://127.0.0.1:18080/przejrzystosc > /tmp/transparency.html
           curl -fsS http://127.0.0.1:18080/polityka-prywatnosci > /tmp/privacy.html
           curl -fsS http://127.0.0.1:18080/robots.txt > /tmp/robots.txt

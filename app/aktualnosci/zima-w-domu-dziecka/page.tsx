@@ -4,14 +4,15 @@ import Link from 'next/link';
 import { ArrowLeft, ArrowUpRight } from 'lucide-react';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
+import { seoTitle } from '@/lib/seo';
 
 const title = 'Tak wyglądała tu ubiegła zima. Chcemy, żeby ta była inna.';
-const description = 'Prawdziwe zdjęcia z domu dziecka, zrobione zimą podczas naszej wizyty w placówce. Chcemy, żeby kolejną zimę dzieci spędziły w porządnych łóżkach, z szafą na własne rzeczy.';
+const description = 'Prawdziwe zdjęcia z domu dziecka, zrobione zimą podczas naszej wizyty. Chcemy, żeby kolejną zimę dzieci spędziły w porządnych łóżkach i z własną szafą.';
 const cover = '/assets/aktualnosci/zima-w-domu-dziecka-2.webp';
 const coverAlt = 'Metalowe piętrowe łóżko w domu dziecka z ramą sklejoną taśmą i pluszakami ustawionymi pod ścianą';
 
 export const metadata: Metadata = {
-  title: `${title} | Fundacja Lepszy Dom Lepsze Jutro`,
+  title: seoTitle(title),
   description,
   alternates: { canonical: '/aktualnosci/zima-w-domu-dziecka' },
   openGraph: {
