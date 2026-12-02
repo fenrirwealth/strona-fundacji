@@ -3,7 +3,7 @@ title: "Czego potrzebują domy dziecka? Lista rzeczy na cały rok"
 date: "2026-12-01T12:00:00+01:00"
 category: "Poradnik"
 filters: ["Współprace"]
-excerpt: "Lista najczęstszych potrzeb domów dziecka i rodzin zastępczych: higiena, ubrania w konkretnych rozmiarach, szkoła, rzeczy dla najmłodszych. Sprawdź też, czego nie przekazywać."
+excerpt: "Czego potrzebują domy dziecka i rodziny zastępcze: higiena, ubrania w rozmiarach, przybory szkolne, rzeczy dla maluchów. Sprawdź też, czego nie przekazywać."
 image: "/assets/aktualnosci/dzien-dziecka-2.webp"
 imageAlt: "Dary dla dzieci: gry edukacyjne, zestawy plastyczne, chusteczki i ubrania"
 draft: false

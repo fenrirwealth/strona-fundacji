@@ -3,7 +3,7 @@ title: "Rodzina zastępcza zawodowa — wynagrodzenie, warunki, umowa"
 date: "2026-12-01T16:00:00+01:00"
 category: "Poradnik"
 filters: ["Współprace"]
-excerpt: "Czym rodzina zastępcza zawodowa różni się od niezawodowej, ile wynosi wynagrodzenie w 2026 r., czym jest pogotowie rodzinne i rodzina specjalistyczna oraz jak wygląda umowa ze starostą."
+excerpt: "Rodzina zastępcza zawodowa w 2026 r.: wynagrodzenie, pogotowie rodzinne, rodzina specjalistyczna i umowa ze starostą. Czym różni się od niezawodowej."
 image: "/assets/aktualnosci/dzien-dziecka-4.webp"
 imageAlt: "Książki, gry i zabawki przekazane dzieciom"
 draft: false

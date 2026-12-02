@@ -19,7 +19,7 @@ import { foundation } from '@/lib/content';
 
 const title = 'Pierwsza Gwiazdka — wolontariat pracowniczy na Święta';
 const description =
-  'Pierwsza Gwiazdka to świąteczny program wolontariatu pracowniczego. Fundacja wskazuje dzieci i rodziny w potrzebie, obejmuje akcję patronatem, a firma realizuje pomoc.';
+  'Pierwsza Gwiazdka to świąteczny wolontariat pracowniczy. Fundacja wskazuje dzieci i rodziny w potrzebie i obejmuje akcję patronatem, a firma realizuje pomoc.';
 
 export const metadata: Metadata = {
   title,
