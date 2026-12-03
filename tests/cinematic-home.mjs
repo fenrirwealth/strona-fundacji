@@ -35,7 +35,9 @@ test('Lenis jest zsynchronizowany z GSAP i respektuje ograniczenie animacji', ()
   const smoothScroll = read('components/SmoothScroll.tsx');
   assert.match(smoothScroll, /ScrollTrigger\.update/);
   assert.match(smoothScroll, /gsap\.ticker\.add/);
-  assert.match(smoothScroll, /useReducedMotion/);
+  assert.match(smoothScroll, /prefers-reduced-motion: reduce/);
+  assert.match(smoothScroll, /import\('lenis'\)/);
+  assert.doesNotMatch(smoothScroll, /^import gsap/m);
   assert.match(smoothScroll, /pointer: fine/);
 });
 
