@@ -33,8 +33,11 @@ function addPrivacy(dir) {
       if (!html.includes('/assets/analytics-consent.js')) {
         // Baner zgody jest w HTML od pierwszego wyświetlenia (wcześniej dodawał go skrypt: LCP na telefonie +2,7 s).
         // Skrypt w <head> ukrywa go przed pierwszym malowaniem, gdy zgoda została już zapisana.
+        // Wstawiamy go zaraz po <body>: na końcu 90-KB dokumentu malował się dopiero po hydratacji (LCP 3,3 s).
+        // React 19 pomija nieoczekiwane elementy wstawione bezpośrednio w <body>.
         html = html.replace('</head>', '<link rel="stylesheet" href="/assets/analytics-consent.css">\n' + PRIVACY_EARLY + '\n</head>')
-          .replace('</body>', PRIVACY_MARKUP + '<script src="/assets/analytics-consent.js" defer></script></body>');
+          .replace(/<body([^>]*)>/, (open) => open + PRIVACY_MARKUP)
+          .replace('</body>', '<script src="/assets/analytics-consent.js" defer></script></body>');
       }
       writeFileSync(path, html);
     }

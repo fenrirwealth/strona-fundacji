@@ -179,3 +179,5 @@
 @keyframes workshop-mote { 0%,100% { opacity: 0; transform: translate3d(0,30px,0); } 35%,65% { opacity: .65; } 90% { transform: translate3d(18px,-50px,0); opacity: 0; } }
 .christmas-workshop[data-paused="true"] * { animation-play-state: paused !important; }
 @media (prefers-reduced-motion: reduce) { .christmas-workshop * { animation: none !important; } .workshop-mote { display: none; } }
+/* Szum filmowy (pełnoekranowy feTurbulence z mix-blend) jest prawie niewidoczny, a na telefonach kosztuje przemalowanie przy każdym przewinięciu. */
+@media (max-width:800px),(pointer:coarse){.cinematic-noise{display:none}}
