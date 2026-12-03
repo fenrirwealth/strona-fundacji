@@ -1,5 +1,4 @@
 'use client';
-import type { ComponentProps } from 'react';
 import { MotionScope } from '@/components/motion-scope';
 
 import { ArrowUpRight, HandHeart } from 'lucide-react';
@@ -55,6 +54,6 @@ function JoinActionCTAInner() {
   </section>;
 }
 
-export function JoinActionCTA(props: ComponentProps<typeof JoinActionCTAInner>) {
-  return <MotionScope><JoinActionCTAInner {...props} /></MotionScope>;
+export function JoinActionCTA() {
+  return <MotionScope><JoinActionCTAInner /></MotionScope>;
 }

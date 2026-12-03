@@ -1,5 +1,4 @@
 'use client';
-import type { ComponentProps } from 'react';
 import { MotionScope } from '@/components/motion-scope';
 
 import { Eye, HandHeart, HeartHandshake, type LucideIcon } from 'lucide-react';
@@ -110,6 +109,6 @@ function ValuesGridInner() {
   </section>;
 }
 
-export function ValuesGrid(props: ComponentProps<typeof ValuesGridInner>) {
-  return <MotionScope><ValuesGridInner {...props} /></MotionScope>;
+export function ValuesGrid() {
+  return <MotionScope><ValuesGridInner /></MotionScope>;
 }
