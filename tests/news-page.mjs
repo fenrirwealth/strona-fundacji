@@ -18,9 +18,10 @@ test('strona aktualności ma kompletne dane redakcyjne i SEO', () => {
   assert.match(page, /<NewsGrid items=\{newsItems\}/);
 });
 
-test('hero aktualności ma kinowe zdjęcie, natychmiastowa tresc i prawdziwy link', () => {
+test('hero aktualności rozdziela grafikę od tekstu i ma prawdziwy link', () => {
   const featured = read('components/news/NewsFeatured.tsx');
-  assert.match(featured, /min-h-\[80svh\]/);
+  assert.match(featured, /lg:grid-cols-2/);
+  assert.match(featured, /object-contain/);
   assert.doesNotMatch(featured, /staggerChildren|delayChildren|\by\s*:/);
   assert.match(featured, /Czytaj relację/);
   assert.match(featured, /<Image/);
@@ -33,9 +34,7 @@ test('filtry i magazynowa siatka są interaktywne', () => {
   assert.match(filter, /'Wszystkie', 'Akcje Szkolne', 'Święta', 'Współprace'/);
   assert.match(filter, /layoutId="active-news-filter"/);
   assert.match(filter, /aria-pressed=\{isActive\}/);
-  assert.match(grid, /md:grid-cols-12/);
-  assert.match(grid, /md:col-span-7 lg:col-span-8/);
-  assert.match(grid, /md:col-span-5 lg:col-span-4/);
+  assert.match(grid, /md:grid-cols-2 xl:grid-cols-3/);
   assert.match(grid, /useNewsFilter\(\)/);
   assert.doesNotMatch(grid, /AnimatePresence|\bexit=/);
 });
@@ -43,11 +42,11 @@ test('filtry i magazynowa siatka są interaktywne', () => {
 test('karta ma efekt obrazu bez zasłaniającego treść wskaźnika', () => {
   const card = read('components/news/NewsCard.tsx');
   assert.match(card, /group-hover:scale-105/);
-  assert.match(card, /group-hover:brightness-\[\.82\]/);
+  assert.match(card, /object-contain/);
   assert.doesNotMatch(card, /ScrollTrigger|yPercent/);
   assert.doesNotMatch(card, />Odkryj /);
   assert.doesNotMatch(card, /useSpring/);
-  assert.match(card, /Czytaj relację/);
+  assert.match(card, /Czytaj więcej/);
   assert.match(card, /<Link href=\{item\.href\}/);
 });
 

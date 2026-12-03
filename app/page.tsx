@@ -6,6 +6,7 @@ import { IndependenceDay } from '@/components/independence-day';
 import { Hero } from '@/components/Hero';
 import { ChristmasWorkshop } from '@/components/christmas-workshop';
 import { ChristmasCampaign } from '@/components/christmas-campaign';
+import { ChristmasGifts } from '@/components/christmas-gifts';
 import { ChristmasSupporter } from '@/components/christmas-supporter';
 import { StoryGrid } from '@/components/StoryGrid';
 import { DonationCard } from '@/components/DonationCard';
@@ -21,6 +22,7 @@ export default function Home() {
       <IndependenceDay />
       <Hero />
       <ChristmasCampaign />
+      <ChristmasGifts />
       <ChristmasSupporter />
       <ChristmasWorkshop />
       <StoryGrid />
