@@ -1,42 +1,26 @@
-'use client';
-
 import Image from 'next/image';
 import Link from 'next/link';
 import type { NewsItem } from './NewsGrid';
 
 export function NewsCard({ item }: { item: NewsItem }) {
   const cardContent = <>
-    <div className="absolute -inset-8 overflow-hidden">
-      <Image
-        src={item.image}
-        alt={item.imageAlt}
-        fill
-        sizes={item.size === 'narrow' ? '(min-width: 1024px) 34vw, 100vw' : '(min-width: 1024px) 70vw, 100vw'}
-        className={`${item.imageFit === 'contain' ? 'object-contain' : 'object-cover'} brightness-[.68] saturate-[.82] transition-[transform,filter] duration-700 ease-[cubic-bezier(.22,1,.36,1)] group-hover:scale-105 group-hover:brightness-[.82] group-hover:saturate-100`}
-      />
+    <div className="relative aspect-[4/3] overflow-hidden bg-[#101b2d]">
+      <Image src={item.image} alt={item.imageAlt} fill sizes="(min-width: 1280px) 33vw, (min-width: 768px) 50vw, 100vw" className="object-contain transition-transform duration-700 group-hover:scale-105" />
     </div>
-    <div className="absolute inset-0 bg-[linear-gradient(180deg,rgba(5,8,15,.08)_10%,rgba(5,8,15,.35)_48%,rgba(5,8,15,.96)_100%)]" aria-hidden="true" />
-    <div className="page-curtain-noise absolute inset-0 opacity-[.04]" aria-hidden="true" />
-
-    <div className="relative z-10 flex h-full min-h-[560px] flex-col justify-between p-6 sm:min-h-[620px] sm:p-9 lg:p-10">
-      <div className="flex items-center justify-between gap-4">
-        <span className="rounded-full border border-white/18 bg-black/20 px-4 py-2 text-[10px] font-bold uppercase tracking-[.2em] text-white/78 backdrop-blur-md">{item.category}</span>
-        <span className="text-[10px] font-semibold uppercase tracking-[.18em] text-white/56">{item.date}</span>
+    <div className="flex flex-1 flex-col p-6 sm:p-7">
+      <div className="mb-5 flex flex-wrap items-center gap-x-4 gap-y-2 text-[10px] font-bold uppercase tracking-[.12em]">
+        <span className="text-gold">{item.category}</span>
+        <span className="text-white/60">{item.date}</span>
       </div>
-      <div>
-        <span className="mb-6 block h-px w-14 bg-gold/80 transition-all duration-700 group-hover:w-24" aria-hidden="true" />
-        <h3 className="max-w-4xl text-balance font-display text-[clamp(2.5rem,5vw,5.4rem)] font-medium leading-[.92] tracking-[-.045em] text-cream">{item.title}</h3>
-        <p className="mt-6 max-w-2xl text-sm leading-7 text-white/62 sm:text-base">{item.excerpt}</p>
-        {item.href && <span className="mt-7 inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.16em] text-gold">Czytaj relację <span aria-hidden="true">↗</span></span>}
-      </div>
+      <h3 className="font-display text-2xl font-medium leading-tight tracking-[-.02em] text-cream sm:text-3xl">{item.title}</h3>
+      <p className="mb-6 mt-4 text-sm leading-7 text-white/70">{item.excerpt}</p>
+      {item.href && <span className="mt-auto inline-flex items-center gap-2 text-xs font-bold uppercase tracking-[.12em] text-gold">Czytaj więcej <span aria-hidden="true">↗</span></span>}
     </div>
   </>;
 
-  return <article
-    className="group relative h-full min-h-[560px] overflow-hidden rounded-[1.75rem] border border-white/10 bg-[#130b08] shadow-[0_32px_100px_rgba(0,0,0,.28)] backdrop-blur-md transition-colors focus-within:border-gold/50 sm:min-h-[620px]"
-  >
+  return <article className="group h-full overflow-hidden rounded-3xl border border-white/15 bg-[#101b2d]/70 transition-colors hover:border-gold/40 focus-within:border-gold">
     {item.href
-      ? <Link href={item.href} className="relative block h-full outline-none" aria-label={`Czytaj relację: ${item.title}`}>{cardContent}</Link>
-      : cardContent}
+      ? <Link href={item.href} className="flex h-full flex-col focus-visible:outline focus-visible:outline-2 focus-visible:outline-gold focus-visible:-outline-offset-2" aria-label={`Czytaj relację: ${item.title}`}>{cardContent}</Link>
+      : <div className="flex h-full flex-col">{cardContent}</div>}
   </article>;
 }

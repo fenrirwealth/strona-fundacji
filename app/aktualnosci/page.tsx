@@ -123,13 +123,13 @@ export default function NewsPage() {
     <Header variant="dark" />
     <main id="main" className="relative z-10 overflow-clip bg-night text-cream">
       <NewsFeatured news={featuredNews} />
-      <section className="relative px-5 pb-28 pt-24 sm:px-10 lg:px-16 lg:pb-40 lg:pt-36 xl:px-24" aria-labelledby="news-list-heading">
+      <section className="relative px-5 pb-24 pt-10 sm:px-10 lg:px-16 lg:pb-32 lg:pt-14 xl:px-24" aria-labelledby="news-list-heading">
         <div className="page-curtain-noise pointer-events-none absolute inset-0 opacity-[.022]" aria-hidden="true" />
         <div className="relative mx-auto max-w-content">
           <div className="mb-14 grid gap-8 border-b border-white/10 pb-12 lg:mb-20 lg:grid-cols-12 lg:items-end">
             <div className="lg:col-span-8">
               <p className="mb-5 text-xs font-bold uppercase tracking-[.25em] text-gold">Z życia Fundacji</p>
-              <h2 id="news-list-heading" className="max-w-4xl font-display text-5xl font-medium leading-[.94] tracking-[-.04em] sm:text-6xl lg:text-8xl">Historie, które warto opowiedzieć.</h2>
+              <h2 id="news-list-heading" className="max-w-4xl font-display text-4xl font-medium leading-tight tracking-[-.03em] sm:text-5xl lg:text-6xl">Historie, które warto opowiedzieć.</h2>
             </div>
             <p className="max-w-md text-base leading-8 text-white/55 lg:col-span-4 lg:justify-self-end">Dokumentujemy drogę pomocy: od pierwszego pomysłu i wspólnej mobilizacji aż po moment, w którym wsparcie trafia do ludzi.</p>
           </div>
