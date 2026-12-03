@@ -39,18 +39,15 @@ export function ContactInfo() {
       className="relative flex w-full min-w-0 max-w-full flex-col justify-center pb-10 pt-28 lg:min-h-[calc(100svh-8rem)] lg:py-20"
       aria-labelledby="contact-heading"
     >
-      <div className="mb-7 flex min-w-0 items-center gap-4">
-        <span className="h-px w-12 shrink-0 bg-amber-500" aria-hidden="true" />
-        <p className="m-0 text-[11px] font-bold uppercase tracking-[0.28em] text-amber-500">
-          Kontakt
-        </p>
-      </div>
-
       <h1
         id="contact-heading"
-        className="max-w-[11ch] font-display text-4xl font-medium leading-[0.98] tracking-[-0.04em] text-[#FFF9F0] sm:text-5xl lg:text-6xl"
+        className="font-display text-4xl font-medium leading-[0.98] tracking-[-0.04em] text-[#FFF9F0] sm:text-5xl lg:text-6xl"
       >
-        Zacznijmy działać razem.
+        <span className="mb-7 flex min-w-0 items-center gap-4 font-sans text-[11px] font-bold uppercase leading-normal tracking-[0.28em] text-amber-500">
+          <span className="h-px w-12 shrink-0 bg-amber-500" aria-hidden="true" />
+          Kontakt z Fundacją Lepszy Dom Lepsze Jutro
+        </span>
+        <span className="block max-w-[11ch]">Zacznijmy działać razem.</span>
       </h1>
 
       <p className="mt-7 max-w-xl font-sans text-base leading-8 text-neutral-400 lg:mt-8 lg:text-lg">

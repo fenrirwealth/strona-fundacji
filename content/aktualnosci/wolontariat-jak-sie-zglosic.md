@@ -1,9 +1,9 @@
 ---
-title: "Wolontariat w Warszawie. Jak zgłosić się do pomocy dzieciom?"
+title: "Wolontariat w Warszawie: pomoc dzieciom i domom dziecka. Jak się zgłosić?"
 date: "2026-11-26T20:15:00+01:00"
 category: "Wolontariat"
 filters: ["Współprace"]
-excerpt: "Szukasz wolontariatu w Warszawie? Sprawdź, jak napisać do Fundacji, określić swoją dostępność i ustalić formę pomocy dzieciom i rodzinom."
+excerpt: "Szukasz wolontariatu w Warszawie lub w domu dziecka? Sprawdź, jak napisać do Fundacji, określić swoją dostępność i ustalić formę pomocy dzieciom i rodzinom."
 image: "/assets/aktualnosci/przekazanie-darow.webp"
 imageAlt: "Przekazanie darów w ramach działań Fundacji"
 draft: false
@@ -25,7 +25,7 @@ Możesz skorzystać z takiej wiadomości:
 
 > Dzień dobry! Mieszkam w Warszawie. W przyszłym miesiącu mam dwa wolne sobotnie przedpołudnia. Lubię porządkować rzeczy i mogę pomóc przy przygotowaniu darów, jeśli jest taka potrzeba. Czy przy którejś z obecnych akcji przyda się taka pomoc? Najłatwiej odpisać mi na ten adres.
 
-## Czy wolontariat oznacza wizytę w placówce?
+## Czy wolontariat oznacza wizytę w domu dziecka?
 
 Zgłoszenie do Fundacji rozpoczyna rozmowę o aktualnych działaniach. Jeżeli interesuje Cię konkretnie praca z dziećmi, napisz o tym wprost i zapytaj o możliwość takiego zaangażowania, zasady oraz przygotowanie. Poczekaj na ustalenie zakresu, miejsca i terminu, zanim zaplanujesz wizytę.
 

@@ -7,8 +7,8 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 
 export const metadata: Metadata = {
-  title: 'O Fundacji | Lepszy Dom Lepsze Jutro',
-  description: 'Poznaj Fundację Lepszy Dom Lepsze Jutro. Wspieramy dzieci, rodziny i placówki oraz pomagamy osobom dotkniętym kryzysami i skutkami klęsk żywiołowych.',
+  title: 'O Fundacji — kim jesteśmy i komu pomagamy | Lepszy Dom Lepsze Jutro',
+  description: 'Fundacja z Warszawy (KRS 0000971976). Wspieramy dzieci, rodziny i placówki, w tym domy dziecka, oraz osoby dotknięte kryzysami i skutkami klęsk żywiołowych.',
   alternates: { canonical: '/o-fundacji' },
   openGraph: {
     type: 'website',

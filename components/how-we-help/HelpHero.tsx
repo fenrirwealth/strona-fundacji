@@ -19,23 +19,21 @@ export function HelpHero() {
     </div>
 
     <div className="relative z-10 mx-auto w-full max-w-content">
-      <p className="mb-6 flex items-center gap-4 text-[11px] font-bold uppercase tracking-[.28em] text-gold sm:text-xs">
-        <span className="h-px w-12 bg-gold" />
-        Działamy konkretnie
-      </p>
-
       <h1
         id="help-heading"
-        aria-label={lines.join(' ')}
         className="max-w-6xl font-display text-[clamp(3.7rem,9vw,8.5rem)] font-medium leading-[.84] tracking-[-.055em] text-cream"
       >
+        <span className="mb-6 flex items-center gap-4 font-sans text-[11px] font-bold uppercase leading-normal tracking-[.28em] text-gold sm:text-xs">
+          <span className="h-px w-12 shrink-0 bg-gold" aria-hidden="true" />
+          Jak pomagamy dzieciom i rodzinom
+        </span>
         {lines.map(line => <span key={line} className="block overflow-hidden pb-[.08em]">
-          <span className="block">{line}</span>
+          <span className="block">{line}{' '}</span>
         </span>)}
       </h1>
 
       <div className="mt-7 flex max-w-5xl flex-col gap-7 border-t border-white/15 pt-6 sm:flex-row sm:items-end sm:justify-between">
-        <p className="max-w-2xl text-base leading-8 text-white/70 sm:text-lg">Od wyrównywania szans edukacyjnych po spełnianie świątecznych marzeń. Reagujemy tam, gdzie jesteśmy najbardziej potrzebni.</p>
+        <p className="max-w-2xl text-base leading-8 text-white/70 sm:text-lg">Od wyprawki szkolnej po spełnianie świątecznych marzeń dzieci z domów dziecka i rodzin zastępczych. Reagujemy tam, gdzie jesteśmy najbardziej potrzebni — i podpowiadamy, jak możesz pomóc razem z nami.</p>
         <a href="#dzialania" className="group inline-flex shrink-0 items-center gap-3 text-xs font-bold uppercase tracking-[.18em] text-white/65 transition-colors hover:text-gold">
           Poznaj działania
           <span className="grid h-11 w-11 place-items-center rounded-full border border-white/20 transition duration-300 group-hover:border-gold/60 group-hover:bg-gold/10"><ArrowDown className="h-4 w-4" aria-hidden="true" /></span>

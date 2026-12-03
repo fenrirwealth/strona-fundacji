@@ -45,6 +45,6 @@ test('eksport i PageTransition traktują Jak pomagamy jako trase Next', () => {
   assert.doesNotMatch(preservedFiles[1], /jak-pomagamy\.html/);
   assert.match(read('components/transitions/PageTransition.tsx'), /'\/jak-pomagamy'/);
   const workflow = read('.github/workflows/ci.yml');
-  assert.match(workflow, /Pomoc przybiera wiele form/);
+  assert.match(workflow, /Jak pomagamy dzieciom i rodzinom/);
   assert.doesNotMatch(workflow, /Pomoc zaczyna się od konkretnej potrzeby/);
 });

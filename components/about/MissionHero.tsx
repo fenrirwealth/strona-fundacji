@@ -20,15 +20,14 @@ export function MissionHero() {
     </div>
 
     <div className="relative z-10 mx-auto w-full max-w-content">
-      <p className="mb-7 flex items-center gap-4 text-[11px] font-bold uppercase tracking-[.28em] text-gold sm:text-xs">
-        <span className="h-px w-12 bg-gold" />
-        Poznaj nas bliżej
-      </p>
-
       <h1
         id="mission-heading"
         className="max-w-[11ch] font-display text-[clamp(3.7rem,9vw,8.8rem)] font-medium leading-[.84] tracking-[-.055em] text-cream"
       >
+        <span className="mb-7 flex w-max max-w-[80vw] items-center gap-4 font-sans text-[11px] font-bold uppercase leading-normal tracking-[.28em] text-gold sm:text-xs">
+          <span className="h-px w-12 shrink-0 bg-gold" aria-hidden="true" />
+          O Fundacji Lepszy Dom Lepsze Jutro
+        </span>
         {headline.map((word, index) => <span
           key={word}
           className="mr-[.2em] inline-block"
@@ -39,7 +38,7 @@ export function MissionHero() {
 
       <div className="mt-8 flex max-w-4xl flex-col gap-8 border-t border-white/15 pt-7 sm:flex-row sm:items-end sm:justify-between">
         <div className="max-w-2xl">
-          <p className="text-base leading-8 text-white/68 sm:text-lg">Dobra pomoc zaczyna się od uważności na człowieka. Wspieramy dzieci, rodziny i placówki, reagujemy w sytuacjach kryzysowych oraz pomagamy osobom dotkniętym skutkami klęsk żywiołowych — zawsze tam, gdzie wspólne działanie może przywrócić bezpieczeństwo i nadzieję.</p>
+          <p className="text-base leading-8 text-white/68 sm:text-lg">Dobra pomoc zaczyna się od uważności na człowieka. Od 2022 roku z Warszawy wspieramy dzieci z domów dziecka i rodzin zastępczych, rodziny w trudnej sytuacji oraz placówki opiekuńczo-wychowawcze. Reagujemy w sytuacjach kryzysowych oraz pomagamy osobom dotkniętym skutkami klęsk żywiołowych — zawsze tam, gdzie wspólne działanie może przywrócić bezpieczeństwo i nadzieję.</p>
           <ul className="mt-6 flex flex-wrap gap-2" aria-label="Główne obszary pomocy">
             {areas.map(area => <li key={area} className="rounded-full border border-white/15 bg-white/[.045] px-3 py-1.5 text-[10px] font-semibold uppercase tracking-[.14em] text-white/60 backdrop-blur-md">{area}</li>)}
           </ul>
