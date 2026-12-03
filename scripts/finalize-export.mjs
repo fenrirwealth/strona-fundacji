@@ -20,6 +20,8 @@ import { rmSync, readdirSync as ls } from 'node:fs';
 for (const name of ls('out/aktualnosci')) if (name.startsWith('_brak') || name.includes('._brak')) rmSync(`out/aktualnosci/${name}`, { recursive: true, force: true });
 optimize('out');
 
+const PRIVACY_EARLY = "<script>try{var s=JSON.parse(localStorage.getItem('fundacja_privacy_v1'));if(s&&s.version===1&&(s.choice==='accepted'||s.choice==='rejected')&&s.expires>Date.now())document.documentElement.setAttribute('data-privacy-chosen','')}catch(e){}</script>";
+const PRIVACY_MARKUP = '<section id="fundacja-privacy" role="region" aria-labelledby="fundacja-privacy-title"><h2 id="fundacja-privacy-title">Twoja prywatność</h2><p>Za Twoją zgodą zliczamy odwiedziny w naszym systemie Umami, aby ulepszać stronę Fundacji. Nie używamy reklamowych cookies ani nie nagrywamy sesji. Odmowa nie ogranicza korzystania ze strony.</p><a href="/polityka-prywatnosci">Polityka prywatności</a><div class="privacy-actions"><button type="button" data-choice="rejected">Odrzuć statystyki</button><button type="button" data-choice="accepted">Zgadzam się na statystyki</button></div></section><button type="button" id="fundacja-privacy-settings" aria-controls="fundacja-privacy" aria-expanded="true">Ustawienia prywatności</button>';
 // Privacy controls on every public HTML page, including the App Router homepage.
 function addPrivacy(dir) {
   for (const entry of readdirSync(dir, { withFileTypes: true })) {
@@ -29,8 +31,10 @@ function addPrivacy(dir) {
       let html = readFileSync(path, 'utf8');
       if (!html.includes('/assets/marketing-events.js')) html=html.replace('</body>', '<script src="/assets/marketing-events.js" defer></script></body>');
       if (!html.includes('/assets/analytics-consent.js')) {
-        html = html.replace('</head>', '<link rel="stylesheet" href="/assets/analytics-consent.css">\n</head>')
-          .replace('</body>', '<script src="/assets/analytics-consent.js" defer></script></body>');
+        // Baner zgody jest w HTML od pierwszego wyświetlenia (wcześniej dodawał go skrypt: LCP na telefonie +2,7 s).
+        // Skrypt w <head> ukrywa go przed pierwszym malowaniem, gdy zgoda została już zapisana.
+        html = html.replace('</head>', '<link rel="stylesheet" href="/assets/analytics-consent.css">\n' + PRIVACY_EARLY + '\n</head>')
+          .replace('</body>', PRIVACY_MARKUP + '<script src="/assets/analytics-consent.js" defer></script></body>');
       }
       writeFileSync(path, html);
     }

@@ -1,5 +1,5 @@
 #fundacja-privacy{position:fixed;bottom:64px;left:20px;z-index:10000;box-sizing:border-box;width:min(480px,calc(100% - 40px));max-height:75dvh;overflow:auto;padding:24px;background:#fffaf1;color:#24221e;border:1px solid #ac8850;border-radius:16px;box-shadow:0 8px 40px #0003;font:15px/1.6 system-ui,sans-serif;text-align:left}
-#fundacja-privacy[hidden]{display:none!important}
+#fundacja-privacy[hidden],html[data-privacy-chosen] #fundacja-privacy{display:none!important}
 #fundacja-privacy h2{margin:0 0 8px;font:600 24px/1.2 Georgia,serif;color:#24221e}
 #fundacja-privacy p{margin:0 0 12px}
 #fundacja-privacy a{color:#655022;text-decoration:underline}
