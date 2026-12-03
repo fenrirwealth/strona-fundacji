@@ -181,3 +181,9 @@
 @media (prefers-reduced-motion: reduce) { .christmas-workshop * { animation: none !important; } .workshop-mote { display: none; } }
 /* Szum filmowy (pełnoekranowy feTurbulence z mix-blend) jest prawie niewidoczny, a na telefonach kosztuje przemalowanie przy każdym przewinięciu. */
 @media (max-width:800px),(pointer:coarse){.cinematic-noise{display:none}}
+/* Taśma partnerów: animacja CSS zamiast pętli framer-motion. Dwie identyczne grupy, więc -50% to dokładnie jedna pętla. */
+.partner-belt{animation:partners-loop var(--partners-duration,120s) linear infinite}
+.partner-window:hover .partner-belt,.partner-window:focus-within .partner-belt,.partner-window.is-paused .partner-belt{animation-play-state:paused}
+@keyframes partners-loop{to{transform:translateX(-50%)}}
+@media(prefers-reduced-motion:reduce){.partner-belt{animation:none}}
+.partner-window.is-static .partner-belt{animation:none}

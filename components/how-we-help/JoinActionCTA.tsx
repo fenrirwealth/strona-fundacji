@@ -1,9 +1,11 @@
 'use client';
+import type { ComponentProps } from 'react';
+import { MotionScope } from '@/components/motion-scope';
 
 import { ArrowUpRight, HandHeart } from 'lucide-react';
 import { motion, useReducedMotion } from 'framer-motion';
 
-export function JoinActionCTA() {
+function JoinActionCTAInner() {
   const reducedMotion = useReducedMotion();
 
   return <section className="relative overflow-hidden px-5 py-28 sm:px-10 lg:px-16 lg:py-40 xl:px-24" aria-labelledby="join-heading">
@@ -51,4 +53,8 @@ export function JoinActionCTA() {
       </div>
     </motion.div>
   </section>;
+}
+
+export function JoinActionCTA(props: ComponentProps<typeof JoinActionCTAInner>) {
+  return <MotionScope><JoinActionCTAInner {...props} /></MotionScope>;
 }

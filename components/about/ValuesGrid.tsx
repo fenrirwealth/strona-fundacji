@@ -1,4 +1,6 @@
 'use client';
+import type { ComponentProps } from 'react';
+import { MotionScope } from '@/components/motion-scope';
 
 import { Eye, HandHeart, HeartHandshake, type LucideIcon } from 'lucide-react';
 import { motion, useMotionTemplate, useMotionValue, useReducedMotion, useSpring, useTransform } from 'framer-motion';
@@ -89,7 +91,7 @@ function TiltCard({ value, index }: Readonly<{ value: Value; index: number }>) {
   </motion.article>;
 }
 
-export function ValuesGrid() {
+function ValuesGridInner() {
   return <section className="relative px-5 pb-28 pt-24 sm:px-10 lg:px-16 lg:pb-40 lg:pt-36 xl:px-24" aria-labelledby="values-heading">
     <div className="absolute inset-x-0 bottom-0 h-[38rem] bg-[radial-gradient(ellipse_at_bottom,rgba(18,61,50,.2),transparent_65%)]" aria-hidden="true" />
     <div className="relative mx-auto max-w-content">
@@ -106,4 +108,8 @@ export function ValuesGrid() {
       </div>
     </div>
   </section>;
+}
+
+export function ValuesGrid(props: ComponentProps<typeof ValuesGridInner>) {
+  return <MotionScope><ValuesGridInner {...props} /></MotionScope>;
 }

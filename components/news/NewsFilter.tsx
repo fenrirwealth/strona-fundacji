@@ -1,4 +1,6 @@
 'use client';
+import type { ComponentProps } from 'react';
+import { MotionScope } from '@/components/motion-scope';
 
 import { motion } from 'framer-motion';
 import { createContext, useContext, useMemo, useState, type ReactNode } from 'react';
@@ -12,7 +14,7 @@ export function useNewsFilter(): NewsCategory {
   return useContext(NewsFilterContext);
 }
 
-export function NewsFilter({ children }: { children: ReactNode }) {
+function NewsFilterInner({ children }: { children: ReactNode }) {
   const [activeCategory, setActiveCategory] = useState<NewsCategory>('Wszystkie');
   const contextValue = useMemo(() => activeCategory, [activeCategory]);
 
@@ -40,4 +42,8 @@ export function NewsFilter({ children }: { children: ReactNode }) {
     </div>
     {children}
   </NewsFilterContext.Provider>;
+}
+
+export function NewsFilter(props: ComponentProps<typeof NewsFilterInner>) {
+  return <MotionScope><NewsFilterInner {...props} /></MotionScope>;
 }
