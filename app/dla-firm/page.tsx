@@ -19,7 +19,7 @@ import { Partners } from '@/components/partners';
 import { foundation } from '@/lib/content';
 
 export const metadata: Metadata = {
-  title: 'Współpraca z firmami | Fundacja Lepszy Dom Lepsze Jutro',
+  title: 'Zbiórka w firmie i CSR dla dzieci | Fundacja Lepszy Dom Lepsze Jutro',
   description:
     'Darowizny, zbiórki i wolontariat pracowniczy. Zobacz, jak Twoja firma może wspierać dzieci i rodziny razem z Fundacją przez cały rok.',
   alternates: { canonical: '/dla-firm' },
@@ -93,8 +93,8 @@ export default function BusinessPage() {
           <div className="absolute inset-0 -z-10 opacity-[.055] [background-image:linear-gradient(rgba(255,255,255,.9)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,.9)_1px,transparent_1px)] [background-size:72px_72px]" />
           <div className="mx-auto grid max-w-content items-center gap-16 lg:grid-cols-[1.1fr_.9fr] lg:gap-10">
             <div>
-              <p className="mb-7 text-xs font-bold uppercase tracking-[.28em] text-gold">Współpraca z biznesem</p>
               <h1 className="max-w-4xl font-display text-[clamp(3.8rem,7.2vw,7.6rem)] font-medium leading-[.86] tracking-[-.055em]">
+                <span className="mb-7 block font-sans text-xs font-bold uppercase leading-normal tracking-[.28em] text-gold">Współpraca z firmami — zbiórki i CSR dla dzieci</span>
                 Twoja firma.<br />
                 <span className="text-gold">Realna pomoc.</span>
               </h1>

@@ -6,6 +6,15 @@ const ways = [
   { title: 'Podaruj swój czas', text: 'Napisz, w czym chcesz pomóc i kiedy możesz się zaangażować. Zakres wolontariatu ustalimy w odniesieniu do prowadzonych działań.', href: '/kontakt?temat=wolontariat#formularz', label: 'Porozmawiaj o wolontariacie' },
   { title: 'Zaangażuj firmę lub zespół', text: 'Chcesz zorganizować zbiórkę w pracy albo wesprzeć konkretną akcję? Poznaj możliwości współpracy i uzgodnij z nami jej zakres.', href: '/dla-firm', label: 'Poznaj współpracę dla firm' },
 ];
+const guides = [
+  { href: '/aktualnosci/czego-potrzebuja-domy-dziecka', title: 'Czego potrzebują domy dziecka?', text: 'Lista rzeczy na cały rok i czego nie przekazywać bez pytania.' },
+  { href: '/aktualnosci/jak-pomoc-domowi-dziecka', title: 'Jak pomóc domowi dziecka poza Świętami', text: 'Pomoc rzeczowa, finansowa, wolontariat i wsparcie firmy.' },
+  { href: '/aktualnosci/paczka-dla-domu-dziecka', title: 'Paczka dla domu dziecka', text: 'Co kupić według wieku dziecka i jak przekazać paczkę.' },
+  { href: '/aktualnosci/wolontariat-jak-sie-zglosic', title: 'Wolontariat w Warszawie', text: 'Jak zgłosić się do pomocy dzieciom i co napisać w zgłoszeniu.' },
+  { href: '/aktualnosci/jak-zostac-rodzina-zastepcza', title: 'Jak zostać rodziną zastępczą?', text: 'Warunki, etapy kwalifikacji i świadczenia.' },
+  { href: '/aktualnosci/odliczenie-darowizny-od-podatku', title: 'Odliczenie darowizny od podatku', text: 'Limity, potrzebne dokumenty i PIT/O.' },
+  { href: '/aktualnosci/jak-zorganizowac-zbiorke-w-firmie', title: 'Zbiórka w firmie dla dzieci', text: 'Jak zaplanować pomoc zespołu krok po kroku.' },
+];
 const questions = [
   { title: 'Jak przekazać darowiznę Fundacji?', answer: <>Przejdź do <Link href="/#wsparcie" className="text-gold underline underline-offset-4">sposobów wsparcia</Link>. Znajdziesz tam dane do przelewu i odnośnik do profilu Fundacji w Siepomaga. Dane rejestrowe i rachunek możesz sprawdzić również na stronie <Link href="/przejrzystosc" className="text-gold underline underline-offset-4">przejrzystości</Link>.</> },
   { title: 'Czy mogę przekazać ubrania, zabawki lub przybory szkolne?', answer: <>Najpierw <Link href="/kontakt?temat=wsparcie-materialne#formularz" className="text-gold underline underline-offset-4">zapytaj o aktualne potrzeby</Link>. Dzięki wcześniejszym ustaleniom można dopasować dary do dzieci i rodzin oraz uzgodnić miejsce i termin przekazania.</> },
@@ -23,6 +32,7 @@ export function SupportGuide() {
       <div className="mt-10 grid gap-5 md:grid-cols-2">{ways.map((way, i) => <article key={way.title} className="min-w-0 rounded-2xl border border-white/15 bg-white/[.03] p-6 sm:p-8">
         <p className="text-xs font-bold tracking-widest text-gold">0{i + 1}</p><h3 className="mt-4 font-display text-3xl text-cream">{way.title}</h3><p className="mt-4 leading-7 text-white/70">{way.text}</p><Link href={way.href} className="mt-5 inline-flex min-h-11 items-center font-semibold text-gold underline underline-offset-4">{way.label} →</Link>
       </article>)}</div>
+      <section aria-labelledby="guides-title" className="mt-14"><h2 id="guides-title" className="font-display text-4xl text-cream">Poradniki: jak pomóc dzieciom z domów dziecka i rodzin zastępczych</h2><ul className="mt-7 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">{guides.map(guide => <li key={guide.href}><Link href={guide.href} className="group block h-full rounded-2xl border border-white/15 bg-white/[.03] p-5 transition hover:border-gold/50"><span className="block font-semibold text-cream group-hover:text-gold">{guide.title} →</span><span className="mt-2 block text-sm leading-6 text-white/65">{guide.text}</span></Link></li>)}</ul></section>
       <aside className="mt-8 rounded-2xl border border-gold/30 p-6 sm:p-8"><h3 className="font-display text-3xl text-cream">Chcesz przygotować świąteczny prezent?</h3><p className="mt-4 max-w-3xl leading-7 text-white/70">Poznaj zasady wyboru listu, przygotowania i przekazania prezentu. Aktualne informacje o akcji sprawdzisz przed podjęciem zobowiązania.</p><Link href="/listy-do-swietego-mikolaja" className="mt-5 inline-flex min-h-11 items-center font-semibold text-gold underline underline-offset-4">Sprawdź akcję Listy do Świętego Mikołaja →</Link></aside>
       <div className="mt-16 max-w-4xl"><h2 className="font-display text-4xl text-cream">Pytania przed przekazaniem wsparcia</h2><div className="mt-7 divide-y divide-white/15">{questions.map(question => <details key={question.title} className="py-5"><summary className="cursor-pointer py-2 text-lg font-semibold text-cream">{question.title}</summary><p className="mt-4 leading-8 text-white/70">{question.answer}</p></details>)}</div></div>
     </div>

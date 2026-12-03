@@ -5,9 +5,9 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 
 export const metadata: Metadata = {
-  title: 'Kontakt | Fundacja Lepszy Dom Lepsze Jutro',
+  title: 'Kontakt i dane Fundacji (KRS 0000971976) | Lepszy Dom Lepsze Jutro',
   description:
-    'Skontaktuj się z Fundacją Lepszy Dom Lepsze Jutro. Napisz, zadzwoń lub odwiedź nas w Warszawie.',
+    'Kontakt z Fundacją Lepszy Dom Lepsze Jutro: tel. +48 570 747 779, ul. Złota 75A/7, Warszawa. KRS 0000971976, NIP 5273002294. Zapytaj o dary, wolontariat lub współpracę.',
   alternates: { canonical: '/kontakt' },
   openGraph: {
     type: 'website',

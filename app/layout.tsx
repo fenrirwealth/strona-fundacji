@@ -3,11 +3,11 @@ import './globals.css';
 import { ExperienceProvider } from '@/components/experience-provider';
 export const metadata: Metadata = {
   metadataBase: new URL('https://fundacjalepszydomlepszejutro.pl'),
-  title: 'Fundacja Lepszy Dom Lepsze Jutro — pomoc dzieciom i rodzinom',
-  description: 'Pomagamy dzieciom i rodzinom. Poznaj nasze akcje, przekaż darowiznę lub dołącz jako wolontariusz do Fundacji Lepszy Dom Lepsze Jutro.',
+  title: 'Fundacja Lepszy Dom Lepsze Jutro — pomoc dzieciom, Warszawa',
+  description: 'Warszawska fundacja pomocy dzieciom z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Przekaż darowiznę, dary lub zostań wolontariuszem. KRS 0000971976.',
   verification: { google: ['i4YKcpbmCKBDthyu7MHiKXgaQsJ_LpLArCfH--1wgO8', 'ElSn2mQH58A40LZyxdTRSgfgh_0AP3B5yq-ynWfyA8Q'] },
   alternates: { canonical: '/' }, robots: { index: true, follow: true, googleBot: { index: true, follow: true, 'max-image-preview': 'large' } },
-  openGraph: { type: 'website', locale: 'pl_PL', url: '/', siteName: 'Fundacja Lepszy Dom Lepsze Jutro', title: 'Fundacja Lepszy Dom Lepsze Jutro — pomoc dzieciom i rodzinom', description: 'Pomagamy dzieciom i rodzinom. Poznaj nasze akcje, przekaż darowiznę lub dołącz jako wolontariusz do Fundacji Lepszy Dom Lepsze Jutro.', images: [{ url: '/assets/generated/hero-cinematic-v1.jpg', width: 1672, height: 941, alt: 'Dziecko patrzące z nadzieją w ciepłym świetle' }] },
+  openGraph: { type: 'website', locale: 'pl_PL', url: '/', siteName: 'Fundacja Lepszy Dom Lepsze Jutro', title: 'Fundacja Lepszy Dom Lepsze Jutro — pomoc dzieciom, Warszawa', description: 'Warszawska fundacja pomocy dzieciom z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Przekaż darowiznę, dary lub zostań wolontariuszem. KRS 0000971976.', images: [{ url: '/assets/generated/hero-cinematic-v1.jpg', width: 1672, height: 941, alt: 'Dziecko patrzące z nadzieją w ciepłym świetle' }] },
   twitter: { card: 'summary_large_image' }, icons: { icon: '/assets/favicon-64.png', apple: '/assets/apple-touch-icon.png' },
 };
 export const viewport: Viewport = { themeColor: '#050a14' };

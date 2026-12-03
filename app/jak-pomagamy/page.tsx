@@ -7,16 +7,16 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 
 export const metadata: Metadata = {
-  title: 'Jak pomagamy i jak wesprzeć Fundację | Lepszy Dom Lepsze Jutro',
-  description: 'Pomoc dzieciom i rodzinom: darowizny, dary rzeczowe, wolontariat i współpraca firm. Sprawdź działania Fundacji oraz odpowiedzi na pytania darczyńców.',
+  title: 'Jak pomóc dzieciom z domów dziecka i rodzin | Lepszy Dom Lepsze Jutro',
+  description: 'Jak pomóc dzieciom z domów dziecka i rodzin zastępczych: darowizna, potrzebne rzeczy, wolontariat w Warszawie, zbiórka w firmie. Sprawdź, od czego zacząć.',
   alternates: { canonical: '/jak-pomagamy' },
   openGraph: {
     type: 'website',
     locale: 'pl_PL',
     url: '/jak-pomagamy',
     siteName: 'Fundacja Lepszy Dom Lepsze Jutro',
-    title: 'Jak pomagamy i jak wesprzeć Fundację | Lepszy Dom Lepsze Jutro',
-    description: 'Pomoc dzieciom i rodzinom: darowizny, dary rzeczowe, wolontariat i współpraca firm. Sprawdź działania Fundacji oraz odpowiedzi na pytania darczyńców.',
+    title: 'Jak pomóc dzieciom z domów dziecka i rodzin | Lepszy Dom Lepsze Jutro',
+    description: 'Jak pomóc dzieciom z domów dziecka i rodzin zastępczych: darowizna, potrzebne rzeczy, wolontariat w Warszawie, zbiórka w firmie. Sprawdź, od czego zacząć.',
     images: [{
       url: '/assets/generated/hero-wolontariusze-v1.webp',
       width: 1448,
@@ -26,8 +26,8 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Jak pomagamy i jak wesprzeć Fundację | Lepszy Dom Lepsze Jutro',
-    description: 'Pomoc dzieciom i rodzinom: darowizny, dary rzeczowe, wolontariat i współpraca firm. Sprawdź działania Fundacji oraz odpowiedzi na pytania darczyńców.',
+    title: 'Jak pomóc dzieciom z domów dziecka i rodzin | Lepszy Dom Lepsze Jutro',
+    description: 'Jak pomóc dzieciom z domów dziecka i rodzin zastępczych: darowizna, potrzebne rzeczy, wolontariat w Warszawie, zbiórka w firmie. Sprawdź, od czego zacząć.',
     images: ['/assets/generated/hero-wolontariusze-v1.webp'],
   },
 };

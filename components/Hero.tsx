@@ -20,20 +20,17 @@ export function Hero(): ReactElement {
     </div>
 
     <div className="relative z-10 mx-auto w-full max-w-content">
-      <p
-        className="mb-7 flex items-center gap-3 text-[11px] font-semibold uppercase tracking-[.26em] text-gold sm:text-xs"
-      >
-        <span className="h-px w-10 bg-gold sm:w-14" aria-hidden="true" />
-        Każdy gest ma siłę
-      </p>
-
       <h1
         id="hero-heading"
         className="max-w-6xl font-display text-[clamp(3.6rem,9.5vw,9rem)] font-medium leading-[.82] tracking-[-.055em] text-cream"
       >
+        <span className="mb-7 flex items-center gap-3 font-sans text-[11px] font-semibold uppercase leading-normal tracking-[.26em] text-gold sm:text-xs">
+          <span className="h-px w-10 shrink-0 bg-gold sm:w-14" aria-hidden="true" />
+          Fundacja pomocy dzieciom i rodzinom · Warszawa
+        </span>
         {lines.map(line => <span key={line} className="block overflow-hidden pb-[.08em]">
           <span className="block">
-            {line}
+            {line}{' '}
           </span>
         </span>)}
       </h1>
@@ -41,7 +38,7 @@ export function Hero(): ReactElement {
       <div
         className="mt-8 max-w-xl sm:mt-10"
       >
-        <p className="text-base leading-8 text-white/72 sm:text-lg">Pomagamy dzieciom i rodzinom odzyskać bezpieczeństwo, sprawczość i wiarę, że dobra przyszłość naprawdę jest możliwa.</p>
+        <p className="text-base leading-8 text-white/72 sm:text-lg">Wspieramy dzieci z domów dziecka i rodzin zastępczych oraz rodziny w kryzysie. Pomagamy im odzyskać bezpieczeństwo, sprawczość i wiarę, że dobra przyszłość naprawdę jest możliwa.</p>
         <div className="mt-9 flex flex-col gap-4 sm:flex-row">
           <a
             href="#swiateczna-zbiorka"
