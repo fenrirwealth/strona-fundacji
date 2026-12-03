@@ -26,7 +26,18 @@ test('zmiana podstrony zawsze resetuje przewijanie do początku', () => {
 test('globalny provider zachowuje Lenis i owija zawartosc w PageTransition', () => {
   const provider = read('components/experience-provider.tsx');
   assert.match(provider, /<SmoothScroll><PageTransition>\{children\}<\/PageTransition><\/SmoothScroll>/);
-  assert.match(provider, /MotionConfig reducedMotion="user"/);
+  assert.doesNotMatch(provider, /framer-motion/);
+  const scope = read('components/motion-scope.tsx');
+  assert.match(scope, /MotionConfig reducedMotion="user"/);
+  for (const file of ['components/about/ValuesGrid.tsx', 'components/news/NewsFilter.tsx', 'components/how-we-help/JoinActionCTA.tsx', 'components/magnetic-button.tsx']) {
+    assert.match(read(file), /<MotionScope>/, file);
+  }
+});
+
+test('strona glowna nie importuje framer-motion (taśma partnerow i licznik bez biblioteki)', () => {
+  for (const file of ['components/partners.tsx', 'components/motion.tsx', 'components/Hero.tsx', 'components/SmoothScroll.tsx']) {
+    assert.doesNotMatch(read(file), /framer-motion/, file);
+  }
 });
 
 test('NavLink odroznia kotwice, linki zewnetrzne i zmodyfikowane klikniecia', () => {
