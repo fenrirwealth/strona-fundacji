@@ -1,6 +1,4 @@
 import type { Metadata, Viewport } from 'next';
-import '@fontsource-variable/dm-sans';
-import '@fontsource/playfair-display/400.css';
 import './globals.css';
 import { ExperienceProvider } from '@/components/experience-provider';
 export const metadata: Metadata = {
