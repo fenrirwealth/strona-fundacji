@@ -5,7 +5,7 @@
   if (location.hostname !== 'fundacjalepszydomlepszejutro.pl' || /^\/(admin|api)(\/|$)/.test(location.pathname)) {
     if (existing) existing.remove();
     if (existingSettings) existingSettings.remove();
-    document.documentElement.removeAttribute('data-privacy-chosen');
+    if (document.documentElement) document.documentElement.removeAttribute('data-privacy-chosen');
     return;
   }
   var KEY = 'fundacja_privacy_v1', AGE = 180 * 86400000;
@@ -35,7 +35,7 @@
     settings.setAttribute('aria-expanded', String(!choice));
     document.body.appendChild(settings);
   }
-  document.documentElement.removeAttribute('data-privacy-chosen');
+  if (document.documentElement) document.documentElement.removeAttribute('data-privacy-chosen');
   function show(open) {
     panel.hidden = !open;
     settings.setAttribute('aria-expanded', String(open));
