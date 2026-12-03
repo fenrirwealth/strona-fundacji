@@ -1,7 +1,13 @@
 (function () {
   'use strict';
-  if (location.hostname !== 'fundacjalepszydomlepszejutro.pl' || document.getElementById('fundacja-privacy')) return;
-  if (/^\/(admin|api)(\/|$)/.test(location.pathname)) return;
+  // Baner jest już w HTML (scripts/finalize-export.mjs), żeby wyświetlił się od razu, a nie po załadowaniu skryptu.
+  var existing = document.getElementById('fundacja-privacy'), existingSettings = document.getElementById('fundacja-privacy-settings');
+  if (location.hostname !== 'fundacjalepszydomlepszejutro.pl' || /^\/(admin|api)(\/|$)/.test(location.pathname)) {
+    if (existing) existing.remove();
+    if (existingSettings) existingSettings.remove();
+    document.documentElement.removeAttribute('data-privacy-chosen');
+    return;
+  }
   var KEY = 'fundacja_privacy_v1', AGE = 180 * 86400000;
   var choice = null, lastPath = null;
   function readChoice() {
@@ -11,19 +17,25 @@
     } catch (_) { return null; }
   }
   choice = readChoice();
-  var panel = document.createElement('section');
-  panel.id = 'fundacja-privacy';
-  panel.setAttribute('role', 'region');
-  panel.setAttribute('aria-labelledby', 'fundacja-privacy-title');
-  panel.innerHTML = '<h2 id="fundacja-privacy-title">Twoja prywatność</h2><p>Za Twoją zgodą zliczamy odwiedziny w naszym systemie Umami, aby ulepszać stronę Fundacji. Nie używamy reklamowych cookies ani nie nagrywamy sesji. Odmowa nie ogranicza korzystania ze strony.</p><a href="/polityka-prywatnosci">Polityka prywatności</a><div class="privacy-actions"><button type="button" data-choice="rejected">Odrzuć statystyki</button><button type="button" data-choice="accepted">Zgadzam się na statystyki</button></div>';
-  document.body.appendChild(panel);
-  var settings = document.createElement('button');
-  settings.type = 'button';
-  settings.id = 'fundacja-privacy-settings';
-  settings.textContent = 'Ustawienia prywatności';
-  settings.setAttribute('aria-controls', panel.id);
-  settings.setAttribute('aria-expanded', String(!choice));
-  document.body.appendChild(settings);
+  var panel = existing, settings = existingSettings;
+  if (!panel) {
+    panel = document.createElement('section');
+    panel.id = 'fundacja-privacy';
+    panel.setAttribute('role', 'region');
+    panel.setAttribute('aria-labelledby', 'fundacja-privacy-title');
+    panel.innerHTML = '<h2 id="fundacja-privacy-title">Twoja prywatność</h2><p>Za Twoją zgodą zliczamy odwiedziny w naszym systemie Umami, aby ulepszać stronę Fundacji. Nie używamy reklamowych cookies ani nie nagrywamy sesji. Odmowa nie ogranicza korzystania ze strony.</p><a href="/polityka-prywatnosci">Polityka prywatności</a><div class="privacy-actions"><button type="button" data-choice="rejected">Odrzuć statystyki</button><button type="button" data-choice="accepted">Zgadzam się na statystyki</button></div>';
+    document.body.appendChild(panel);
+  }
+  if (!settings) {
+    settings = document.createElement('button');
+    settings.type = 'button';
+    settings.id = 'fundacja-privacy-settings';
+    settings.textContent = 'Ustawienia prywatności';
+    settings.setAttribute('aria-controls', panel.id);
+    settings.setAttribute('aria-expanded', String(!choice));
+    document.body.appendChild(settings);
+  }
+  document.documentElement.removeAttribute('data-privacy-chosen');
   function show(open) {
     panel.hidden = !open;
     settings.setAttribute('aria-expanded', String(open));
