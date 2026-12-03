@@ -15,7 +15,18 @@ function shouldLoadScene(): boolean {
   if (!window.matchMedia(DESKTOP_QUERY).matches) return false;
   if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) return false;
   const connection = (navigator as Navigator & { connection?: { saveData?: boolean } }).connection;
-  return !connection?.saveData;
+  if (connection?.saveData) return false;
+  return supportsWebGL();
+}
+
+// Bez WebGL (wyłączona akceleracja, stary sprzęt) three.js rzuca nieobsłużony wyjątek; zostaje statyczne tło.
+function supportsWebGL(): boolean {
+  try {
+    const canvas = document.createElement('canvas');
+    return Boolean(canvas.getContext('webgl2') || canvas.getContext('webgl'));
+  } catch {
+    return false;
+  }
 }
 
 export default function CinematicBackgroundLoader(): ReactElement {
