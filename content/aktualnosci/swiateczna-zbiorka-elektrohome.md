@@ -4,7 +4,7 @@ date: "2026-12-04T09:00:00+01:00"
 category: "Świąteczna ekipa"
 filters: ["Święta", "Współprace"]
 excerpt: "Odebraliśmy dary z firmowej zbiórki Elektrohome. Dziękujemy wszystkim pracownikom, którzy przygotowali niespodzianki dla dzieci."
-image: "/assets/aktualnosci/elektrohome-zbiorka.jpg"
+image: "/assets/aktualnosci/elektrohome-zbiorka-logo.jpg"
 imageAlt: "Podziękowanie dla pracowników Elektrohome obok zdjęcia odebranych darów: kolorowych toreb, słodyczy i czerwonego plecaka."
 draft: false
 ---
