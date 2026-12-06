@@ -11,7 +11,7 @@ for (const weight of [400, 500, 600]) cpSync(
   `node_modules/@fontsource/cormorant-garamond/files/cormorant-garamond-latin-${weight}-normal.woff2`,
   `public/assets/cormorant-garamond-${weight}.woff2`,
 );
-for (const file of ['robots.txt', 'sitemap.xml', 'site.webmanifest']) cpSync(file, `public/${file}`);
+for (const file of ['robots.txt', 'sitemap.xml', 'site.webmanifest', 'llms.txt', 'e682735583c80250ffeca421ccaad3ba.txt']) cpSync(file, `public/${file}`);
 
 // --- Panel /admin (Decap CMS) ---
 import { readdirSync, existsSync, readFileSync, writeFileSync, statSync } from 'node:fs';
