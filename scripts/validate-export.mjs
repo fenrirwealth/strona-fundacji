@@ -15,11 +15,15 @@ for (const page of [html, contact]) {
     const section = page.split('<' + tag)[1]?.split('</' + tag + '>')[0] ?? '';
     assert.match(section, />51 1090 2590 0000 0001 5074 2996</);
     assert.match(section, /Erste Bank Polska/);
+    assert.ok(section.includes('src="/assets/banks/erste-bank-polska.svg"'));
   }
 }
 for (const file of readdirSync('out', { recursive: true }).filter(name => name.endsWith('.html'))) {
   const footer = readFileSync('out/' + file, 'utf8').match(/<footer\b[^>]*>.*?<\/footer>/s)?.[0];
-  if (footer) assert.match(footer, />51 1090 2590 0000 0001 5074 2996</, file);
+  if (footer) {
+    assert.match(footer, />51 1090 2590 0000 0001 5074 2996</, file);
+    assert.ok(footer.includes('src="/assets/banks/erste-bank-polska.svg"'), file);
+  }
 }
 assert.match(html, /wolontariat-cinematic-v2\.jpg/);
 assert.match(html, /rodzina-cinematic-v1\.jpg/);

@@ -2,7 +2,7 @@ import { cpSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
 import { foundation } from '../lib/content.ts';
 
 // Starsze strony HTML mają własną stopkę i obsługę kopiowania w site.js.
-const legacyBank = `<p><b>Numer konta Fundacji</b><br>${foundation.bankName}<br><strong>${foundation.bankAccount}</strong></p><button type="button" class="copy-account" data-copy-account="${foundation.bankAccount.replaceAll(' ', '')}" aria-live="polite">Kopiuj numer konta</button>`;
+const legacyBank = `<p><b>Numer konta Fundacji</b><span style="display:flex;align-items:center;gap:8px 12px;flex-wrap:wrap;margin:12px 0 8px"><img src="/assets/banks/erste-bank-polska.svg" alt="" width="96" height="32" loading="lazy" style="box-sizing:border-box;object-fit:contain;background:#2870ed;border-radius:8px;padding:6px 12px">${foundation.bankName}</span><strong>${foundation.bankAccount}</strong></p><button type="button" class="copy-account" data-copy-account="${foundation.bankAccount.replaceAll(' ', '')}" aria-live="polite">Kopiuj numer konta</button>`;
 
 // Preserve established static URLs. App Router owns /archiwum and /kontakt, so neither may be overwritten here.
 for (const file of ['listy-do-swietego-mikolaja.html', 'przejrzystosc.html', 'polityka-prywatnosci.html', '404.html']) cpSync(file, `out/${file}`);
