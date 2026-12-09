@@ -14,7 +14,8 @@ export function BankAccount({ compact = false }: { compact?: boolean }) {
           alt=""
           width={523}
           height={151}
-          className={`block shrink-0 rounded-lg bg-[#2870ed] object-contain ${compact ? 'h-8 w-24 px-3 py-1.5' : 'h-10 w-28 px-3 py-2'}`}
+          style={{ backgroundColor: "#2870ed" }}
+          className={`block shrink-0 rounded-lg object-contain ${compact ? 'h-8 w-24 px-3 py-1.5' : 'h-10 w-28 px-3 py-2'}`}
         />
         <span className="opacity-80">{foundation.bankName}</span>
       </div>
