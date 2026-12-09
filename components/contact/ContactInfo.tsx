@@ -1,5 +1,6 @@
 "use client";
 
+import { BankAccount } from '../bank-account';
 import { Mail, MapPin, Phone, type LucideIcon } from 'lucide-react';
 import { foundation } from '@/lib/content';
 
@@ -87,6 +88,8 @@ export function ContactInfo() {
           </a>
         ))}
       </div>
+
+      <BankAccount />
 
       <section
         className="mt-10 w-full max-w-xl rounded-2xl border border-amber-500/40 bg-amber-500/[0.06] px-5 py-6 sm:px-7 sm:py-7"

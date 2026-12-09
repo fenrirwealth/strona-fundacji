@@ -21,7 +21,8 @@ test('tlo WebGL wykorzystuje lokalny system zlotych czasteczek', () => {
 
 test('karta darowizny publikuje poprawny rachunek i bezpieczne kopiowanie', () => {
   const donation = read('components/DonationCard.tsx');
-  assert.match(donation, /51 1090 2590 0000 0001 5074 2996/);
+  assert.match(donation, /const BANK_ACCOUNT = foundation\.bankAccount/);
+  assert.match(read('lib/content.ts'), /51 1090 2590 0000 0001 5074 2996/);
   assert.match(donation, /navigator\.clipboard\.writeText/);
   assert.match(donation, /h-14 w-44 shrink-0 items-center justify-center/);
   assert.match(donation, /max-h-8 w-full max-w-full object-contain/);
