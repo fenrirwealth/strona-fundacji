@@ -6,7 +6,7 @@ import { useEffect, useRef, useState, type ReactElement } from 'react';
 import { cn } from '@/lib/cn';
 import { foundation } from '@/lib/content';
 
-const BANK_ACCOUNT = '51 1090 2590 0000 0001 5074 2996';
+const BANK_ACCOUNT = foundation.bankAccount;
 
 export function DonationCard(): ReactElement {
   const [copied, setCopied] = useState(false);
@@ -52,7 +52,7 @@ export function DonationCard(): ReactElement {
         <div className="flex flex-col justify-between gap-6 border-b border-white/10 pb-8 sm:flex-row sm:items-center">
           <div>
             <p className="text-[11px] font-bold uppercase tracking-[.2em] text-white/45">Rachunek Fundacji</p>
-            <p className="mt-2 text-sm text-white/70">Erste Bank Polska</p>
+            <p className="mt-2 text-sm text-white/70">{foundation.bankName}</p>
           </div>
           <div className="inline-flex h-14 w-44 shrink-0 items-center justify-center overflow-hidden rounded-xl border border-white/10 bg-[#2870ed] px-5 py-3 shadow-[0_10px_30px_rgba(40,112,237,.18)]">
             <Image

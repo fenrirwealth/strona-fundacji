@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const html = readFileSync('out/index.html', 'utf8');
 assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1);
@@ -9,7 +9,18 @@ assert.match(html, />470\+<\/dd>/);
 assert.match(html, />260 tys\. zł<\/dd>/);
 assert.match(html, /Prawdziwa zmiana zaczyna się od zauważenia człowieka/);
 assert.match(html, /Wesprzyj naszą misję/);
-assert.match(html, /51 1090 2590 0000 0001 5074 2996/);
+const contact = readFileSync('out/kontakt.html', 'utf8');
+for (const page of [html, contact]) {
+  for (const tag of ['main', 'footer']) {
+    const section = page.split('<' + tag)[1]?.split('</' + tag + '>')[0] ?? '';
+    assert.match(section, />51 1090 2590 0000 0001 5074 2996</);
+    assert.match(section, /Erste Bank Polska/);
+  }
+}
+for (const file of readdirSync('out', { recursive: true }).filter(name => name.endsWith('.html'))) {
+  const footer = readFileSync('out/' + file, 'utf8').match(/<footer\b[^>]*>.*?<\/footer>/s)?.[0];
+  if (footer) assert.match(footer, />51 1090 2590 0000 0001 5074 2996</, file);
+}
 assert.match(html, /wolontariat-cinematic-v2\.jpg/);
 assert.match(html, /rodzina-cinematic-v1\.jpg/);
 assert.match(html, /portal\.fundacjalepszydomlepszejutro\.pl/);
