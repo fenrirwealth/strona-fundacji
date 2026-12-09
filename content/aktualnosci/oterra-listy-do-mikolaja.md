@@ -28,6 +28,8 @@ W dziecięcym liście czasem najważniejsze jest jedno słowo. Imię ulubionego 
 
 **Dziękujemy całemu zespołowi Oterra** za czas poświęcony na poznanie dziecięcych życzeń, wybieranie upominków i wspólne pakowanie prezentów. Kiedy oglądamy Wasze zdjęcia, szczególnie cieszy nas to grupowe. Dzieci adresowały swoje listy do jednego Mikołaja, a przy choince widać, jak wielu ma pomocników.
 
+[Poznaj zespół Oterra na LinkedIn](https://www.linkedin.com/company/oterra/)
+
 ## Dołącz do świątecznej zbiórki
 
 Fundacja Lepszy Dom Lepsze Jutro już po raz piąty organizuje Świąteczną Zbiórkę Pełną Miłości dla dzieci z domów dziecka, placówek opiekuńczych i rodzin zastępczych. Z wpłat kupujemy prezenty dopasowane do wieku i zainteresowań dzieci.

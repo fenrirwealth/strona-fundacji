@@ -24,6 +24,7 @@ export default function Home() {
       <ChristmasCampaign />
       <ChristmasHighlight
         id="oterra"
+        partnerLink={{ href: 'https://www.linkedin.com/company/oterra/', label: 'Oterra na LinkedIn' }}
         slug="oterra-listy-do-mikolaja"
         aspect="aspect-video"
         action="Zobacz zdjęcia i podziękowanie"

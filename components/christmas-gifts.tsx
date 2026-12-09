@@ -8,10 +8,11 @@ type HighlightProps = {
   title?: string;
   description?: string;
   action: string;
+  partnerLink?: { href: string; label: string };
   aspect: string;
 };
 
-export function ChristmasHighlight({ id, slug, title, description, action, aspect }: HighlightProps) {
+export function ChristmasHighlight({ id, slug, title, description, action, partnerLink, aspect }: HighlightProps) {
   const post = getPost(slug);
   if (!post) return null;
 
@@ -26,6 +27,11 @@ export function ChristmasHighlight({ id, slug, title, description, action, aspec
         <p className="mt-7 text-base leading-8 text-white/70">{description ?? post.excerpt}</p>
         <div className="mt-8 flex flex-wrap gap-4">
           <Link href={`/aktualnosci/${post.slug}`} className="inline-flex min-h-14 items-center justify-center rounded-full bg-gold px-7 text-sm font-bold text-night transition hover:bg-cream">{action} →</Link>
+          {partnerLink && (
+            <a href={partnerLink.href} target="_blank" rel="noopener noreferrer" className="inline-flex min-h-14 items-center px-2 text-sm font-semibold text-cream underline decoration-gold/50 underline-offset-8">
+              {partnerLink.label} ↗
+            </a>
+          )}
           <a href="https://www.siepomaga.pl/dzieciece-marzenia26" target="_blank" rel="noopener noreferrer" className="inline-flex min-h-14 items-center gap-3 px-2 text-sm font-semibold text-cream underline decoration-gold/50 underline-offset-8">Wesprzyj zbiórkę ↗</a>
         </div>
       </div>
