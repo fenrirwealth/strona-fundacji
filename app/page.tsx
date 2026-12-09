@@ -23,6 +23,12 @@ export default function Home() {
       <Hero />
       <ChristmasCampaign />
       <ChristmasHighlight
+        id="oterra"
+        slug="oterra-listy-do-mikolaja"
+        aspect="aspect-video"
+        action="Zobacz zdjęcia i podziękowanie"
+      />
+      <ChristmasHighlight
         id="umyslownik"
         slug="umyslownik-wspiera-swiateczna-zbiorke"
         aspect="aspect-[40/21]"
