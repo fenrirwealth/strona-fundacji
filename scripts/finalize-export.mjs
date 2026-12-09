@@ -1,4 +1,9 @@
 import { cpSync, readFileSync, writeFileSync, readdirSync } from 'node:fs';
+import { foundation } from '../lib/content.ts';
+
+// Starsze strony HTML mają własną stopkę i obsługę kopiowania w site.js.
+const legacyBank = `<p><b>Numer konta Fundacji</b><br>${foundation.bankName}<br><strong>${foundation.bankAccount}</strong></p><button type="button" class="copy-account" data-copy-account="${foundation.bankAccount.replaceAll(' ', '')}" aria-live="polite">Kopiuj numer konta</button>`;
+
 // Preserve established static URLs. App Router owns /archiwum and /kontakt, so neither may be overwritten here.
 for (const file of ['listy-do-swietego-mikolaja.html', 'przejrzystosc.html', 'polityka-prywatnosci.html', '404.html']) cpSync(file, `out/${file}`);
 cpSync('aktualnosci', 'out/aktualnosci', { recursive: true });
@@ -9,6 +14,7 @@ function optimize(dir) {
     if (entry.isDirectory()) optimize(path);
     else if (entry.name.endsWith('.html') && path !== 'out/index.html') {
       const html = readFileSync(path, 'utf8').split('\n').filter(line => !/fonts\.(googleapis|gstatic)\.com/.test(line)).join('\n')
+        .replace('</div><div><b>Przejdź dalej</b>', legacyBank + '</div><div><b>Przejdź dalej</b>')
         .replace('</head>', '<link rel="stylesheet" href="/assets/performance-v8.css">\n</head>')
         .replaceAll('loading="lazy"', 'loading="lazy" decoding="async"');
       writeFileSync(path, html);

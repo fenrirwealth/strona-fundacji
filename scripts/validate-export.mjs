@@ -1,4 +1,4 @@
-import { readFileSync, existsSync } from 'node:fs';
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
 const html = readFileSync('out/index.html', 'utf8');
 assert.equal((html.match(/<h1(?:\s|>)/g) || []).length, 1);
@@ -16,6 +16,10 @@ for (const page of [html, contact]) {
     assert.match(section, />51 1090 2590 0000 0001 5074 2996</);
     assert.match(section, /Erste Bank Polska/);
   }
+}
+for (const file of readdirSync('out', { recursive: true }).filter(name => name.endsWith('.html'))) {
+  const footer = readFileSync('out/' + file, 'utf8').match(/<footer\b[^>]*>.*?<\/footer>/s)?.[0];
+  if (footer) assert.match(footer, />51 1090 2590 0000 0001 5074 2996</, file);
 }
 assert.match(html, /wolontariat-cinematic-v2\.jpg/);
 assert.match(html, /rodzina-cinematic-v1\.jpg/);
