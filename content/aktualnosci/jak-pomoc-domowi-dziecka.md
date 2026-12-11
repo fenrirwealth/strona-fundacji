@@ -23,7 +23,7 @@ Mamy własny magazyn. Jeśli dary przekraczają bieżące potrzeby jednej placó
 
 ## Wsparcie finansowe
 
-Wpłata daje Fundacji możliwość kupienia dokładnie tego, czego w danej chwili brakuje. Możesz przelać dowolną kwotę na rachunek Fundacji:
+Wpłata daje Fundacji możliwość kupienia dokładnie tego, czego w danej chwili brakuje. Możesz przelać dowolną kwotę na rachunek Fundacji ([więcej o darowiznach](/darowizna)):
 
 - **Erste Bank Polska:** 51 1090 2590 0000 0001 5074 2996
 - **Odbiorca:** Fundacja Lepszy Dom Lepsze Jutro
@@ -58,3 +58,9 @@ Fundacja wspiera zarówno dzieci z placówek opiekuńczo-wychowawczych, jak i z 
 ### Czy mogę pomóc jednorazowo?
 
 Tak. Każda forma pomocy jest ważna — także jednorazowa wpłata lub jedna paczka.
+
+## Zobacz też
+
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Przekaż darowiznę — dane do przelewu](/darowizna)

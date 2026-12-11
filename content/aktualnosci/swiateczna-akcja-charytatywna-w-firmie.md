@@ -62,3 +62,8 @@ Tak. Przez cały rok organizujemy zbiórki, w tym wyprawki przed rokiem szkolnym
 ### Jak zgłosić firmę?
 
 Napisz przez [formularz kontaktowy](/kontakt?temat=pierwsza-gwiazdka#formularz) lub zadzwoń: [570 747 779](tel:+48570747779).
+
+## Zobacz też
+
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)

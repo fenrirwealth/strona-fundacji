@@ -88,3 +88,9 @@ Firmy zapraszamy do [zbiórek pracowniczych](/dla-firm). Więcej sposobów pomoc
 - [Fundacje proszą o niewysyłanie ubrań](https://spidersweb.pl/2025/11/odziez-recykling-utylizacja-fundacje-pszok.html) — Spider's Web
 
 *Stan na 1 grudnia 2026. Listę aktualizujemy na podstawie zgłoszeń placówek i rodzin, którym pomagamy.*
+
+## Zobacz też
+
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)

@@ -30,6 +30,9 @@ export function GuidesSection() {
           </a>
         </li>)}
       </ul>
+      <nav className="mt-10 flex flex-wrap gap-3" aria-label="Formy pomocy">
+        {[['/wolontariat', 'Wolontariat w Warszawie'], ['/domy-dziecka-warszawa', 'Pomoc domom dziecka w Warszawie'], ['/darowizna', 'Przekaż darowiznę']].map(([href, label]) => <a key={href} href={href} className="inline-flex min-h-11 items-center rounded-full border border-white/15 px-5 text-sm font-semibold text-cream transition hover:border-gold/50 hover:text-gold">{label} →</a>)}
+      </nav>
     </div>
   </section>;
 }

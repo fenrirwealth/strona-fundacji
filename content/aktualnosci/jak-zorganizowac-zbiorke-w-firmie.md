@@ -54,3 +54,8 @@ Jeśli zespół chce kontynuować działania, zapytajcie o kolejne potrzeby albo
 Nie trzeba mieć od razu gotowej kampanii. Opisz możliwości firmy i zaproponuj termin rozmowy. Wspólnie można ustalić cel, logistykę i kolejne kroki.
 
 **[Napisz w sprawie firmowej zbiórki](/kontakt?temat=wspolpraca-firmy#formularz)** · [Zobacz współpracę z firmami](/dla-firm)
+
+## Zobacz też
+
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)

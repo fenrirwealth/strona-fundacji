@@ -128,3 +128,8 @@ Nie każdy może stworzyć dziecku dom. Każdy może za to wesprzeć rodziny, kt
 - [Kandydaci na rodziny zastępcze](https://samorzad.gov.pl/web/pcpr-polkowice/kandydaci-na-rodziny-zastepcze) — PCPR w Polkowicach
 
 *Stan prawny na 1 grudnia 2026 r. Kwoty świadczeń zmieniają się co roku od 1 czerwca.*
+
+## Zobacz też
+
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)

@@ -51,3 +51,9 @@ Możesz przygotować [paczkę dla domu dziecka](/aktualnosci/paczka-dla-domu-dzi
 ### Czy firma może wziąć udział w akcji?
 
 Tak. Zbiórki pracownicze prowadzimy w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+
+## Zobacz też
+
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Przekaż darowiznę — dane do przelewu](/darowizna)

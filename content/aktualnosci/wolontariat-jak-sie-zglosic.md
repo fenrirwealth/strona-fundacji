@@ -13,6 +13,8 @@ Masz wolną sobotę i samochód. Albo dwie godziny w tygodniu i doświadczenie w
 
 ## Wolontariat w Warszawie — od czego zacząć?
 
+Wszystkie formy pomocy opisujemy na stronie [Wolontariat w Warszawie](/wolontariat).
+
 Zacznij od wyboru formy zaangażowania, którą możesz utrzymać w swoim kalendarzu. Jednorazowa pomoc przy akcji i regularne zadanie wymagają innych ustaleń. Napisz, czy interesuje Cię przygotowanie darów, wsparcie organizacyjne, transport czy wykorzystanie konkretnej umiejętności. Fundacja odpowie, czy propozycja pasuje do aktualnych potrzeb.
 
 Jeśli szukasz działań w Warszawie, dopisz dzielnicę albo obszar, w którym możesz się przemieszczać. Informacja o dojeździe ułatwia zaplanowanie pomocy. Miejsce siedziby organizacji nie musi być miejscem realizacji każdego zadania — adres i termin ustal z koordynatorem.
@@ -47,3 +49,9 @@ W przypadku bezpośredniego kontaktu z dziećmi najpierw ustala się możliwoś�
 ## Gdzie się zgłosić?
 
 W formularzu kontaktowym Fundacji wybierz temat „Wolontariat”. Opisz to, co możesz zaoferować, i zapytaj o następny krok. Jeśli możesz pomóc tylko raz, podaj konkretny dzień. [Napisz do Fundacji w sprawie wolontariatu](/kontakt).
+
+## Zobacz też
+
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Przekaż darowiznę — dane do przelewu](/darowizna)

@@ -56,3 +56,8 @@ Tak. W akcji Listy do Świętego Mikołaja wybierasz list w portalu Fundacji, re
 ### Moja firma chce zorganizować zbiórkę. Od czego zacząć?
 
 Zbiórki pracownicze prowadzimy w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka). Fundacja wskazuje odbiorców, obejmuje akcję patronatem i koordynuje przekazanie darów.
+
+## Zobacz też
+
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Przekaż darowiznę — dane do przelewu](/darowizna)
