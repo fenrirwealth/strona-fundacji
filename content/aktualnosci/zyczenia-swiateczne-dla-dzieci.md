@@ -28,3 +28,8 @@ W kartce od nieznajomej osoby najlepiej sprawdzają się słowa, które niczego 
 ## Chcesz przygotować prezent?
 
 W akcji Fundacji Lepszy Dom Lepsze Jutro punktem wyjścia jest list dziecka. Przed zakupem przeczytaj zasady wyboru listu i przekazania paczki. [Sprawdź akcję „Listy do Świętego Mikołaja”](/listy-do-swietego-mikolaja).
+
+## Zobacz też
+
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)

@@ -83,3 +83,8 @@ Tak. Po przekazaniu rzeczy otrzymasz od Fundacji protokół z opisem darowizny, 
 Na rachunek Fundacji podany wyżej. Możesz też [przygotować paczkę dla domu dziecka](/aktualnosci/paczka-dla-domu-dziecka) albo zgłosić firmę do programu [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
 
 *Artykuł ma charakter informacyjny i nie zastępuje porady podatkowej. W razie wątpliwości skonsultuj rozliczenie z księgową lub doradcą podatkowym. Stan prawny na 1 grudnia 2026.*
+
+## Zobacz też
+
+- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
