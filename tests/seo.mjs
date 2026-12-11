@@ -84,6 +84,10 @@ test("robots.txt wskazuje produkcyjną mapę strony", () => {
 test("nginx serwuje podstronę dla firm pod czystym adresem", () => {
   assert.match(nginx, /location = \/dla-firm\s*\{[\s\S]*try_files \/dla-firm\.html =404;/);
   assert.match(nginx, /location = \/dla-firm\/\s*\{[\s\S]*return 301 \/dla-firm;/);
+  for (const slug of ["wolontariat", "domy-dziecka-warszawa", "darowizna"]) {
+    assert.match(nginx, new RegExp(`location = /${slug}\\s*\\{[\\s\\S]*?try_files /${slug}\\.html =404;`), `brak reguły nginx dla /${slug}`);
+    assert.match(nginx, new RegExp(`location = /${slug}/\\s*\\{[\\s\\S]*?return 301 /${slug};`), `brak przekierowania /${slug}/`);
+  }
 });
 
 test("strona 404 nie jest przeznaczona do indeksowania", () => {
