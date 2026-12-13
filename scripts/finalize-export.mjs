@@ -25,6 +25,8 @@ function optimize(dir) {
 import { rmSync, readdirSync as ls } from 'node:fs';
 for (const name of ls('out/aktualnosci')) if (name.startsWith('_brak') || name.includes('._brak')) rmSync(`out/aktualnosci/${name}`, { recursive: true, force: true });
 optimize('out');
+// Znacznik wdrożenia: workflow po publikacji czeka, aż zmieni się na produkcji, i dopiero wtedy zgłasza adresy przez IndexNow.
+writeFileSync('out/build.txt', `${new Date().toISOString()}\n`);
 
 const PRIVACY_EARLY = "<script>try{var s=JSON.parse(localStorage.getItem('fundacja_privacy_v1'));if(s&&s.version===1&&(s.choice==='accepted'||s.choice==='rejected')&&s.expires>Date.now())document.documentElement.setAttribute('data-privacy-chosen','')}catch(e){}</script>";
 const PRIVACY_MARKUP = '<section id="fundacja-privacy" role="region" aria-labelledby="fundacja-privacy-title"><h2 id="fundacja-privacy-title">Twoja prywatność</h2><p>Za Twoją zgodą zliczamy odwiedziny w naszym systemie Umami, aby ulepszać stronę Fundacji. Nie używamy reklamowych cookies ani nie nagrywamy sesji. Odmowa nie ogranicza korzystania ze strony.</p><a href="/polityka-prywatnosci">Polityka prywatności</a><div class="privacy-actions"><button type="button" data-choice="rejected">Odrzuć statystyki</button><button type="button" data-choice="accepted">Zgadzam się na statystyki</button></div></section><button type="button" id="fundacja-privacy-settings" aria-controls="fundacja-privacy" aria-expanded="true">Ustawienia prywatności</button>';
