@@ -112,3 +112,7 @@ test("dane organizacji wskazują profil Siepomaga i nie wymyślają skrótów na
   assert.ok(layout.includes("https://www.siepomaga.pl/lepszy-dom-lepsze-jutro"));
   assert.ok(!layout.includes("LDLJ"));
 });
+
+test("strona główna ma znacznik weryfikacji Bing Webmaster Tools", () => {
+  assert.ok(read("../app/layout.tsx").includes("'msvalidate.01': 'EEABD3E9515CB9E0DDE77F45574E062E'"));
+});
