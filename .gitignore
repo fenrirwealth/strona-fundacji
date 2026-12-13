@@ -34,3 +34,4 @@ public/site.webmanifest
 public/admin/
 public/llms.txt
 public/*.txt
+__pycache__/

@@ -229,3 +229,5 @@
   .guide-book article section p{font-size:1rem;line-height:1.8}
 }
 @media print{body[data-poster="print"] .poster-art{height:42mm;object-fit:cover}}
+.language-switcher{display:inline-flex;align-items:center;gap:2px;margin-left:4px;padding:3px;border:1px solid currentColor;border-color:rgba(127,127,127,.35);border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em}.language-switcher>a,.language-switcher>span{display:inline-grid;place-items:center;min-width:34px;min-height:30px;padding:0 8px;border-radius:999px}.language-switcher>a{opacity:.7;transition:opacity .2s,background .2s}.language-switcher>a:hover{opacity:1;background:rgba(216,174,99,.18)}.language-switcher>.is-current{background:#d8ae63;color:#05080f}
+@media(max-width:800px){.navigation .language-switcher{justify-self:start;margin:14px 0 0}.navigation .language-switcher>a{padding:0 8px}}

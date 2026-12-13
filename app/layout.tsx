@@ -1,6 +1,8 @@
 import type { Metadata, Viewport } from 'next';
 import './globals.css';
 import { ExperienceProvider } from '@/components/experience-provider';
+import { LOCALE } from '@/lib/locale';
+import { LANGUAGE_REDIRECT_SCRIPT } from '@/lib/language-redirect';
 export const metadata: Metadata = {
   metadataBase: new URL('https://fundacjalepszydomlepszejutro.pl'),
   title: 'Fundacja Lepszy Dom Lepsze Jutro — pomoc dzieciom, Warszawa',
@@ -28,5 +30,5 @@ const organizationSchema = {
   address: { '@type': 'PostalAddress', streetAddress: 'Złota 75A/7', postalCode: '00-819', addressLocality: 'Warszawa', addressCountry: 'PL' },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
-  return <html lang="pl"><body><script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} /><a href="#main" className="skip-link">Przejdź do treści</a><ExperienceProvider>{children}</ExperienceProvider></body></html>;
+  return <html lang={LOCALE}><body>{LOCALE === 'pl' && <script dangerouslySetInnerHTML={{ __html: LANGUAGE_REDIRECT_SCRIPT }} />}<script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(organizationSchema) }} /><a href="#main" className="skip-link">Przejdź do treści</a><ExperienceProvider>{children}</ExperienceProvider></body></html>;
 }

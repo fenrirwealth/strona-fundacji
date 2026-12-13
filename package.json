@@ -5,9 +5,10 @@
   "type": "module",
   "scripts": {
     "dev": "node scripts/prepare-public.mjs && next dev --hostname 0.0.0.0",
-    "build": "node scripts/prepare-public.mjs && next build --webpack && node scripts/finalize-export.mjs && node scripts/validate-export.mjs",
+    "build": "node scripts/build-all.mjs",
     "typecheck": "tsc --noEmit",
-    "test": "node --test tests/*.mjs"
+    "test": "node --test tests/*.mjs",
+    "build:pl": "node scripts/prepare-public.mjs && next build --webpack && node scripts/finalize-export.mjs && node scripts/validate-export.mjs"
   },
   "dependencies": {
     "@fontsource-variable/dm-sans": "^5.3.0",
@@ -35,11 +36,13 @@
     "three": "0.186.0"
   },
   "devDependencies": {
+    "@babel/parser": "^7.29.19",
     "@tailwindcss/postcss": "^4.1.0",
     "@types/node": "^22.0.0",
     "@types/react": "^19.0.0",
     "@types/react-dom": "^19.0.0",
     "@types/three": "0.186.0",
+    "parse5": "^7.3.0",
     "tailwindcss": "^4.1.0",
     "typescript": "^5.9.0"
   }

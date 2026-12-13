@@ -5,12 +5,13 @@ import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 import { BankAccount } from '@/components/bank-account';
 import { getLanding } from '@/lib/landing-content.mjs';
+import { LOCALE_PREFIX } from '@/lib/locale';
 
 const ORIGIN = 'https://fundacjalepszydomlepszejutro.pl';
 
 export function landingMetadata(slug: string): Metadata {
   const page = getLanding(slug);
-  const url = `/${slug}`;
+  const url = `${LOCALE_PREFIX}/${slug}`;
   const images = page.image ? [{ url: page.image, alt: page.imageAlt }] : [{ url: '/assets/generated/hero-cinematic-v1.jpg', alt: 'Fundacja Lepszy Dom Lepsze Jutro' }];
   return {
     title: page.seoTitle,
@@ -23,7 +24,7 @@ export function landingMetadata(slug: string): Metadata {
 
 export function LandingPage({ slug }: { slug: string }) {
   const page = getLanding(slug);
-  const url = `${ORIGIN}/${slug}`;
+  const url = `${ORIGIN}${LOCALE_PREFIX}/${slug}`;
   const external = /^https?:\/\//.test(page.ctaHref);
   const structuredData = {
     '@context': 'https://schema.org',

@@ -42,7 +42,7 @@ test("dane strukturalne organizacji sa poprawnym JSON", () => {
 
 test("produkcja korzysta z obecnego logo i lokalnych materialow", () => {
   assert.match(html, /\/assets\/logo-fundacji-transparent\.svg/);
-  assert.match(html, /\/assets\/site\.css\?v=transition-1/);
+  assert.match(html, /\/assets\/site\.css\?v=lang-1/);
   assert.match(siteCss, /header \.brand-logo,footer \.brand-logo\{display:block;mix-blend-mode:normal\}/);
   assert.ok(fs.existsSync(new URL("../assets/logo-fundacji-transparent.svg", import.meta.url)));
   assert.match(html, /\/assets\/archiwum\/swiateczne-paczki\.webp/);
