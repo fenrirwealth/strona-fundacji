@@ -94,3 +94,21 @@ test("strona 404 nie jest przeznaczona do indeksowania", () => {
   assert.match(notFound, /<meta name="robots" content="noindex,follow">/);
   assert.equal((notFound.match(/<h1(?:\s|>)/g) || []).length, 1);
 });
+
+test("strona Przejrzystość ma rejestry do weryfikacji i FAQ zgodne z danymi strukturalnymi", () => {
+  const html = read("../przejrzystosc.html");
+  for (const href of ["https://wyszukiwarka-krs.ms.gov.pl/", "https://ekrs.ms.gov.pl/", "https://wyszukiwarkaregon.stat.gov.pl/", "https://crbr.podatki.gov.pl/adcrbr/", "/poradniki/sprawdzenie-fundacji"]) {
+    assert.ok(html.includes(`href="${href}"`), href);
+  }
+  const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
+  const faq = ld["@graph"].find(node => node["@type"] === "FAQPage");
+  assert.ok(faq && faq.mainEntity.length >= 5, "FAQPage");
+  for (const question of faq.mainEntity) assert.ok(html.includes(`<summary>${question.name}</summary>`), question.name);
+  assert.ok(html.includes("nie ma statusu organizacji pożytku publicznego"));
+});
+
+test("dane organizacji wskazują profil Siepomaga i nie wymyślają skrótów nazwy", () => {
+  const layout = read("../app/layout.tsx");
+  assert.ok(layout.includes("https://www.siepomaga.pl/lepszy-dom-lepsze-jutro"));
+  assert.ok(!layout.includes("LDLJ"));
+});

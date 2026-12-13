@@ -19,7 +19,12 @@ const organizationSchema = {
   logo: 'https://fundacjalepszydomlepszejutro.pl/assets/logo-fundacji.webp',
   identifier: 'KRS 0000971976', taxID: '5273002294', foundingDate: '2022-05-17',
   telephone: '+48570747779', email: 'kontakt@fundacjalepszydomlepszejutro.pl',
-  sameAs: ['https://www.facebook.com/LEPSZYDOMLEPSZEJUTRO', 'https://www.instagram.com/lepszy_dom_lepsze_jutro/'],
+  alternateName: 'Lepszy Dom Lepsze Jutro',
+  description: 'Fundacja z Warszawy pomagająca dzieciom z domów dziecka i rodzin zastępczych, rodzinom w kryzysie oraz placówkom opiekuńczo-wychowawczym: zbiórki rzeczowe, akcje świąteczne, wolontariat. Nie ma statusu OPP i nie prowadzi działalności gospodarczej.',
+  areaServed: [{ '@type': 'City', name: 'Warszawa' }, { '@type': 'Country', name: 'Polska' }],
+  knowsAbout: ['pomoc domom dziecka', 'rodziny zastępcze', 'piecza zastępcza', 'wolontariat pracowniczy', 'zbiórki rzeczowe dla dzieci'],
+  contactPoint: { '@type': 'ContactPoint', contactType: 'customer support', telephone: '+48570747779', email: 'kontakt@fundacjalepszydomlepszejutro.pl', availableLanguage: 'pl' },
+  sameAs: ['https://www.facebook.com/LEPSZYDOMLEPSZEJUTRO', 'https://www.instagram.com/lepszy_dom_lepsze_jutro/', 'https://www.siepomaga.pl/lepszy-dom-lepsze-jutro'],
   address: { '@type': 'PostalAddress', streetAddress: 'Złota 75A/7', postalCode: '00-819', addressLocality: 'Warszawa', addressCountry: 'PL' },
 };
 export default function RootLayout({ children }: Readonly<{ children: React.ReactNode }>) {
