@@ -67,3 +67,7 @@ export const topics: Topic[] = [
  ],links:[['/listy-do-swietego-mikolaja','Zasady akcji'],['/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka','Rezerwacja listu'],['/pierwsza-gwiazdka','Program dla firm'],['/aktualnosci/oterra-listy-do-mikolaja','Przykład zespołu Oterra']]
 }
 ];
+
+export function bindWords(value:string){
+  return value.replace(/(^|\s)([aiouwz]) /gi,'$1$2\u00a0');
+}

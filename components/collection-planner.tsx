@@ -35,6 +35,7 @@ export function CollectionPlanner(){
         </div>
         <div className="min-w-0">
           <div id="poster" className="rounded-3xl bg-navy p-7 text-cream [overflow-wrap:anywhere]">
+            <img className="poster-art" src="/assets/poradniki/2-1200.webp" width="1200" height="660" alt="" loading="lazy"/>
             <h3 className="font-display text-4xl text-gold">Zapraszamy do zbiórki!</h3>
             <p className="mt-6 whitespace-pre-line leading-8">{text.slice(text.indexOf('\n')+2)}</p>
           </div>
