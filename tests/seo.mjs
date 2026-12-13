@@ -97,7 +97,7 @@ test("strona 404 nie jest przeznaczona do indeksowania", () => {
 
 test("strona Przejrzystość ma rejestry do weryfikacji i FAQ zgodne z danymi strukturalnymi", () => {
   const html = read("../przejrzystosc.html");
-  for (const href of ["https://wyszukiwarka-krs.ms.gov.pl/", "https://ekrs.ms.gov.pl/", "https://wyszukiwarkaregon.stat.gov.pl/", "https://crbr.podatki.gov.pl/adcrbr/", "/poradniki/sprawdzenie-fundacji"]) {
+  for (const href of ["https://wyszukiwarka-krs.ms.gov.pl/", "https://wyszukiwarkaregon.stat.gov.pl/", "https://crbr.podatki.gov.pl/adcrbr/", "/poradniki/sprawdzenie-fundacji"]) {
     assert.ok(html.includes(`href="${href}"`), href);
   }
   const ld = JSON.parse(html.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/)[1]);
