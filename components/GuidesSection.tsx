@@ -16,7 +16,7 @@ export function GuidesSection() {
         <div className="max-w-3xl">
           <p className="mb-5 text-xs font-bold uppercase tracking-[.25em] text-gold">Poradniki</p>
           <h2 id="guides-heading" className="font-display text-5xl font-medium leading-[.96] tracking-[-.035em] text-cream sm:text-6xl">Jak mądrze pomagać dzieciom i rodzinom</h2>
-          <p className="mt-7 max-w-2xl text-base leading-8 text-white/60">Praktyczne odpowiedzi na pytania, które słyszymy najczęściej — od listy potrzeb placówek po przepisy o pieczy zastępczej i ulgach podatkowych.</p>
+          <p className="mt-7 max-w-2xl text-base leading-8 text-white/60">Fundacja Lepszy Dom Lepsze Jutro z Warszawy wspiera dzieci z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Sprawdź, co spakować do paczki, jak zgłosić się do wolontariatu lub zorganizować zbiórkę w pracy.</p>
         </div>
         <a href="/aktualnosci" className="inline-flex min-h-12 shrink-0 items-center gap-3 text-sm font-bold uppercase tracking-[.14em] text-gold transition hover:text-cream">Wszystkie wpisy <span aria-hidden="true">→</span></a>
       </div>

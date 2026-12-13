@@ -21,6 +21,10 @@ faq:
     a: "Fundacja działa w Warszawie. Miejsce konkretnego zadania ustalasz z koordynatorem — nie każde zadanie odbywa się w siedzibie Fundacji."
 ---
 
+## Jak zostać wolontariuszem w Warszawie?
+
+Napisz do Fundacji Lepszy Dom Lepsze Jutro na adres [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu) lub zadzwoń pod numer [570 747 779](tel:+48570747779). Podaj, kiedy masz czas, w której części Warszawy możesz pomóc i jakie zadanie chcesz wykonać. Z koordynatorem ustalisz miejsce i termin. Możesz zgłosić się także na jedną akcję.
+
 ## W czym możesz pomóc
 
 - **Zbiórki i pakowanie darów.** Sortujemy, pakujemy i opisujemy dary, zanim trafią do dzieci i rodzin.
@@ -28,17 +32,17 @@ faq:
 - **Akcje świąteczne.** W grudniu prowadzimy [Listy do Świętego Mikołaja](/listy-do-swietego-mikolaja) i świąteczne paczki — to czas, gdy potrzeba najwięcej rąk do pracy.
 - **Twoje umiejętności.** Grafika, zdjęcia, prawo, księgowość, organizacja wydarzeń — napisz, co umiesz, a sprawdzimy, przy którym działaniu to się przyda.
 
-## Jak się zgłosić
+## Co napisać w zgłoszeniu
 
-1. Napisz na adres [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu) albo zadzwoń: [570 747 779](tel:+48570747779).
-2. Podaj dzielnicę lub miejscowość, swoją dyspozycyjność i formę pomocy, która Cię interesuje.
-3. Odpowiemy, przy której z obecnych akcji przyda się Twoja pomoc, i ustalimy termin.
+„Dzień dobry, w sobotę między 10 a 14 mogę pomóc przy sortowaniu i pakowaniu darów. Najłatwiej dojadę na Wolę lub do Śródmieścia. Czy w tym terminie potrzebują Państwo pomocy?”
 
-Przykład zgłoszenia i więcej wskazówek znajdziesz w poradniku [Wolontariat w Warszawie: jak się zgłosić](/aktualnosci/wolontariat-jak-sie-zglosic).
+Więcej wskazówek znajdziesz w poradniku [Wolontariat w Warszawie: jak się zgłosić](/aktualnosci/wolontariat-jak-sie-zglosic).
 
 ## Wolontariat pracowniczy dla firm
 
 Zespół z Twojej firmy może przygotować paczki, zorganizować zbiórkę albo pomóc przy akcji. Fundacja wskazuje potrzeby i koordynuje przekazanie, a pracownicy realizują pomoc. Zobacz program [Pierwsza Gwiazdka](/pierwsza-gwiazdka) i stronę [Dla firm](/dla-firm).
+
+W grudniu 2026 roku [pracownicy Oterra przygotowali prezenty na podstawie listów dzieci](/aktualnosci/oterra-listy-do-mikolaja). Jeśli planujesz podobną akcję, sprawdź, [jak zorganizować zbiórkę w firmie](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie).
 
 ## Zasady, o których pamiętamy
 

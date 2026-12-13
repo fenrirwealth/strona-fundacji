@@ -43,6 +43,14 @@ jobs:
           curl -fsS http://127.0.0.1:18080/o-fundacji > /tmp/about.html
           curl -fsS http://127.0.0.1:18080/jak-pomagamy > /tmp/how.html
           curl -fsS http://127.0.0.1:18080/kontakt > /tmp/contact.html
+          for slug in wolontariat domy-dziecka-warszawa darowizna; do
+            page="http://127.0.0.1:18080/$slug"
+            test "$(curl -sS -o /tmp/landing.html -w '%{http_code}' "$page")" = 200
+            grep -Fq "rel=\"canonical\" href=\"https://fundacjalepszydomlepszejutro.pl/$slug\"" /tmp/landing.html
+            for suffix in / .html; do
+              test "$(curl -sS -o /dev/null -w '%{redirect_url}' "$page$suffix")" = "$page"
+            done
+          done
           curl -fsS http://127.0.0.1:18080/dla-firm > /tmp/dla-firm.html
           curl -fsS http://127.0.0.1:18080/pierwsza-gwiazdka > /tmp/pierwsza-gwiazdka.html
           curl -fsS -o /dev/null http://127.0.0.1:18080/assets/generated/hero-cinematic-v1-640.avif
