@@ -19,7 +19,7 @@ import { foundation } from '@/lib/content';
 
 const title = 'Pierwsza Gwiazdka — wolontariat pracowniczy na Święta';
 const description =
-  'Pierwsza Gwiazdka to świąteczny wolontariat pracowniczy. Fundacja wskazuje dzieci i rodziny w potrzebie i obejmuje akcję patronatem, a firma realizuje pomoc.';
+  'Prezenty dla dzieci z domu dziecka w programie Pierwsza Gwiazdka: poproś o aktualną listę potrzeb, przygotuj i przekaż paczkę. Świąteczny wolontariat pracowniczy Fundacji.';
 
 export const metadata: Metadata = {
   title,
@@ -58,7 +58,18 @@ const whatWeDo: [typeof ClipboardList, string, string][] = [
   [Warehouse, 'Mamy własny magazyn', 'Nadwyżki nie przepadają — przechowujemy je i przekazujemy w ciągu roku tam, gdzie są potrzebne.'],
 ];
 
+const giftSteps: [string, string, string][] = [
+  ['01', 'Poproś o aktualną listę potrzeb', 'Napisz lub zadzwoń pod numer 570 747 779. Wskażemy dziecko lub rodzinę i przekażemy listę z wiekiem, rozmiarami i zainteresowaniami — bez danych, po których można rozpoznać dziecko.'],
+  ['02', 'Kupuj według listy', 'Wybieraj nowe rzeczy dopasowane do wieku i rozmiaru. Jeśli czegoś nie ma w sklepie albo w liście brakuje szczegółu, zapytaj o zamiennik przed zakupem.'],
+  ['03', 'Zapakuj i opisz paczkę', 'Na kartonie umieść oznaczenie z listy, a nie imię i nazwisko dziecka. Kilka kartonów dla jednego dziecka ponumeruj: 1 z 2, 2 z 2.'],
+  ['04', 'Przekaż paczkę', 'Termin i miejsce przekazania ustalamy z Tobą. Nie wysyłaj paczki bez potwierdzenia — przed wysyłką podamy dane odbiorcy.'],
+];
+
 const faq: [string, string][] = [
+  [
+    'Jak przygotować prezent dla dziecka z domu dziecka?',
+    'Najpierw poproś Fundację o aktualną listę potrzeb. Kup nowe rzeczy według wieku, rozmiaru i zainteresowań z listy, zapakuj je i opisz karton oznaczeniem z listy, a termin i miejsce przekazania uzgodnij z Fundacją. Pojedynczy prezent możesz też przygotować w akcji Listy do Świętego Mikołaja.',
+  ],
   [
     'Czy Pierwsza Gwiazdka to to samo co paczka świąteczna?',
     'Program ma formułę świątecznego wolontariatu pracowniczego, ale nie opiera się na jednym wzorze paczki. Fundacja wskazuje odbiorców i ich potrzeby, a firma sama decyduje o zakresie zbiórki. Dlatego mówimy o zbiórce otwartej, a nie o gotowym zestawie do skompletowania.',
@@ -136,6 +147,37 @@ export default function FirstStarPage() {
               >
                 Wszystkie formy współpracy
               </a>
+            </div>
+          </div>
+        </section>
+
+
+        <section id="jak-przygotowac-prezent" className="border-b border-white/10 bg-[#0b1423] px-5 py-20 sm:px-10 lg:px-16 lg:py-28 xl:px-24" aria-labelledby="prezent-heading">
+          <div className="mx-auto max-w-content">
+            <p className="mb-5 flex items-center gap-3 text-xs font-bold uppercase tracking-[.24em] text-gold"><Gift className="h-4 w-4" aria-hidden="true" />Prezenty dla dzieci z domu dziecka</p>
+            <div className="grid items-start gap-10 lg:grid-cols-[1.1fr_.9fr]">
+              <h2 id="prezent-heading" className="font-display text-5xl font-medium leading-[.98] tracking-[-.04em] sm:text-6xl">Jak przygotować prezent dla dziecka?</h2>
+              <div className="rounded-2xl border border-gold/35 bg-gold/[.07] p-6 sm:p-7">
+                <p className="flex items-center gap-3 text-xs font-bold uppercase tracking-[.2em] text-gold"><CalendarClock className="h-4 w-4" aria-hidden="true" />Stan akcji · grudzień 2026</p>
+                <p className="mt-3 text-base leading-7 text-white/80"><strong className="text-white">Edycja świąteczna trwa.</strong> Przed zakupami napisz do nas — potwierdzimy, czy zdążymy przekazać prezent przed Świętami. Zgłoszenia po Świętach kierujemy do działań prowadzonych w ciągu roku.</p>
+              </div>
+            </div>
+            <ol className="mt-14 grid gap-px bg-white/12 md:grid-cols-2 lg:grid-cols-4">
+              {giftSteps.map(([number, heading, text]) => (
+                <li key={number} className="bg-[#0b1423] p-7">
+                  <span className="text-xs font-bold tracking-[.2em] text-gold">{number}</span>
+                  <h3 className="mt-8 font-display text-3xl font-medium leading-tight">{heading}</h3>
+                  <p className="mt-4 text-sm leading-7 text-white/60">{text}</p>
+                </li>
+              ))}
+            </ol>
+            <div className="mt-12 flex flex-col gap-6 lg:flex-row lg:items-center lg:justify-between">
+              <a href="/kontakt?temat=paczka-swiateczna#formularz" className="inline-flex min-h-14 items-center justify-center gap-3 rounded-full bg-gold px-8 py-4 text-sm font-bold uppercase tracking-[.14em] transition hover:bg-cream" style={{ color: '#05080f' }}>
+                Poproś o aktualną listę potrzeb <ArrowRight className="h-4 w-4" aria-hidden="true" />
+              </a>
+              <p className="max-w-xl text-sm leading-7 text-white/60">
+                Chcesz przygotować jeden prezent dla jednego dziecka? Wybierz list w akcji <a className="underline underline-offset-4" style={{ color: '#d8ae63' }} href="/listy-do-swietego-mikolaja">Listy do Świętego Mikołaja</a>. Więcej wskazówek: <a className="underline underline-offset-4" style={{ color: '#d8ae63' }} href="/poradniki/prezent-z-listu">prezent z listu</a> i <a className="underline underline-offset-4" style={{ color: '#d8ae63' }} href="/aktualnosci/paczka-dla-domu-dziecka">co włożyć do paczki</a>.
+              </p>
             </div>
           </div>
         </section>
