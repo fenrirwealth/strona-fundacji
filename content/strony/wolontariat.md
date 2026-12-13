@@ -1,5 +1,5 @@
 ---
-title: "Wolontariat w Warszawie — pomóż dzieciom z domów dziecka"
+title: "Wolontariat dla dzieci w Warszawie — pomóż domom dziecka"
 seoTitle: "Wolontariat w Warszawie dla dzieci | Lepszy Dom Lepsze Jutro"
 description: "Wolontariat w Warszawie przy pomocy dzieciom z domów dziecka i rodzin zastępczych: zbiórki, pakowanie darów, transport, akcje świąteczne. Zobacz, jak się zgłosić."
 lead: "Pomagamy dzieciom z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Wolontariusze są przy tym niezbędni — przy zbiórkach, pakowaniu darów, transporcie i akcjach świątecznych. Wystarczy kilka godzin w miesiącu."
@@ -7,7 +7,15 @@ eyebrow: "Wolontariat"
 image: "/assets/generated/hero-wolontariusze-v1.webp"
 imageAlt: "Wolontariusze przygotowujący wsparcie dla dzieci i rodzin — zdjęcie ilustracyjne"
 cta: "Zgłoś się do wolontariatu"
-ctaHref: "mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu"
+ctaHref: "/kontakt?temat=wolontariat#formularz"
+quickTitle: "Wolontariat dla dzieci w Warszawie — w skrócie"
+quickFacts:
+  - label: "Przy czym pomożesz teraz"
+    text: "W grudniu: pakowanie i opisywanie świątecznych paczek dla dzieci z domów dziecka i rodzin zastępczych oraz transport darów. Przez cały rok: sortowanie darów, transport i pomoc zdalna."
+  - label: "Ile czasu potrzeba"
+    text: "2–4 godziny jednorazowo, np. jeden wieczór po pracy lub sobotnie przedpołudnie. Możesz też pomagać regularnie, np. raz w miesiącu."
+  - label: "Jak się zgłosić"
+    text: "Wypełnij formularz z tematem „Wolontariat” albo zadzwoń pod numer 570 747 779. Podaj dzień, godziny i dzielnicę. Koordynator potwierdzi zadanie i miejsce."
 faq:
   - q: "Czy muszę mieć doświadczenie, żeby zostać wolontariuszem?"
     a: "Nie. Najważniejsze są realna dyspozycyjność i jedna rzecz, którą możesz wziąć na siebie. Zakres pomocy ustalamy wspólnie, w odniesieniu do prowadzonych działań."
@@ -27,7 +35,7 @@ Tak. Jeśli masz wolny jeden wieczór, podaj dzień, godziny i dzielnicę, z kt�
 
 ## Jak zostać wolontariuszem w Warszawie?
 
-Napisz do Fundacji Lepszy Dom Lepsze Jutro na adres [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu) lub zadzwoń pod numer [570 747 779](tel:+48570747779). Podaj, kiedy masz czas, w której części Warszawy możesz pomóc i jakie zadanie chcesz wykonać. Z koordynatorem ustalisz miejsce i termin. Możesz zgłosić się także na jedną akcję.
+Wypełnij [formularz zgłoszeniowy z tematem „Wolontariat”](/kontakt?temat=wolontariat#formularz), napisz do Fundacji Lepszy Dom Lepsze Jutro na adres [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu) lub zadzwoń pod numer [570 747 779](tel:+48570747779). Podaj, kiedy masz czas, w której części Warszawy możesz pomóc i jakie zadanie chcesz wykonać. Z koordynatorem ustalisz miejsce i termin. Możesz zgłosić się także na jedną akcję.
 
 ## W czym możesz pomóc
 

@@ -13,6 +13,14 @@ Domy dziecka i rodziny zastępcze najczęściej potrzebują rzeczy, które szybk
 
 > To lista typowych potrzeb zebrana z ogłoszeń placówek, rodzin zastępczych i organizacji pomocowych. Nie jest zamówieniem konkretnej placówki. Aktualne potrzeby dzieci i rodzin, którym pomaga Fundacja Lepszy Dom Lepsze Jutro, potwierdzimy przez telefon: [570 747 779](tel:+48570747779).
 
+## W skrócie: gdzie oddać zabawki i ubrania dla dzieci w Warszawie
+
+- **Co jest teraz potrzebne:** środki higieniczne, ubrania i buty w podanych rozmiarach, przybory szkolne oraz rzeczy dla najmłodszych. Aktualną listę potwierdzamy przez telefon — [570 747 779](tel:+48570747779) — albo w [formularzu kontaktowym](/kontakt?temat=biezace-potrzeby#formularz).
+- **Co trzeba uzgodnić wcześniej:** używane ubrania i zabawki, większe ilości rzeczy, meble i sprzęt. Opisz rzeczy (rodzaj, rozmiar, stan, liczba sztuk) i poczekaj na potwierdzenie, czy i komu się przydadzą.
+- **Zanim wyślesz lub przywieziesz:** zadzwoń i podaj dzielnicę, rodzaj rzeczy i termin. Adres siedziby Fundacji nie jest punktem zbiórki. Do wysyłki służy Paczkomat WAW552M — dane odbiorcy podamy przed nadaniem paczki.
+
+Krok po kroku opisujemy to w poradniku [Gdzie oddać zabawki i ubrania w Warszawie?](/poradniki/przekazanie-rzeczy).
+
 ## Higiena i codzienność
 
 Te rzeczy kończą się najszybciej i są potrzebne przez cały rok. Zbiórki na rzecz domów dziecka często skupiają się właśnie na chemii, środkach czystości i kosmetykach codziennego użytku.

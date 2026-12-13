@@ -11,6 +11,10 @@ draft: false
 
 Aby zostać rodziną zastępczą, zgłoś się do organizatora rodzinnej pieczy zastępczej w swoim powiecie — najczęściej jest to powiatowe centrum pomocy rodzinie (PCPR). Organizator sprawdzi, czy spełniasz warunki ustawowe, i wyda wstępną kwalifikację. Następnie przejdziesz bezpłatne szkolenie, a po nim otrzymasz zaświadczenie kwalifikacyjne. Dziecko zostaje umieszczone w rodzinie zastępczej na podstawie postanowienia sądu.
 
+**Pierwszy krok:** zgłoś się do organizatora rodzinnej pieczy zastępczej w swoim powiecie i poproś o wstępną kwalifikację — możesz zacząć od telefonu lub wizyty. **W Warszawie** rodzinną pieczą zastępczą zajmuje się [Warszawskie Centrum Pomocy Rodzinie](https://www.wcpr.pl) (WCPR). Przed wizytą sprawdź na stronie WCPR aktualny adres i godziny przyjęć kandydatów.
+
+Nie możesz teraz stworzyć rodziny zastępczej? [Zobacz, jak wesprzeć rodzinę zastępczą](/poradniki/pomoc-rodzinie-zastepczej) zakupem konkretnej rzeczy albo [zapytaj Fundację o potrzeby rodzin](/kontakt?temat=biezace-potrzeby#formularz).
+
 > Artykuł omawia przepisy ustawy z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (tekst jednolity: Dz.U. z 2026 r. poz. 980) według stanu na 1 grudnia 2026 r. Ma charakter informacyjny. Szczegóły procedury, wymagane dokumenty i terminy szkoleń ustala organizator pieczy w Twoim powiecie.
 
 ## Rodzina zastępcza a adopcja
@@ -118,7 +122,7 @@ Tak. Udział w procedurze nie zobowiązuje do przyjęcia dziecka.
 
 ## Jak możesz pomóc, jeśli nie zostaniesz rodziną zastępczą
 
-Nie każdy może stworzyć dziecku dom. Każdy może za to wesprzeć rodziny, które to robią. Fundacja Lepszy Dom Lepsze Jutro pomaga dzieciom z domów dziecka i rodzin zastępczych. Sprawdź, [czego najczęściej potrzebują placówki i rodziny](/aktualnosci/czego-potrzebuja-domy-dziecka). Możesz też włączyć się w program [Pierwsza Gwiazdka](/pierwsza-gwiazdka) albo [przekazać darowiznę](/aktualnosci/odliczenie-darowizny-od-podatku).
+Nie każdy może stworzyć dziecku dom. Każdy może za to wesprzeć rodziny, które to robią. Fundacja Lepszy Dom Lepsze Jutro pomaga dzieciom z domów dziecka i rodzin zastępczych. Sprawdź, [czego najczęściej potrzebują placówki i rodziny](/aktualnosci/czego-potrzebuja-domy-dziecka). Możesz [kupić rzecz, której potrzebuje konkretna rodzina zastępcza](/poradniki/pomoc-rodzinie-zastepczej), [przygotować prezent dla dziecka](/pierwsza-gwiazdka#jak-przygotowac-prezent), włączyć firmę w program [Pierwsza Gwiazdka](/pierwsza-gwiazdka) albo [przekazać darowiznę](/darowizna).
 
 ## Źródła
 
@@ -131,5 +135,7 @@ Nie każdy może stworzyć dziecku dom. Każdy może za to wesprzeć rodziny, kt
 
 ## Zobacz też
 
+- [Rodzina zastępcza zawodowa — wynagrodzenie, warunki, umowa](/aktualnosci/rodzina-zastepcza-zawodowa)
+- [Jak wesprzeć rodzinę zastępczą](/poradniki/pomoc-rodzinie-zastepczej)
 - [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
 - [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)

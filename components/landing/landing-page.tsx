@@ -52,6 +52,12 @@ export function LandingPage({ slug }: { slug: string }) {
             ? <a href={page.ctaHref} target="_blank" rel="noopener noreferrer" className={ctaClass} style={ctaStyle}>{page.cta}<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>
             : page.ctaHref.startsWith('/') ? <Link href={page.ctaHref} className={ctaClass} style={ctaStyle}>{page.cta}<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></Link>
             : <a href={page.ctaHref} className={ctaClass} style={ctaStyle}>{page.cta}<ArrowUpRight className="h-4 w-4" aria-hidden="true" /></a>}</div>}
+          {page.quickFacts.length > 0 && <section className="mt-12 rounded-[1.5rem] border border-gold/30 bg-gold/[.06] p-6 sm:p-8" aria-labelledby="quick-facts">
+            <p id="quick-facts" className="text-xs font-bold uppercase tracking-[.2em] text-gold" style={{ margin: 0 }}>{page.quickTitle || 'W skrócie'}</p>
+            <dl className="mt-6 grid gap-6 sm:grid-cols-3">
+              {page.quickFacts.map(item => <div key={item.label}><dt className="text-sm font-bold text-white">{item.label}</dt><dd className="mt-2 text-sm leading-7 text-white/70">{item.text}</dd></div>)}
+            </dl>
+          </section>}
           {page.bankAccount && <BankAccount />}
         </div>
         {page.image && <figure className="mx-auto my-16 max-w-4xl overflow-hidden rounded-[1.5rem] border border-white/10 bg-white/[.04] shadow-[0_35px_120px_rgba(0,0,0,.5)] sm:my-24 sm:rounded-[2rem]">

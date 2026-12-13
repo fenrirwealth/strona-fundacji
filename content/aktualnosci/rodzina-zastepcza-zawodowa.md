@@ -13,6 +13,8 @@ Rodzina zastępcza zawodowa to rodzina, która opiekuje się dziećmi na podstaw
 
 > Stan prawny na 1 grudnia 2026 r. Podstawa: ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (t.j. Dz.U. z 2026 r. poz. 980). Tekst ma charakter informacyjny. Warunki umowy i wynagrodzenie w Twoim powiecie ustala starosta — zapytaj organizatora rodzinnej pieczy zastępczej (najczęściej PCPR).
 
+**Pierwszy krok:** zgłoś się do organizatora rodzinnej pieczy zastępczej w swoim powiecie — w Warszawie jest to [Warszawskie Centrum Pomocy Rodzinie](https://www.wcpr.pl) (WCPR). Ogólne warunki i etapy opisujemy w poradniku [Jak zostać rodziną zastępczą?](/aktualnosci/jak-zostac-rodzina-zastepcza)
+
 ## Zawodowa czy niezawodowa — różnice
 
 | | Rodzina niezawodowa | Rodzina zawodowa |
@@ -72,7 +74,7 @@ Ustawa określa minimum niezależnie od liczby dzieci. Niektóre powiaty uzależ
 
 ## Jak wspieramy rodziny zastępcze
 
-Fundacja Lepszy Dom Lepsze Jutro pomaga rodzinom zastępczym i placówkom, przekazując dary rzeczowe przez cały rok — także rodzinom pełniącym funkcję pogotowia, do których dzieci trafiają nagle i bez własnych rzeczy. Zobacz, [czego najczęściej potrzebują](/aktualnosci/czego-potrzebuja-domy-dziecka).
+Fundacja Lepszy Dom Lepsze Jutro pomaga rodzinom zastępczym i placówkom, przekazując dary rzeczowe przez cały rok — także rodzinom pełniącym funkcję pogotowia, do których dzieci trafiają nagle i bez własnych rzeczy. Zobacz, [czego najczęściej potrzebują](/aktualnosci/czego-potrzebuja-domy-dziecka), sprawdź, [jak wesprzeć rodzinę zastępczą zakupem konkretnej rzeczy](/poradniki/pomoc-rodzinie-zastepczej), albo [zapytaj o aktualne potrzeby rodzin](/kontakt?temat=biezace-potrzeby#formularz).
 
 ## Źródła
 
@@ -86,5 +88,7 @@ Fundacja Lepszy Dom Lepsze Jutro pomaga rodzinom zastępczym i placówkom, przek
 
 ## Zobacz też
 
+- [Jak zostać rodziną zastępczą? Warunki, etapy i świadczenia](/aktualnosci/jak-zostac-rodzina-zastepcza)
+- [Jak wesprzeć rodzinę zastępczą](/poradniki/pomoc-rodzinie-zastepczej)
 - [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
 - [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
