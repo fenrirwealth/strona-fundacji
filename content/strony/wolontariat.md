@@ -21,6 +21,10 @@ faq:
     a: "Fundacja działa w Warszawie. Miejsce konkretnego zadania ustalasz z koordynatorem — nie każde zadanie odbywa się w siedzibie Fundacji."
 ---
 
+## Czy można pomóc jednorazowo po pracy?
+
+Tak. Jeśli masz wolny jeden wieczór, podaj dzień, godziny i dzielnicę, z której dojeżdżasz. Zapytaj, czy w tym czasie przyda się pomoc przy sortowaniu lub pakowaniu. [Zobacz przykładowe zgłoszenie na wolontariat w Warszawie](/poradniki/pierwszy-wolontariat).
+
 ## Jak zostać wolontariuszem w Warszawie?
 
 Napisz do Fundacji Lepszy Dom Lepsze Jutro na adres [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu) lub zadzwoń pod numer [570 747 779](tel:+48570747779). Podaj, kiedy masz czas, w której części Warszawy możesz pomóc i jakie zadanie chcesz wykonać. Z koordynatorem ustalisz miejsce i termin. Możesz zgłosić się także na jedną akcję.

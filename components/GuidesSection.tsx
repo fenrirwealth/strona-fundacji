@@ -1,3 +1,4 @@
+import { bindWords, topics } from '@/app/poradniki/topics';
 import { getPosts } from '@/lib/news-content.mjs';
 
 // Kategorie wpisów CMS traktowane jako poradniki (treści evergreen).
@@ -16,10 +17,17 @@ export function GuidesSection() {
         <div className="max-w-3xl">
           <p className="mb-5 text-xs font-bold uppercase tracking-[.25em] text-gold">Poradniki</p>
           <h2 id="guides-heading" className="font-display text-5xl font-medium leading-[.96] tracking-[-.035em] text-cream sm:text-6xl">Jak mądrze pomagać dzieciom i rodzinom</h2>
-          <p className="mt-7 max-w-2xl text-base leading-8 text-white/60">Fundacja Lepszy Dom Lepsze Jutro z Warszawy wspiera dzieci z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Sprawdź, co spakować do paczki, jak zgłosić się do wolontariatu lub zorganizować zbiórkę w pracy.</p>
+          <p className="mt-7 max-w-2xl text-base leading-8 text-white/80 sm:text-justify">Fundacja Lepszy Dom Lepsze Jutro z Warszawy wspiera dzieci z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Sprawdź, co spakować do paczki, jak zgłosić się do wolontariatu lub zorganizować zbiórkę w pracy.</p>
         </div>
         <a href="/poradniki" className="inline-flex min-h-12 shrink-0 items-center gap-3 text-sm font-bold uppercase tracking-[.14em] text-gold transition hover:text-cream">Wszystkie poradniki <span aria-hidden="true">→</span></a>
       </div>
+      <nav aria-label="Pomoc dzieciom w Warszawie" className="mt-10 grid gap-x-10 sm:grid-cols-2">
+        {topics.map(({slug, shortTitle}) => (
+          <a key={slug} href={`/poradniki/${slug}`} className="flex items-center justify-between gap-4 border-b border-white/20 py-5 text-base font-semibold leading-6 text-cream hover:text-gold">
+            {bindWords(shortTitle)}<span className="text-gold" aria-hidden="true">→</span>
+          </a>
+        ))}
+      </nav>
       <ul className="mt-14 grid gap-5 md:grid-cols-2 lg:grid-cols-3">
         {guides.map(guide => <li key={guide.slug}>
           <a href={`/aktualnosci/${guide.slug}`} className="group flex h-full flex-col rounded-3xl border border-white/10 bg-white/[.035] p-7 transition hover:border-gold/40 hover:bg-white/[.06]">

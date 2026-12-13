@@ -21,6 +21,10 @@ faq:
     a: "Fundacja ma własny magazyn. Nadwyżki przechowujemy i przekazujemy w ciągu roku kolejnym potrzebującym."
 ---
 
+## Gdzie oddać rzeczy dla dzieci w Warszawie?
+
+Jeśli masz już zabawki lub ubrania, [sprawdź, jak zgłosić dary i uzgodnić miejsce przekazania](/poradniki/przekazanie-rzeczy). W pierwszej wiadomości wystarczą dzielnica, liczba rzeczy i ich stan. Gdy chcesz wesprzeć konkretną potrzebę, zobacz też, [jak przygotować pomoc dla rodziny zastępczej](/poradniki/pomoc-rodzinie-zastepczej).
+
 ## Jak przygotować paczkę dla domu dziecka w Warszawie?
 
 Przed zakupami zadzwoń do Fundacji Lepszy Dom Lepsze Jutro pod numer **570 747 779**. Zapytaj, czego teraz brakuje, ile sztuk potrzeba oraz gdzie i kiedy przekazać paczkę. Jeśli chcesz kupić buty lub ubrania, potwierdź rozmiary.
