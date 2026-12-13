@@ -1,59 +1,59 @@
 ---
-title: "Listy do Mikołaja od dzieci z domów dziecka: jak to działa"
+title: "Letters to Santa from children in children's homes: how it works"
 date: "2026-12-01T09:10:00+01:00"
-category: "Święta"
-filters: ["Święta"]
-excerpt: "Dzieci z placówek opiekuńczo-wychowawczych piszą listy do Mikołaja. Sprawdź, jak wybrać list w portalu Fundacji, zarezerwować go i przygotować prezent."
+category: "Christmas"
+filters: ["Christmas"]
+excerpt: "Children from care facilities write letters to Santa. See how to choose a letter on the Foundation's portal, reserve it and prepare a gift."
 image: "/assets/aktualnosci/swieta-2025-169-dzieci.jpg"
-imageAlt: "Grafika podsumowująca świąteczną akcję Fundacji: prezenty dla dzieci z 18 placówek oraz rodzin zastępczych"
+imageAlt: "A graphic summarising the Foundation's Christmas campaign: gifts for children from 18 care facilities and foster families"
 draft: false
 ---
 
-W akcji Fundacji Lepszy Dom Lepsze Jutro dzieci z placówek opiekuńczo-wychowawczych piszą listy do Świętego Mikołaja. Ty wybierasz jeden z nich w portalu Fundacji, rezerwujesz go i kupujesz prezent zgodnie z jego treścią. Dzięki rezerwacji wiadomo, że list został już wybrany i nikt inny nie przygotuje tego samego prezentu.
+In the Lepszy Dom Lepsze Jutro Foundation's campaign, children from care facilities write letters to Santa. You choose one of them on the Foundation's portal, reserve it and buy a gift based on what it says. The reservation shows that the letter has already been chosen, so no one else prepares the same gift.
 
-## Jak to działa — trzy kroki
+## How it works — three steps
 
-1. **Wybierz list.** Otwórz [portal Fundacji](https://portal.fundacjalepszydomlepszejutro.pl) i przejrzyj dostępne listy.
-2. **Zarezerwuj go.** Rezerwacja oznacza, że ten list jest już Twój.
-3. **Przygotuj prezent.** Kup to, o czym dziecko napisało w liście, i zapakuj prezent.
+1. **Choose a letter.** Open the [Foundation's portal](https://portal.fundacjalepszydomlepszejutro.pl) (in Polish) and browse the available letters.
+2. **Reserve it.** A reservation means this letter is now yours.
+3. **Prepare the gift.** Buy what the child wrote about in the letter and wrap the gift.
 
-Sposób przekazania prezentu ustalamy z darczyńcą. Jeśli masz pytania, zadzwoń: [570 747 779](tel:+48570747779).
+We agree how the gift will be handed over with each donor. If you have questions, call [+48 570 747 779](tel:+48570747779).
 
-## Dlaczego list, a nie paczka „w ciemno”?
+## Why a letter rather than a package “in the dark”?
 
-Paczka przygotowana bez wiedzy o odbiorcy często mija się z jego potrzebami. List pokazuje, co dziecko lubi i o czym marzy — klocki do zbudowania wymarzonego miasta, książkę pełną przygód albo grę na wspólne wieczory. Dziecko dostaje wtedy prezent, który wybrało samo, a nie przypadkowy upominek.
+A package prepared without knowing the recipient often misses their needs. A letter shows what a child likes and dreams of — bricks to build a dream city, a book full of adventures or a game for evenings together. The child then receives a gift they chose themselves, not a random present.
 
-## Jak wybrać list, który dasz radę spełnić?
+## How to choose a letter you can fulfil
 
-- **Przeczytaj cały list przed rezerwacją.** Zwróć uwagę na wiek dziecka i to, o co prosi.
-- **Wybierz list w swoim zasięgu.** Lepiej spełnić jeden list w całości niż kilka po części.
-- **Kupuj to, co jest w liście.** Jeśli czegoś nie da się kupić, skontaktuj się z Fundacją przed zakupem zamiennika.
-- **Dołącz kartkę.** Kilka ciepłych słów wystarczy. Podpowiedzi znajdziesz w tekście [Życzenia świąteczne dla dzieci](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
+- **Read the whole letter before reserving it.** Note the child's age and what they are asking for.
+- **Choose a letter within your means.** It's better to fulfil one letter in full than several partly.
+- **Buy what is in the letter.** If something can't be bought, contact the Foundation before buying a replacement.
+- **Add a card.** A few warm words are enough. You'll find ideas in [Christmas wishes for children](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
 
-## Pytania i odpowiedzi
+## Questions and answers
 
-### Kto pisze listy?
+### Who writes the letters?
 
-Listy przygotowują dzieci z placówek opiekuńczo-wychowawczych.
+The letters are written by children from care facilities.
 
-### Gdzie wybieram list?
+### Where do I choose a letter?
 
-W portalu Fundacji: [portal.fundacjalepszydomlepszejutro.pl](https://portal.fundacjalepszydomlepszejutro.pl).
+On the Foundation's portal: [portal.fundacjalepszydomlepszejutro.pl](https://portal.fundacjalepszydomlepszejutro.pl).
 
-### Co oznacza rezerwacja?
+### What does a reservation mean?
 
-Rezerwacja wskazuje, że dany list został już wybrany przez darczyńcę.
+A reservation shows that a donor has already chosen that letter.
 
-### Nie znalazłem listu dla siebie. Jak jeszcze mogę pomóc?
+### I didn't find a letter for me. How else can I help?
 
-Możesz przygotować [paczkę dla domu dziecka](/aktualnosci/paczka-dla-domu-dziecka) w ramach Świątecznej Zbiórki Pełnej Miłości albo [wesprzeć zbiórkę na Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26).
+You can prepare a [package for a children's home](/aktualnosci/paczka-dla-domu-dziecka) as part of the Christmas Collection Full of Love or [support the fundraiser on Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26).
 
-### Czy firma może wziąć udział w akcji?
+### Can a company take part?
 
-Tak. Zbiórki pracownicze prowadzimy w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+Yes. We run employee collections in the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme.
 
-## Zobacz też
+## See also
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)
+- [Make a donation — bank details](/darowizna)

@@ -1,57 +1,59 @@
 ---
-title: "Wolontariat w Warszawie: pomoc dzieciom i domom dziecka. Jak się zgłosić?"
+title: "Freiwilligenarbeit in Warschau: Hilfe für Kinder und Kinderheime. Wie meldet man sich?"
 date: "2026-11-26T20:15:00+01:00"
-category: "Wolontariat"
-filters: ["Współprace"]
-excerpt: "Szukasz wolontariatu w Warszawie lub w domu dziecka? Sprawdź, jak napisać do Fundacji, określić swoją dostępność i ustalić formę pomocy dzieciom i rodzinom."
+category: "Freiwilligenarbeit"
+filters: ["Kooperationen"]
+excerpt: "Sie suchen ein Ehrenamt in Warschau oder in einem Kinderheim? So schreiben Sie der Stiftung, geben Ihre Verfügbarkeit an und vereinbaren die Form der Hilfe für Kinder und Familien."
 image: "/assets/aktualnosci/przekazanie-darow.webp"
-imageAlt: "Przekazanie darów w ramach działań Fundacji"
+imageAlt: "Übergabe von Spenden im Rahmen der Tätigkeit der Stiftung"
 draft: false
 ---
 
-Masz wolną sobotę i samochód. Albo dwie godziny w tygodniu i doświadczenie w organizowaniu zbiórek. W obu przypadkach możesz napisać do Fundacji Lepszy Dom Lepsze Jutro. Najważniejsze pytanie na początek brzmi „Przy którym z obecnych działań przyda się to, co umiem?”.
+Sie haben einen freien Samstag und ein Auto. Oder zwei Stunden pro Woche und Erfahrung mit Sammelaktionen. In beiden Fällen können Sie der Stiftung Lepszy Dom Lepsze Jutro schreiben. Die wichtigste Frage zu Beginn lautet: „Bei welcher der aktuellen Aktivitäten ist das nützlich, was ich kann?“
 
-## Wolontariat w Warszawie — od czego zacząć?
+> Wir arbeiten auf Polnisch, Sie können uns aber gern auf Englisch schreiben.
 
-Wszystkie formy pomocy opisujemy na stronie [Wolontariat w Warszawie](/wolontariat).
+## Freiwilligenarbeit in Warschau — wo anfangen?
 
-Zacznij od wyboru formy zaangażowania, którą możesz utrzymać w swoim kalendarzu. Jednorazowa pomoc przy akcji i regularne zadanie wymagają innych ustaleń. Napisz, czy interesuje Cię przygotowanie darów, wsparcie organizacyjne, transport czy wykorzystanie konkretnej umiejętności. Fundacja odpowie, czy propozycja pasuje do aktualnych potrzeb.
+Alle Formen der Hilfe beschreiben wir auf der Seite [Freiwilligenarbeit in Warschau](/wolontariat).
 
-Jeśli szukasz działań w Warszawie, dopisz dzielnicę albo obszar, w którym możesz się przemieszczać. Informacja o dojeździe ułatwia zaplanowanie pomocy. Miejsce siedziby organizacji nie musi być miejscem realizacji każdego zadania — adres i termin ustal z koordynatorem.
+Wählen Sie zuerst eine Form des Engagements, die Sie in Ihrem Kalender durchhalten können. Einmalige Hilfe bei einer Aktion und eine regelmäßige Aufgabe erfordern unterschiedliche Absprachen. Schreiben Sie, ob Sie das Vorbereiten von Spenden, organisatorische Unterstützung, Transport oder eine bestimmte Fähigkeit interessiert. Die Stiftung antwortet, ob Ihr Angebot zum aktuellen Bedarf passt.
 
-## Co napisać w zgłoszeniu?
+Wenn Sie Aufgaben in Warschau suchen, nennen Sie den Stadtteil oder das Gebiet, in dem Sie unterwegs sein können. Angaben zur Anfahrt erleichtern die Planung. Der Sitz der Organisation muss nicht der Ort jeder Aufgabe sein — Adresse und Termin klären Sie mit der Koordination.
 
-Podaj miejscowość, realną dyspozycyjność i jedną rzecz, którą możesz wziąć na siebie. „W listopadzie i grudniu mogę pomóc w dwie soboty w Warszawie” daje koordynatorowi więcej informacji niż „pomogę we wszystkim”. Jeśli proponujesz transport, podaj orientacyjny obszar przejazdu. Jeśli chcesz zorganizować zbiórkę w pracy, napisz, ile osób rozważa udział i kiedy możecie zacząć.
+## Was schreibt man in die Bewerbung?
 
-Możesz skorzystać z takiej wiadomości:
+Nennen Sie Ihren Ort, Ihre realistische Verfügbarkeit und eine Sache, die Sie übernehmen können. „Im November und Dezember kann ich an zwei Samstagen in Warschau helfen“ sagt der Koordination mehr als „Ich helfe bei allem“. Wenn Sie Transport anbieten, nennen Sie das ungefähre Fahrgebiet. Wenn Sie eine Sammlung bei der Arbeit organisieren möchten, schreiben Sie, wie viele Personen eine Teilnahme erwägen und wann Sie beginnen könnten.
 
-> Dzień dobry! Mieszkam w Warszawie. W przyszłym miesiącu mam dwa wolne sobotnie przedpołudnia. Lubię porządkować rzeczy i mogę pomóc przy przygotowaniu darów, jeśli jest taka potrzeba. Czy przy którejś z obecnych akcji przyda się taka pomoc? Najłatwiej odpisać mi na ten adres.
+Sie können eine solche Nachricht verwenden:
 
-## Czy wolontariat oznacza wizytę w domu dziecka?
+> Guten Tag! Ich wohne in Warschau. Nächsten Monat habe ich zwei freie Samstagvormittage. Ich sortiere gern und kann beim Vorbereiten von Spenden helfen, falls Bedarf besteht. Ist solche Hilfe bei einer der aktuellen Aktionen nützlich? Am einfachsten antworten Sie mir an diese Adresse.
 
-Zgłoszenie do Fundacji rozpoczyna rozmowę o aktualnych działaniach. Jeżeli interesuje Cię konkretnie praca z dziećmi, napisz o tym wprost i zapytaj o możliwość takiego zaangażowania, zasady oraz przygotowanie. Poczekaj na ustalenie zakresu, miejsca i terminu, zanim zaplanujesz wizytę.
+## Bedeutet Freiwilligenarbeit einen Besuch im Kinderheim?
 
-Pomoc przy samej organizacji akcji również ma konkretny efekt. Dobrze opisana paczka jest łatwiejsza do przekazania właściwemu odbiorcy. Zbiórka zespołowa rozpoczęta od pytania o potrzeby pozwala uniknąć zakupu kilku takich samych rzeczy. Jeśli właśnie w tym czujesz się dobrze, zaznacz to już w pierwszej wiadomości.
+Eine Meldung bei der Stiftung beginnt ein Gespräch über die aktuellen Aktivitäten. Wenn Sie sich speziell für die Arbeit mit Kindern interessieren, schreiben Sie das direkt und fragen Sie nach Möglichkeiten, Regeln und Vorbereitung. Warten Sie auf die Klärung von Umfang, Ort und Termin, bevor Sie einen Besuch planen.
 
-## Wolontariat pracowniczy i pomoc zespołowa
+Auch die Hilfe bei der Organisation einer Aktion hat eine konkrete Wirkung. Ein gut beschriftetes Paket lässt sich leichter dem richtigen Empfänger übergeben. Eine Teamsammlung, die mit der Frage nach dem Bedarf beginnt, vermeidet den Kauf mehrerer gleicher Dinge. Wenn Sie sich genau dabei wohlfühlen, erwähnen Sie es schon in der ersten Nachricht.
 
-Zgłoszenie może wysłać również osoba koordynująca działania w firmie. Warto podać orientacyjną liczbę uczestników, dostępny czas i rodzaj wsparcia. Pracownicy mogą rozważyć zbiórkę potrzebnych rzeczy, pomoc logistyczną albo pracę zgodną ze swoimi kompetencjami. Zakres i sposób przekazania pomocy ustalamy przed rozpoczęciem akcji. [Zobacz możliwości współpracy dla firm](/dla-firm).
+## Corporate Volunteering und Teamhilfe
 
-## O co zapytać przed pierwszym zadaniem?
+Auch eine Person, die Aktivitäten im Unternehmen koordiniert, kann sich melden. Hilfreich sind die ungefähre Zahl der Teilnehmenden, die verfügbare Zeit und die Art der Unterstützung. Mitarbeitende können eine Sammlung benötigter Sachen, logistische Hilfe oder Arbeit passend zu ihren Kompetenzen erwägen. Umfang und Art der Übergabe vereinbaren wir vor Beginn der Aktion. [Möglichkeiten der Zusammenarbeit für Unternehmen](/dla-firm).
 
-- Jakie działanie jest obecnie potrzebne i kto je koordynuje?
-- Ile czasu wymaga zadanie i gdzie będzie realizowane?
-- Jakie przygotowanie oraz zasady obowiązują przy tej formie pomocy?
-- Co zrobić, jeśli zmieni się moja dostępność?
+## Was fragt man vor der ersten Aufgabe?
 
-W przypadku bezpośredniego kontaktu z dziećmi najpierw ustala się możliwość udziału, wymagania i zasady organizatora. Nie umawiaj wizyty w placówce samodzielnie na podstawie opisu akcji w internecie. Jeśli pytasz o udział osoby niepełnoletniej, podaj jej wiek i zapytaj o warunki; sam artykuł nie jest potwierdzeniem przyjęcia do wolontariatu.
+- Welche Tätigkeit wird gerade gebraucht und wer koordiniert sie?
+- Wie viel Zeit erfordert die Aufgabe und wo findet sie statt?
+- Welche Vorbereitung und Regeln gelten für diese Form der Hilfe?
+- Was tue ich, wenn sich meine Verfügbarkeit ändert?
 
-## Gdzie się zgłosić?
+Bei direktem Kontakt mit Kindern werden zuerst die Möglichkeit der Teilnahme, die Anforderungen und die Regeln des Veranstalters geklärt. Vereinbaren Sie keinen Besuch in einer Einrichtung selbst auf Grundlage einer Aktionsbeschreibung im Internet. Wenn Sie nach der Teilnahme einer minderjährigen Person fragen, nennen Sie ihr Alter und fragen Sie nach den Bedingungen; dieser Artikel ist keine Bestätigung der Aufnahme als Freiwillige(r).
 
-W formularzu kontaktowym Fundacji wybierz temat „Wolontariat”. Opisz to, co możesz zaoferować, i zapytaj o następny krok. Jeśli możesz pomóc tylko raz, podaj konkretny dzień. [Napisz do Fundacji w sprawie wolontariatu](/kontakt).
+## Wo meldet man sich?
 
-## Zobacz też
+Wählen Sie im Kontaktformular der Stiftung das Thema „Freiwilligenarbeit“. Beschreiben Sie, was Sie anbieten können, und fragen Sie nach dem nächsten Schritt. Wenn Sie nur einmal helfen können, nennen Sie einen konkreten Tag. [Schreiben Sie der Stiftung wegen Freiwilligenarbeit](/kontakt?temat=wolontariat#formularz).
 
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+## Siehe auch
+
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Spenden — Überweisungsdaten](/darowizna)

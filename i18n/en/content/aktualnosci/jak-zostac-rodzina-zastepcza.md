@@ -1,135 +1,143 @@
 ---
-title: "Jak zostać rodziną zastępczą? Warunki, etapy i świadczenia"
+title: "How to become a foster family in Poland? Conditions, stages and benefits"
 date: "2026-12-01T13:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Kto może stworzyć rodzinę zastępczą, jakie warunki trzeba spełnić, jak wygląda kwalifikacja i szkolenie oraz jakie świadczenia przysługują od 1 czerwca 2026 r."
+category: "Guide"
+filters: ["Partnerships"]
+excerpt: "Who can form a foster family, what conditions must be met, what qualification and training look like and which benefits apply from 1 June 2026."
 image: "/assets/aktualnosci/zima-w-domu-dziecka-3.webp"
-imageAlt: "Łóżko z pościelą przygotowane dla dziecka"
+imageAlt: "A bed with bedding prepared for a child"
 draft: false
 ---
 
-Aby zostać rodziną zastępczą, zgłoś się do organizatora rodzinnej pieczy zastępczej w swoim powiecie — najczęściej jest to powiatowe centrum pomocy rodzinie (PCPR). Organizator sprawdzi, czy spełniasz warunki ustawowe, i wyda wstępną kwalifikację. Następnie przejdziesz bezpłatne szkolenie, a po nim otrzymasz zaświadczenie kwalifikacyjne. Dziecko zostaje umieszczone w rodzinie zastępczej na podstawie postanowienia sądu.
+> This guide describes the Polish foster care system.
 
-> Artykuł omawia przepisy ustawy z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (tekst jednolity: Dz.U. z 2026 r. poz. 980) według stanu na 1 grudnia 2026 r. Ma charakter informacyjny. Szczegóły procedury, wymagane dokumenty i terminy szkoleń ustala organizator pieczy w Twoim powiecie.
+To become a foster family, contact the family foster care organiser in your county — usually the county family support centre (PCPR). The organiser will check whether you meet the statutory conditions and issue a preliminary qualification. You then complete free training, after which you receive a qualification certificate. A child is placed in a foster family by court decision.
 
-## Rodzina zastępcza a adopcja
+**First step:** contact the family foster care organiser in your county and ask for a preliminary qualification — you can start with a phone call or a visit. **In Warsaw**, family foster care is handled by the [Warsaw Family Support Centre](https://www.wcpr.pl) (WCPR). Before visiting, check the current address and candidate office hours on the WCPR website.
 
-Rodzina zastępcza zapewnia dziecku dom na czas, gdy nie może ono wychowywać się z rodzicami. Dziecko zachowuje więź z rodziną biologiczną. Może do niej wrócić, zostać przysposobione albo usamodzielnić się po osiągnięciu pełnoletności. Adopcja tworzy natomiast trwałą, prawną relację rodzic–dziecko. Rodzina zastępcza otrzymuje świadczenia na utrzymanie dziecka, a rodzice adopcyjni — nie.
+Can't form a foster family right now? [See how to support a foster family](/poradniki/pomoc-rodzinie-zastepczej) by buying a specific item, or [ask the Foundation about families' needs](/kontakt?temat=biezace-potrzeby#formularz).
 
-## Rodzaje rodzinnej pieczy zastępczej
+> This article discusses the Act of 9 June 2011 on family support and the foster care system (consolidated text: Journal of Laws 2026, item 980) as of 1 December 2026. It is for information only. Procedure details, required documents and training dates are set by the foster care organiser in your county.
 
-| Forma | Kto ją tworzy | Najważniejsze cechy |
+## Foster care and adoption
+
+A foster family gives a child a home while they cannot be raised by their parents. The child keeps their bond with their biological family. They may return to it, be adopted or become independent on reaching adulthood. Adoption, by contrast, creates a permanent legal parent–child relationship. A foster family receives benefits for the child's maintenance; adoptive parents do not.
+
+## Types of family foster care
+
+| Form | Who forms it | Key features |
 |---|---|---|
-| Rodzina zastępcza spokrewniona | Wstępni dziecka (np. dziadkowie) lub rodzeństwo | Szkolenie może odbywać się według indywidualnego programu |
-| Rodzina zastępcza niezawodowa | Osoby niespokrewnione lub dalsza rodzina (np. ciocia, wujek) | Wymagany stały dochód |
-| Rodzina zastępcza zawodowa | Osoby po szkoleniu, które zawierają umowę ze starostą | Wynagrodzenie; także formy specjalistyczne i pogotowie rodzinne |
-| Rodzinny dom dziecka | Osoba lub małżonkowie prowadzący dom na podstawie umowy | Do 8 dzieci jednocześnie |
+| Kinship foster family | The child's ascendants (e.g. grandparents) or siblings | Training can follow an individual programme |
+| Non-professional foster family | Unrelated people or more distant relatives (e.g. an aunt or uncle) | Stable income required |
+| Professional foster family | Trained people who sign a contract with the starosta | Paid; also specialist forms and emergency foster care |
+| Family children's home | A person or couple running a home under a contract | Up to 8 children at once |
 
-W rodzinie zastępczej może przebywać jednocześnie nie więcej niż troje dzieci. Ustawa przewiduje wyjątki, m.in. dla licznego rodzeństwa.
+No more than three children may stay in a foster family at once. The act provides exceptions, including for large sibling groups.
 
-## Kto może zostać rodziną zastępczą
+## Who can become a foster family
 
-Rodzinę zastępczą mogą tworzyć małżonkowie albo osoba, która nie pozostaje w związku małżeńskim. Nie musisz mieć własnych dzieci, a do kwalifikacji przystępują również osoby samotne. Kandydaci muszą:
+A foster family can be formed by a married couple or by a person who is not married. You don't need children of your own, and single people also apply for qualification. Candidates must:
 
-- dawać rękojmię należytego wykonywania zadań rodziny zastępczej;
-- nie być i nigdy nie być pozbawieni władzy rodzicielskiej, a ich władza rodzicielska nie może być ograniczona ani zawieszona;
-- wypełniać obowiązek alimentacyjny, jeśli taki obowiązek wynika z tytułu egzekucyjnego;
-- mieć pełną zdolność do czynności prawnych;
-- przedstawić zaświadczenie lekarza podstawowej opieki zdrowotnej o braku przeciwwskazań zdrowotnych oraz opinię psychologa o predyspozycjach i motywacji;
-- przebywać na terytorium Polski;
-- zapewnić warunki bytowe i mieszkaniowe, które pozwolą zaspokoić indywidualne potrzeby dziecka: rozwój emocjonalny, fizyczny i społeczny, edukację, rozwój zainteresowań oraz wypoczynek;
-- nie figurować w Rejestrze Sprawców Przestępstw na Tle Seksualnym.
+- guarantee that they will properly carry out the tasks of a foster family;
+- not be and never have been deprived of parental authority, and their parental authority must not be limited or suspended;
+- meet any maintenance obligation arising from an enforcement order;
+- have full legal capacity;
+- present a certificate from a primary care doctor confirming no health contraindications and a psychologist's opinion on their aptitude and motivation;
+- reside in Poland;
+- provide living and housing conditions that meet the child's individual needs: emotional, physical and social development, education, development of interests and rest;
+- not be listed in the Register of Sex Offenders.
 
-Kandydaci na rodzinę zastępczą **niezawodową lub zawodową** albo do prowadzenia rodzinnego domu dziecka nie mogą być skazani prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe. Rodzina **niezawodowa** musi też mieć stały dochód.
+Candidates for a **non-professional or professional** foster family or for running a family children's home may not have a final conviction for an intentional crime or intentional fiscal offence. A **non-professional** family must also have a stable income.
 
-Przepisy nie wymagają mieszkania na własność. Liczy się to, czy warunki mieszkaniowe pozwalają zapewnić dziecku bezpieczeństwo i odpowiednią przestrzeń. Ocenia je organizator, zwykle podczas wizyty w domu kandydatów.
+The law does not require you to own your home. What matters is whether the housing conditions allow the child to be safe and have enough space. The organiser assesses them, usually during a home visit.
 
-## Jak zostać rodziną zastępczą — krok po kroku
+## How to become a foster family — step by step
 
-### 1. Zgłoś się do organizatora rodzinnej pieczy zastępczej
+### 1. Contact the family foster care organiser
 
-Organizatorem jest jednostka wskazana przez starostę albo prezydenta miasta na prawach powiatu — najczęściej PCPR. W dużych miastach zadanie to może wykonywać inna jednostka miejska. Najprościej zapytać w urzędzie miasta lub starostwie. Pierwsze spotkanie jest informacyjne i do niczego nie zobowiązuje.
+The organiser is a unit designated by the starosta or by the mayor of a city with county rights — usually the PCPR. In large cities another municipal unit may carry out this task. The easiest way is to ask at the city hall or county office. The first meeting is informational and non-binding.
 
-### 2. Złóż wniosek i dokumenty
+### 2. Submit an application and documents
 
-Do wniosku o wstępną kwalifikację zwykle dołącza się:
+An application for preliminary qualification is usually accompanied by:
 
-- zaświadczenie od lekarza podstawowej opieki zdrowotnej;
-- opinię psychologa;
-- oświadczenie lub zaświadczenie o niekaralności;
-- dokumenty potwierdzające dochód (w przypadku rodziny niezawodowej);
-- w przypadku małżonków — odpis aktu małżeństwa.
+- a certificate from a primary care doctor;
+- a psychologist's opinion;
+- a statement or certificate of no criminal record;
+- documents confirming income (for a non-professional family);
+- for married couples — a copy of the marriage certificate.
 
-Pełną listę, wzory dokumentów i ewentualne dodatkowe wymagania podaje organizator.
+The organiser provides the full list, document templates and any additional requirements.
 
-### 3. Wstępna kwalifikacja
+### 3. Preliminary qualification
 
-Organizator ocenia, czy kandydaci spełniają warunki ustawowe. Rozmawia z nimi, poznaje ich motywację, odwiedza ich dom i poznaje pozostałych domowników. Wstępna kwalifikacja jest ważna przez 2 lata.
+The organiser assesses whether candidates meet the statutory conditions. It talks to them, learns about their motivation, visits their home and meets the other household members. A preliminary qualification is valid for 2 years.
 
-### 4. Szkolenie
+### 4. Training
 
-Kandydaci z pozytywną kwalifikacją są kierowani na szkolenie prowadzone według programu zatwierdzonego przez ministra właściwego do spraw rodziny. Szkolenie jest bezpłatne, prowadzone metodami warsztatowymi i obejmuje praktyki — w rodzinie zastępczej zawodowej, rodzinnym domu dziecka lub placówce opiekuńczo-wychowawczej. Uczestnicy dowiadują się m.in., jak pracować z dzieckiem po traumie i jak współpracować z jego rodziną biologiczną.
+Candidates with a positive qualification are referred to training run under a programme approved by the minister responsible for family affairs. Training is free, uses workshop methods and includes placements — with a professional foster family, a family children's home or a care facility. Participants learn, among other things, how to work with a child after trauma and how to cooperate with their biological family.
 
-### 5. Świadectwo i zaświadczenie kwalifikacyjne
+### 5. Training certificate and qualification certificate
 
-Po szkoleniu kandydaci otrzymują świadectwo jego ukończenia. Organizator wydaje też zaświadczenie kwalifikacyjne, które potwierdza możliwość pełnienia funkcji rodziny zastępczej.
+After training, candidates receive a certificate of completion. The organiser also issues a qualification certificate confirming they can act as a foster family.
 
-### 6. Przyjęcie dziecka
+### 6. Taking in a child
 
-Dziecko zostaje umieszczone w rodzinie zastępczej na podstawie postanowienia sądu. Rodzina otrzymuje wsparcie koordynatora rodzinnej pieczy zastępczej. Może też korzystać z pomocy specjalistów i szkoleń podnoszących kwalifikacje.
+A child is placed in a foster family by court decision. The family receives support from a family foster care coordinator. It can also use specialist help and further training.
 
-## Ile dostaje rodzina zastępcza na dziecko
+## How much a foster family receives per child
 
-Od 1 czerwca 2026 r. świadczenie na pokrycie kosztów utrzymania dziecka wynosi co najmniej:
+From 1 June 2026 the benefit covering a child's maintenance costs is at least:
 
-| Rodzaj rodziny | Kwota miesięcznie |
+| Type of family | Monthly amount |
 |---|---|
-| Rodzina zastępcza spokrewniona | 1 075 zł |
-| Rodzina zastępcza niezawodowa, zawodowa i rodzinny dom dziecka | 1 628 zł |
-| Dodatek na dziecko z orzeczeniem o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności | 328 zł |
+| Kinship foster family | PLN 1,075 |
+| Non-professional or professional foster family and family children's home | PLN 1,628 |
+| Supplement for a child with a disability certificate or a certificate of significant or moderate disability | PLN 328 |
 
-Kwoty te są co roku waloryzowane od 1 czerwca. Ogłasza je minister właściwy do spraw rodziny w obwieszczeniu — obecne stawki pochodzą z M.P. z 2026 r. poz. 341. To kwoty minimalne. Rada powiatu może uchwalić wyższe świadczenia.
+These amounts are indexed every year from 1 June. The minister responsible for family affairs announces them in a notice — the current rates come from Monitor Polski 2026, item 341. They are minimum amounts. The county council may adopt higher benefits.
 
-Starosta może też przyznać świadczenia dodatkowe, m.in.:
+The starosta may also grant additional benefits, including:
 
-- jednorazowe świadczenie na potrzeby dziecka przyjmowanego do rodziny;
-- dofinansowanie do wypoczynku dziecka poza miejscem zamieszkania;
-- świadczenia związane z wydarzeniami losowymi.
+- a one-off benefit for the needs of a child joining the family;
+- funding for the child's holiday away from home;
+- benefits related to unforeseen events.
 
-Rodzina zawodowa i prowadzący rodzinny dom dziecka otrzymują dodatkowo wynagrodzenie na podstawie umowy ze starostą. Mogą też uzyskać środki na utrzymanie lokalu mieszkalnego. Szczegółowe zasady i wysokość świadczeń w Twoim powiecie podaje organizator pieczy. Pełne zestawienie znajdziesz w tekstach [Ile dostaje rodzina zastępcza](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) i [Rodzina zastępcza zawodowa](/aktualnosci/rodzina-zastepcza-zawodowa).
+Professional families and those running a family children's home also receive pay under a contract with the starosta. They may also receive funds for maintaining their home. The foster care organiser gives the detailed rules and benefit amounts in your county. You'll find the full overview in [How much does a foster family receive](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) and [Professional foster family](/aktualnosci/rodzina-zastepcza-zawodowa).
 
-## Najczęstsze pytania
+## Frequently asked questions
 
-**Czy osoba samotna może zostać rodziną zastępczą?**
-Tak. Ustawa dopuszcza osobę, która nie pozostaje w związku małżeńskim, jeśli spełnia pozostałe warunki.
+**Can a single person become a foster family?**
+Yes. The act allows a person who is not married, provided they meet the other conditions.
 
-**Czy trzeba mieć własne dzieci?**
-Nie. Rodziną zastępczą mogą zostać zarówno osoby wychowujące własne dzieci, jak i bezdzietne.
+**Do I need children of my own?**
+No. Both people raising their own children and childless people can become a foster family.
 
-**Czy dziecko będzie widywać rodziców biologicznych?**
-Często tak. Utrzymywanie więzi z rodziną biologiczną jest jednym z zadań pieczy zastępczej, chyba że sąd postanowi inaczej.
+**Will the child see their biological parents?**
+Often, yes. Maintaining the bond with the biological family is one of the tasks of foster care, unless the court decides otherwise.
 
-**Czy rodzina spokrewniona też przechodzi szkolenie?**
-Tak, ale może je odbyć według programu dostosowanego do jej sytuacji.
+**Does a kinship family also complete training?**
+Yes, but it can follow a programme adapted to its situation.
 
-**Czy można zrezygnować na etapie kwalifikacji lub szkolenia?**
-Tak. Udział w procedurze nie zobowiązuje do przyjęcia dziecka.
+**Can I withdraw during qualification or training?**
+Yes. Taking part in the procedure does not oblige you to take in a child.
 
-## Jak możesz pomóc, jeśli nie zostaniesz rodziną zastępczą
+## How you can help if you don't become a foster family
 
-Nie każdy może stworzyć dziecku dom. Każdy może za to wesprzeć rodziny, które to robią. Fundacja Lepszy Dom Lepsze Jutro pomaga dzieciom z domów dziecka i rodzin zastępczych. Sprawdź, [czego najczęściej potrzebują placówki i rodziny](/aktualnosci/czego-potrzebuja-domy-dziecka). Możesz też włączyć się w program [Pierwsza Gwiazdka](/pierwsza-gwiazdka) albo [przekazać darowiznę](/aktualnosci/odliczenie-darowizny-od-podatku).
+Not everyone can create a home for a child. But everyone can support the families who do. The Lepszy Dom Lepsze Jutro Foundation helps children from children's homes and foster families. See [what care facilities and families most often need](/aktualnosci/czego-potrzebuja-domy-dziecka). You can [buy an item a specific foster family needs](/poradniki/pomoc-rodzinie-zastepczej), [prepare a gift for a child](/pierwsza-gwiazdka#jak-przygotowac-prezent), involve your company in the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme or [make a donation](/darowizna).
 
-## Źródła
+## Sources (in Polish)
 
-- Ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, tekst jednolity: Dz.U. z 2026 r. poz. 980 — [Internetowy System Aktów Prawnych](https://isap.sejm.gov.pl/)
-- [Obwieszczenie w sprawie wysokości kwot świadczeń od 1 czerwca 2026 r. (M.P. z 2026 r. poz. 341)](https://www.infor.pl/akt-prawny/MPO.2026.089.0000341,obwieszczenie-ministra-rodziny-pracy-i-polityki-spolecznej-w-sprawie-wysokosci-kwot-swiadczen-przyslugujacych-rodzinie-zastepczej-i-prowadzacemu-rodzinny-dom-dziecka-wysokosci-pomocy-dla-osoby-usamodz.html)
-- [Świadczenia przysługujące rodzinom zastępczym](https://samorzad.gov.pl/web/pcpr-swiebodzin/swiadczenia-przyslugujace-rodzinom-zastepczym) — PCPR w Świebodzinie
-- [Kandydaci na rodziny zastępcze](https://samorzad.gov.pl/web/pcpr-polkowice/kandydaci-na-rodziny-zastepcze) — PCPR w Polkowicach
+- Act of 9 June 2011 on family support and the foster care system, consolidated text: Journal of Laws 2026, item 980 — [Internet System of Legal Acts](https://isap.sejm.gov.pl/)
+- [Notice on benefit amounts from 1 June 2026 (Monitor Polski 2026, item 341)](https://www.infor.pl/akt-prawny/MPO.2026.089.0000341,obwieszczenie-ministra-rodziny-pracy-i-polityki-spolecznej-w-sprawie-wysokosci-kwot-swiadczen-przyslugujacych-rodzinie-zastepczej-i-prowadzacemu-rodzinny-dom-dziecka-wysokosci-pomocy-dla-osoby-usamodz.html)
+- [Benefits for foster families](https://samorzad.gov.pl/web/pcpr-swiebodzin/swiadczenia-przyslugujace-rodzinom-zastepczym) — PCPR in Świebodzin
+- [Foster family candidates](https://samorzad.gov.pl/web/pcpr-polkowice/kandydaci-na-rodziny-zastepcze) — PCPR in Polkowice
 
-*Stan prawny na 1 grudnia 2026 r. Kwoty świadczeń zmieniają się co roku od 1 czerwca.*
+*Legal status as of 1 December 2026. Benefit amounts change every year from 1 June.*
 
-## Zobacz też
+## See also
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Professional foster family — pay, conditions, contract](/aktualnosci/rodzina-zastepcza-zawodowa)
+- [How to support a foster family](/poradniki/pomoc-rodzinie-zastepczej)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)

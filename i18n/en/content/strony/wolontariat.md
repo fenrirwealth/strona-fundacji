@@ -1,59 +1,67 @@
 ---
-title: "Wolontariat w Warszawie — pomóż dzieciom z domów dziecka"
-seoTitle: "Wolontariat w Warszawie dla dzieci | Lepszy Dom Lepsze Jutro"
-description: "Wolontariat w Warszawie przy pomocy dzieciom z domów dziecka i rodzin zastępczych: zbiórki, pakowanie darów, transport, akcje świąteczne. Zobacz, jak się zgłosić."
-lead: "Pomagamy dzieciom z domów dziecka, rodzin zastępczych i rodzin w kryzysie. Wolontariusze są przy tym niezbędni — przy zbiórkach, pakowaniu darów, transporcie i akcjach świątecznych. Wystarczy kilka godzin w miesiącu."
-eyebrow: "Wolontariat"
+title: "Volunteering for children in Warsaw — help children's homes"
+seoTitle: "Volunteering in Warsaw for children | Lepszy Dom Lepsze Jutro"
+description: "Volunteer in Warsaw to help children from children's homes and foster families: collections, packing donations, transport and Christmas campaigns. See how to sign up."
+lead: "We help children from children's homes, foster families and families in crisis. Volunteers are essential to this work — at collections, packing donations, transport and Christmas campaigns. A few hours a month is enough."
+eyebrow: "Volunteering"
 image: "/assets/generated/hero-wolontariusze-v1.webp"
-imageAlt: "Wolontariusze przygotowujący wsparcie dla dzieci i rodzin — zdjęcie ilustracyjne"
-cta: "Zgłoś się do wolontariatu"
-ctaHref: "mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu"
+imageAlt: "Volunteers preparing support for children and families — illustrative photo"
+cta: "Sign up to volunteer"
+ctaHref: "/kontakt?temat=wolontariat#formularz"
+quickTitle: "Volunteering for children in Warsaw — at a glance"
+quickFacts:
+  - label: "What you can help with now"
+    text: "In December: packing and labelling Christmas packages for children from children's homes and foster families, and transporting donations. All year round: sorting donations, transport and remote help."
+  - label: "How much time it takes"
+    text: "2–4 hours as a one-off, for example one evening after work or a Saturday morning. You can also help regularly, for example once a month."
+  - label: "How to sign up"
+    text: "Fill in the form with the subject “Volunteering” or call +48 570 747 779. Tell us the day, the hours and your district. The coordinator will confirm the task and the place. We work in Polish, but you can write to us in English."
 faq:
-  - q: "Czy muszę mieć doświadczenie, żeby zostać wolontariuszem?"
-    a: "Nie. Najważniejsze są realna dyspozycyjność i jedna rzecz, którą możesz wziąć na siebie. Zakres pomocy ustalamy wspólnie, w odniesieniu do prowadzonych działań."
-  - q: "Ile czasu trzeba poświęcić?"
-    a: "Tyle, ile możesz regularnie zaplanować. Możesz pomóc jednorazowo przy konkretnej akcji albo stale, np. raz w miesiącu."
-  - q: "Czy wolontariat oznacza wizytę w domu dziecka?"
-    a: "Nie zawsze. Większość zadań to przygotowanie i przekazanie pomocy. Jeśli interesuje Cię praca z dziećmi, napisz o tym wprost — zasady, miejsce i termin zawsze ustalamy wcześniej z placówką."
-  - q: "Czy mogę zgłosić całą firmę lub zespół?"
-    a: "Tak. Dla firm prowadzimy wolontariat pracowniczy i zbiórki zespołowe, a w okresie świątecznym program Pierwsza Gwiazdka."
-  - q: "Gdzie odbywa się wolontariat?"
-    a: "Fundacja działa w Warszawie. Miejsce konkretnego zadania ustalasz z koordynatorem — nie każde zadanie odbywa się w siedzibie Fundacji."
+  - q: "Do I need experience to become a volunteer?"
+    a: "No. What matters most is real availability and one thing you can take on. We agree the scope of help together, based on our current activities."
+  - q: "How much time do I need to give?"
+    a: "As much as you can plan regularly. You can help once with a specific campaign or on an ongoing basis, for example once a month."
+  - q: "Does volunteering mean visiting a children's home?"
+    a: "Not always. Most tasks involve preparing and delivering help. If you are interested in working with children, say so directly — the rules, place and time are always agreed with the care facility in advance."
+  - q: "Can I sign up my whole company or team?"
+    a: "Yes. For companies we run employee volunteering and team collections, and at Christmas the Pierwsza Gwiazdka (First Star) programme."
+  - q: "Where does volunteering take place?"
+    a: "The Foundation is based in Warsaw. You agree the place of each task with the coordinator — not every task takes place at the Foundation's office."
 ---
 
-## Czy można pomóc jednorazowo po pracy?
+## Can I help once, after work?
 
-Tak. Jeśli masz wolny jeden wieczór, podaj dzień, godziny i dzielnicę, z której dojeżdżasz. Zapytaj, czy w tym czasie przyda się pomoc przy sortowaniu lub pakowaniu. [Zobacz przykładowe zgłoszenie na wolontariat w Warszawie](/poradniki/pierwszy-wolontariat).
+Yes. If you have one free evening, tell us the day, the hours and the district you are coming from. Ask whether help with sorting or packing would be useful at that time. [See a sample sign-up message for volunteering in Warsaw](/poradniki/pierwszy-wolontariat).
 
-## Jak zostać wolontariuszem w Warszawie?
+## How to become a volunteer in Warsaw
 
-Napisz do Fundacji Lepszy Dom Lepsze Jutro na adres [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Zg%C5%82oszenie%20do%20wolontariatu) lub zadzwoń pod numer [570 747 779](tel:+48570747779). Podaj, kiedy masz czas, w której części Warszawy możesz pomóc i jakie zadanie chcesz wykonać. Z koordynatorem ustalisz miejsce i termin. Możesz zgłosić się także na jedną akcję.
+Fill in the [sign-up form with the subject “Volunteering”](/kontakt?temat=wolontariat#formularz), write to the Lepszy Dom Lepsze Jutro Foundation at [kontakt@fundacjalepszydomlepszejutro.pl](mailto:kontakt@fundacjalepszydomlepszejutro.pl?subject=Volunteering) or call [+48 570 747 779](tel:+48570747779). Say when you are available, which part of Warsaw you can help in and which task you would like to take on. You will agree the place and time with the coordinator. You can also sign up for a single campaign.
 
-## W czym możesz pomóc
+## What you can help with
 
-- **Zbiórki i pakowanie darów.** Sortujemy, pakujemy i opisujemy dary, zanim trafią do dzieci i rodzin.
-- **Transport.** Jeśli masz samochód i wolną sobotę, pomożesz przewieźć dary z magazynu Fundacji do placówek.
-- **Akcje świąteczne.** W grudniu prowadzimy [Listy do Świętego Mikołaja](/listy-do-swietego-mikolaja) i świąteczne paczki — to czas, gdy potrzeba najwięcej rąk do pracy.
-- **Twoje umiejętności.** Grafika, zdjęcia, prawo, księgowość, organizacja wydarzeń — napisz, co umiesz, a sprawdzimy, przy którym działaniu to się przyda.
+- **Collections and packing donations.** We sort, pack and label donations before they reach children and families.
+- **Transport.** If you have a car and a free Saturday, you can help take donations from the Foundation's warehouse to care facilities.
+- **Christmas campaigns.** In December we run [Letters to Santa](/listy-do-swietego-mikolaja) and Christmas packages — the time when we need the most hands.
+- **Your skills.** Design, photography, law, accounting, event organisation — tell us what you can do and we will see where it fits.
 
-## Co napisać w zgłoszeniu
+## What to write when you sign up
 
-„Dzień dobry, w sobotę między 10 a 14 mogę pomóc przy sortowaniu i pakowaniu darów. Najłatwiej dojadę na Wolę lub do Śródmieścia. Czy w tym terminie potrzebują Państwo pomocy?”
+“Hello, on Saturday between 10 am and 2 pm I can help with sorting and packing donations. Wola or the city centre are easiest for me to reach. Do you need help at that time?”
 
-Więcej wskazówek znajdziesz w poradniku [Wolontariat w Warszawie: jak się zgłosić](/aktualnosci/wolontariat-jak-sie-zglosic).
+You will find more tips in the guide [Volunteering in Warsaw: how to sign up](/aktualnosci/wolontariat-jak-sie-zglosic).
 
-## Wolontariat pracowniczy dla firm
+## Employee volunteering for companies
 
-Zespół z Twojej firmy może przygotować paczki, zorganizować zbiórkę albo pomóc przy akcji. Fundacja wskazuje potrzeby i koordynuje przekazanie, a pracownicy realizują pomoc. Zobacz program [Pierwsza Gwiazdka](/pierwsza-gwiazdka) i stronę [Dla firm](/dla-firm).
+A team from your company can prepare packages, organise a collection or help with a campaign. The Foundation identifies the needs and coordinates the handover, and the employees deliver the help. See the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme and the [For companies](/dla-firm) page.
 
-W grudniu 2026 roku [pracownicy Oterra przygotowali prezenty na podstawie listów dzieci](/aktualnosci/oterra-listy-do-mikolaja). Jeśli planujesz podobną akcję, sprawdź, [jak zorganizować zbiórkę w firmie](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie).
+In December 2026, [Oterra employees prepared gifts based on children's letters](/aktualnosci/oterra-listy-do-mikolaja). If you are planning a similar campaign, see [how to organise a collection at work](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie).
 
-## Zasady, o których pamiętamy
+## Rules we keep to
 
-- Nie odwiedzamy placówek bez uzgodnienia — dzieci mają swój rytm dnia.
-- Nie publikujemy zdjęć ani danych, po których można rozpoznać dziecko.
-- Pomagamy w tym, czego naprawdę brakuje. Dlatego najpierw pytamy o potrzeby.
+- We don't visit care facilities without prior agreement — children have their own daily rhythm.
+- We don't publish photos or details that could identify a child.
+- We help with what is genuinely missing. That's why we ask about needs first.
 
-## Nie masz czasu? Pomóc możesz inaczej
+## No time? You can help in other ways
 
-[Przekaż darowiznę](/darowizna), sprawdź, [czego potrzebują domy dziecka](/aktualnosci/czego-potrzebuja-domy-dziecka), albo przeczytaj, [jak pomóc domowi dziecka przez cały rok](/aktualnosci/jak-pomoc-domowi-dziecka).
+[Make a donation](/darowizna), see [what children's homes need](/aktualnosci/czego-potrzebuja-domy-dziecka), or read [how to help a children's home all year round](/aktualnosci/jak-pomoc-domowi-dziecka).

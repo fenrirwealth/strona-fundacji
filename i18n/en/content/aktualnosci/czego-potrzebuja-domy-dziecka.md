@@ -1,96 +1,104 @@
 ---
-title: "Czego potrzebują domy dziecka? Lista rzeczy na cały rok"
+title: "What do children's homes need? A list of items for the whole year"
 date: "2026-12-01T12:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Czego potrzebują domy dziecka i rodziny zastępcze: higiena, ubrania w rozmiarach, przybory szkolne, rzeczy dla maluchów. Sprawdź też, czego nie przekazywać."
+category: "Guide"
+filters: ["Partnerships"]
+excerpt: "What children's homes and foster families need: hygiene products, clothes in specific sizes, school supplies, things for little ones. See also what not to give."
 image: "/assets/aktualnosci/dzien-dziecka-2.webp"
-imageAlt: "Dary dla dzieci: gry edukacyjne, zestawy plastyczne, chusteczki i ubrania"
+imageAlt: "Donations for children: educational games, art sets, tissues and clothes"
 draft: false
 ---
 
-Domy dziecka i rodziny zastępcze najczęściej potrzebują rzeczy, które szybko się zużywają: środków czystości, kosmetyków, bielizny, butów i przyborów szkolnych. Drugą grupą są rzeczy dopasowane do konkretnego dziecka — ubrania w jego rozmiarze albo wyprawka do jego klasy. Potrzeby zmieniają się z tygodnia na tydzień, dlatego zanim coś kupisz, zapytaj placówkę albo organizację, która z nią współpracuje.
+Children's homes and foster families most often need things that are used up quickly: cleaning products, toiletries, underwear, shoes and school supplies. The second group is items matched to a specific child — clothes in their size or a school kit for their class. Needs change from week to week, so before you buy anything, ask the care facility or an organisation that works with it.
 
-> To lista typowych potrzeb zebrana z ogłoszeń placówek, rodzin zastępczych i organizacji pomocowych. Nie jest zamówieniem konkretnej placówki. Aktualne potrzeby dzieci i rodzin, którym pomaga Fundacja Lepszy Dom Lepsze Jutro, potwierdzimy przez telefon: [570 747 779](tel:+48570747779).
+> This is a list of typical needs compiled from announcements by care facilities, foster families and aid organisations. It is not an order from a specific facility. We will confirm the current needs of the children and families the Lepszy Dom Lepsze Jutro Foundation helps by phone: [+48 570 747 779](tel:+48570747779).
 
-## Higiena i codzienność
+## In short: where to donate toys and clothes for children in Warsaw
 
-Te rzeczy kończą się najszybciej i są potrzebne przez cały rok. Zbiórki na rzecz domów dziecka często skupiają się właśnie na chemii, środkach czystości i kosmetykach codziennego użytku.
+- **What is needed now:** hygiene products, clothes and shoes in the stated sizes, school supplies and things for the youngest children. We confirm the current list by phone — [+48 570 747 779](tel:+48570747779) — or via the [contact form](/kontakt?temat=biezace-potrzeby#formularz).
+- **What needs to be agreed in advance:** used clothes and toys, larger quantities, furniture and equipment. Describe the items (type, size, condition, quantity) and wait for confirmation of whether and to whom they will be useful.
+- **Before you send or bring anything:** call and give your district, the type of items and a date. The Foundation's registered address is not a collection point. For shipping we use InPost Paczkomat WAW552M — we will give you the recipient details before you send the parcel.
 
-- Proszki i płyny do prania, płyny do naczyń, środki do sprzątania.
-- **Środki dla alergików** — w badaniu opublikowanym na portalu DomyDziecka.org trzy na cztery domy dziecka wskazywały, że takich środków im brakuje.
-- Szampony, żele pod prysznic, mydło, pasty i szczoteczki do zębów.
-- Papier toaletowy, chusteczki, ręczniki papierowe.
-- Dla nastolatków: dezodoranty, kosmetyki do pielęgnacji, maszynki do golenia, gumki i szczotki do włosów.
+We describe this step by step in the guide [Where to donate toys and clothes in Warsaw?](/poradniki/przekazanie-rzeczy)
 
-## Ubrania i buty — w konkretnych rozmiarach
+## Hygiene and everyday items
 
-Listy potrzeb placówek i rodzin zastępczych zwykle podają rozmiar przy każdej pozycji. Ubranie „na oko” często się nie przyda.
+These run out fastest and are needed all year round. Collections for children's homes often focus on exactly these: household chemicals, cleaning products and everyday toiletries.
 
-- Bielizna, skarpetki, piżamy.
-- Kapcie i buty sportowe.
-- Kurtki, czapki i rękawiczki na nadchodzący sezon.
-- Dresy, bluzy i koszulki na co dzień.
+- Washing powders and liquids, washing-up liquid, cleaning products.
+- **Products for allergy sufferers** — in a survey published on the DomyDziecka.org portal, three in four children's homes said they were short of them.
+- Shampoos, shower gels, soap, toothpaste and toothbrushes.
+- Toilet paper, tissues, paper towels.
+- For teenagers: deodorants, skincare products, razors, hair ties and hairbrushes.
 
-Przekazuj rzeczy nowe albo w bardzo dobrym stanie, i tylko po uzgodnieniu rozmiarów.
+## Clothes and shoes — in specific sizes
 
-## Szkoła i rozwój
+The needs lists of care facilities and foster families usually give a size for every item. Clothes bought by guesswork often aren't usable.
 
-Przed wrześniem rośnie zapotrzebowanie na wyprawki, ale przybory zużywają się przez cały rok szkolny.
+- Underwear, socks, pyjamas.
+- Slippers and trainers.
+- Jackets, hats and gloves for the coming season.
+- Tracksuits, sweatshirts and T-shirts for everyday wear.
 
-- Plecaki i piórniki.
-- Zeszyty, bloki, kredki, farby, plastelina, papier kolorowy, długopisy.
-- Książki dopasowane do wieku i lektury szkolne.
-- Gry planszowe i zestawy kreatywne.
+Give items that are new or in very good condition, and only after agreeing sizes.
 
-## Rzeczy dla najmłodszych
+## School and development
 
-Dotyczy zwłaszcza rodzin zastępczych pełniących funkcję pogotowia rodzinnego, do których trafiają małe dzieci, często nagle i bez własnych rzeczy.
+Demand for school kits grows before September, but supplies get used up throughout the school year.
 
-- Pieluchy w różnych rozmiarach i chusteczki nawilżane.
-- Ubranka niemowlęce i dziecięce.
-- Bezpieczne akcesoria dopasowane do wieku dziecka.
+- Backpacks and pencil cases.
+- Exercise books, drawing pads, crayons, paints, modelling clay, coloured paper, pens.
+- Age-appropriate books and set school reading.
+- Board games and craft sets.
 
-## Dom i usamodzielnienie
+## Things for the youngest children
 
-- Pościel, ręczniki, koce.
-- Dla młodzieży, która usamodzielnia się po opuszczeniu pieczy: garnki, patelnie, talerze, sztućce i podstawowe wyposażenie pierwszego mieszkania.
+This applies especially to emergency foster families, who take in small children, often suddenly and without any belongings of their own.
 
-## Na co potrzebne są pieniądze
+- Nappies in various sizes and baby wipes.
+- Baby and children's clothes.
+- Safe accessories suited to the child's age.
 
-Części potrzeb nie da się zaspokoić paczką. Placówki wskazywały, że pieniądze przeznaczyłyby przede wszystkim na wakacje i wyjazdy, meble oraz remonty. Zbiórki na remont łazienki czy pokoju w domu dziecka nie są rzadkością.
+## Home and independence
 
-Zakwaterowanie, remonty oraz wyposażenie mieszkań to również cele statutowe naszej Fundacji. Wpłata na jej rachunek pozwala kupić dokładnie to, czego w danej chwili brakuje. Darowiznę możesz [odliczyć od dochodu](/aktualnosci/odliczenie-darowizny-od-podatku).
+- Bedding, towels, blankets.
+- For young people becoming independent after leaving care: pots, pans, plates, cutlery and basic equipment for a first flat.
 
-## Czego lepiej nie przekazywać bez pytania
+## What money is needed for
 
-- **Używanych ubrań.** Organizacje pomocowe alarmowały, że po apelach dostają stosy odzieży, której nie mogą wykorzystać, i prosiły o niewysyłanie paczek.
-- **Rzeczy uszkodzonych lub niekompletnych.**
-- **Dużych ilości słodyczy i zabawek w grudniu.** Uczestnicy debaty Forum Darczyńców zwracali uwagę, że przed Świętami domy dziecka są zasypywane prezentami, a przez resztę roku pomoc słabnie.
+Some needs can't be met with a package. Care facilities said they would spend money mainly on holidays and trips, furniture and renovations. Fundraisers for renovating a bathroom or a room in a children's home are not unusual.
 
-## Nie zapominaj o rodzinach zastępczych
+Accommodation, renovations and furnishing homes are also statutory purposes of our Foundation. A donation to its account lets us buy exactly what is missing at the moment. Taxpayers in Poland can [deduct the donation from income](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-W tej samej debacie podkreślano, że domy dziecka kojarzą się z pomocą, a o rodzinnych formach pieczy zastępczej darczyńcy często zapominają. Rodziny zastępcze mają te same potrzeby — a niekiedy nagłe, gdy pod ich opiekę trafia dziecko bez żadnych rzeczy. Fundacja Lepszy Dom Lepsze Jutro pomaga zarówno placówkom, jak i rodzinom zastępczym. Jeśli myślisz o tym, by samemu stworzyć dom dla dziecka, przeczytaj, [jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza).
+## What not to give without asking
 
-## Jak przekazać dary przez Fundację
+- **Used clothes.** Aid organisations have warned that after appeals they receive piles of clothing they can't use, and have asked people not to send parcels.
+- **Damaged or incomplete items.**
+- **Large amounts of sweets and toys in December.** Participants in a Donors' Forum debate pointed out that children's homes are flooded with gifts before Christmas, while help fades for the rest of the year.
 
-1. Zadzwoń: [570 747 779](tel:+48570747779). Powiedz, co chcesz przekazać, a my potwierdzimy, czy i komu się przyda.
-2. Przekaż rzeczy w sposób, który uzgodnimy. Do wysyłki służy Paczkomat WAW552M — dane odbiorcy podamy przed wysyłką.
-3. Nadwyżek nie wyrzucamy. Fundacja ma własny magazyn, więc przekazujemy je w ciągu roku kolejnym potrzebującym.
+## Don't forget foster families
 
-Firmy zapraszamy do [zbiórek pracowniczych](/dla-firm). Więcej sposobów pomocy znajdziesz w tekście [Jak pomóc domowi dziecka przez cały rok](/aktualnosci/jak-pomoc-domowi-dziecka).
+The same debate stressed that people associate help with children's homes, while donors often forget family-based foster care. Foster families have the same needs — and sometimes urgent ones, when a child arrives in their care with nothing. The Lepszy Dom Lepsze Jutro Foundation helps both care facilities and foster families. If you are thinking of creating a home for a child yourself, read [how to become a foster family](/aktualnosci/jak-zostac-rodzina-zastepcza).
 
-## Źródła
+## How to give donations through the Foundation
 
-- [Debata „Jak mądrze i skutecznie pomagać dzieciom osieroconym”](https://www.gazetaprawna.pl/praca/artykuly/100029,debata-jak-madrze-i-skutecznie-pomagac-dzieciom-osieroconym.html) — Gazeta Prawna
-- [Badanie potrzeb domów dziecka (2013)](https://www.domydziecka.org/uploadUser/files/JELP_badanie_potrzeb_domow_dziecka_09_12_2013%20(2).doc) — portal DomyDziecka.org
-- [Podsumowanie działalności portalu DomyDziecka.org w 2019 roku](https://www.domydziecka.org/uploadUser/file/sprawozdania/podsumowanie_dzialalnosci_DomyDziecka.org_2019.pdf)
-- [Fundacje proszą o niewysyłanie ubrań](https://spidersweb.pl/2025/11/odziez-recykling-utylizacja-fundacje-pszok.html) — Spider's Web
+1. Call [+48 570 747 779](tel:+48570747779). Tell us what you want to give, and we will confirm whether and to whom it will be useful.
+2. Hand over the items in the way we agree. For shipping we use InPost Paczkomat WAW552M — we will give you the recipient details before you send.
+3. We don't throw away surplus. The Foundation has its own warehouse, so we pass it on during the year to others in need.
 
-*Stan na 1 grudnia 2026. Listę aktualizujemy na podstawie zgłoszeń placówek i rodzin, którym pomagamy.*
+We invite companies to organise [employee collections](/dla-firm). You'll find more ways to help in [How to help a children's home all year round](/aktualnosci/jak-pomoc-domowi-dziecka).
 
-## Zobacz też
+## Sources (in Polish)
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Debate “How to help orphaned children wisely and effectively”](https://www.gazetaprawna.pl/praca/artykuly/100029,debata-jak-madrze-i-skutecznie-pomagac-dzieciom-osieroconym.html) — Gazeta Prawna
+- [Survey of children's homes' needs (2013)](https://www.domydziecka.org/uploadUser/files/JELP_badanie_potrzeb_domow_dziecka_09_12_2013%20(2).doc) — DomyDziecka.org portal
+- [Summary of the DomyDziecka.org portal's activities in 2019](https://www.domydziecka.org/uploadUser/file/sprawozdania/podsumowanie_dzialalnosci_DomyDziecka.org_2019.pdf)
+- [Foundations ask people not to send clothes](https://spidersweb.pl/2025/11/odziez-recykling-utylizacja-fundacje-pszok.html) — Spider's Web
+
+*As of 1 December 2026. We update the list based on requests from the care facilities and families we help.*
+
+## See also
+
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Make a donation — bank details](/darowizna)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)

@@ -1,90 +1,92 @@
 ---
-title: "Odliczenie darowizny od podatku: limity, dokumenty, PIT/O"
+title: "Spenden in Polen von der Steuer absetzen: Grenzen, Dokumente, PIT/O"
 date: "2026-12-01T09:30:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Ile darowizny odliczysz od podatku w PIT i CIT, jak ją udokumentować i w jakim formularzu wykazać. Limity 6% i 10%, przykład obliczenia i najczęstsze błędy."
+category: "Ratgeber"
+filters: ["Kooperationen"]
+excerpt: "Wie viel einer Spende man in der polnischen PIT und CIT absetzen kann, wie man sie belegt und in welchem Formular man sie angibt. Die Grenzen von 6 % und 10 %, ein Rechenbeispiel und häufige Fehler."
 image: "/assets/aktualnosci/wracamy-z-nowa-energia.webp"
-imageAlt: "Grafika Fundacji Lepszy Dom Lepsze Jutro z numerem rachunku do darowizn"
+imageAlt: "Grafik der Stiftung Lepszy Dom Lepsze Jutro mit der Kontonummer für Spenden"
 draft: false
 ---
 
-Darowiznę na cele pożytku publicznego odliczysz od dochodu do **6%** — przy skali podatkowej i ryczałcie (tu od przychodu) — albo do **10% dochodu** w CIT. Organizacja, którą wspierasz, nie musi mieć statusu organizacji pożytku publicznego (OPP). Darowiznę pieniężną dokumentuje dowód wpłaty na rachunek obdarowanego.
+> Dieser Ratgeber beschreibt das polnische Steuerrecht und gilt für Personen und Unternehmen, die in Polen steuerpflichtig sind. Wenn Sie in einem anderen Land Steuern zahlen, prüfen Sie die dortigen Regeln.
 
-## Kto może odliczyć darowiznę i ile
+Eine Spende für gemeinnützige Zwecke können Sie bis zu **6 %** vom Einkommen absetzen — beim progressiven Tarif und bei der Pauschalsteuer (hier vom Umsatz) — oder bis zu **10 % des Einkommens** in der CIT. Die unterstützte Organisation muss keinen Status als Organisation des öffentlichen Nutzens (OPP) haben. Eine Geldspende wird durch den Überweisungsbeleg auf das Konto des Empfängers nachgewiesen.
 
-| Forma opodatkowania | Limit odliczenia | Gdzie wykazać |
+## Wer kann eine Spende absetzen und wie viel
+
+| Besteuerungsform | Abzugsgrenze | Wo angeben |
 | --- | --- | --- |
-| Skala podatkowa (PIT-36, PIT-37) | do 6% dochodu | załącznik PIT/O |
-| Ryczałt ewidencjonowany (PIT-28) | do 6% przychodu | załącznik PIT/O |
-| Podatek liniowy | odliczenie nie przysługuje | — |
-| CIT (spółki) | do 10% dochodu | zeznanie roczne CIT |
+| Progressiver Tarif (PIT-36, PIT-37) | bis 6 % des Einkommens | Anlage PIT/O |
+| Pauschalsteuer (PIT-28) | bis 6 % des Umsatzes | Anlage PIT/O |
+| Lineare Steuer | kein Abzug | — |
+| CIT (Gesellschaften) | bis 10 % des Einkommens | jährliche CIT-Erklärung |
 
-Odliczasz kwotę faktycznie przekazanej darowizny, ale nie więcej niż limit. W PIT limit 6% jest wspólny dla kilku rodzajów darowizn — m.in. na cele pożytku publicznego, kultu religijnego, krwiodawstwo i kształcenie zawodowe. W CIT limit 10% łączy się z darowiznami na kształcenie zawodowe i cele kultu religijnego.
+Abgesetzt wird der tatsächlich gespendete Betrag, höchstens bis zur Grenze. In der PIT gilt die 6-%-Grenze gemeinsam für mehrere Spendenarten — unter anderem für gemeinnützige und religiöse Zwecke, Blutspende und Berufsausbildung. In der CIT wird die 10-%-Grenze mit Spenden für Berufsausbildung und religiöse Zwecke zusammengerechnet.
 
-Zasady opisują strony Ministerstwa Finansów: [darowizny na cele pożytku publicznego w PIT](https://www.podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-pozytku-publicznego-pit/) i [darowizny na cele pożytku publicznego w CIT](https://www.podatki.gov.pl/cit/ulgi-i-odliczenia/darowizny/darowizny-cit-na-ppp/).
+Die Regeln beschreibt das Finanzministerium (auf Polnisch): [gemeinnützige Spenden in der PIT](https://www.podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-pozytku-publicznego-pit/) und [gemeinnützige Spenden in der CIT](https://www.podatki.gov.pl/cit/ulgi-i-odliczenia/darowizny/darowizny-cit-na-ppp/).
 
-## Czy fundacja musi mieć status OPP?
+## Muss die Stiftung den OPP-Status haben?
 
-Nie. Darowiznę możesz odliczyć, jeśli przekazujesz ją na cele pożytku publicznego organizacji pozarządowej, która taką działalność prowadzi. Status OPP jest potrzebny do czegoś innego — do przekazania 1,5% podatku. Fundacja Lepszy Dom Lepsze Jutro nie ma statusu OPP, więc tego mechanizmu nie obsługuje. Darowiznę na jej cele statutowe możesz natomiast odliczyć na zasadach opisanych wyżej.
+Nein. Sie können eine Spende absetzen, wenn Sie sie für die gemeinnützigen Zwecke einer Nichtregierungsorganisation geben, die eine solche Tätigkeit ausübt. Der OPP-Status ist für etwas anderes nötig — für den Empfang von 1,5 % der Einkommensteuer. Die Stiftung Lepszy Dom Lepsze Jutro hat keinen OPP-Status und nutzt diesen Mechanismus daher nicht. Eine Spende für ihre satzungsmäßigen Zwecke können Sie jedoch nach den oben beschriebenen Regeln absetzen.
 
-## Jak udokumentować darowiznę
+## Wie man eine Spende belegt
 
-- **Darowizna pieniężna.** Dowodem jest potwierdzenie wpłaty na rachunek obdarowanego. Przelew z Twojego konta wystarczy — nie przekazuj gotówki, jeśli chcesz odliczyć darowiznę.
-- **Darowizna rzeczowa.** Potrzebny jest dokument z danymi darczyńcy i wartością darowizny oraz oświadczenie obdarowanego o jej przyjęciu. Fundacja przygotowuje taki protokół.
-- **Wartość rzeczy.** Przy towarach opodatkowanych VAT wartość obejmuje VAT. Podatnik VAT pomniejsza ją o podatek naliczony, który może odliczyć. Wartość nie może przekraczać wartości rynkowej.
+- **Geldspende.** Nachweis ist die Bestätigung der Überweisung auf das Konto des Empfängers. Eine Überweisung von Ihrem Konto genügt — geben Sie kein Bargeld, wenn Sie die Spende absetzen möchten.
+- **Sachspende.** Nötig ist ein Dokument mit den Daten des Spenders und dem Wert der Spende sowie eine Erklärung des Empfängers über die Annahme. Die Stiftung erstellt ein solches Übergabeprotokoll.
+- **Wert der Sachen.** Bei mehrwertsteuerpflichtigen Waren umfasst der Wert die Mehrwertsteuer. Ein Mehrwertsteuerpflichtiger mindert ihn um die abziehbare Vorsteuer. Der Wert darf den Marktwert nicht überschreiten.
 
-## Przykład obliczenia
+## Rechenbeispiel
 
-Pani Anna rozlicza się na PIT-37. Jej roczny dochód wynosi 60 000 zł, a w grudniu przelała 500 zł na rachunek fundacji.
+Frau Anna gibt eine PIT-37 ab. Ihr Jahreseinkommen beträgt 60.000 PLN, im Dezember hat sie 500 PLN auf das Konto der Stiftung überwiesen.
 
-1. Limit odliczenia to 6% dochodu: 60 000 zł × 6% = 3600 zł.
-2. Darowizna (500 zł) mieści się w limicie, więc odlicza całość.
-3. Dochód do opodatkowania spada z 60 000 zł do 59 500 zł.
-4. Przy stawce 12% podatek jest niższy o 60 zł.
+1. Die Abzugsgrenze beträgt 6 % des Einkommens: 60.000 PLN × 6 % = 3.600 PLN.
+2. Die Spende (500 PLN) liegt innerhalb der Grenze, sie setzt also alles ab.
+3. Das zu versteuernde Einkommen sinkt von 60.000 PLN auf 59.500 PLN.
+4. Beim Steuersatz von 12 % ist die Steuer um 60 PLN niedriger.
 
-Darowizna zmniejsza podstawę opodatkowania, a nie sam podatek. Dlatego zwrot to część przekazanej kwoty, zależna od Twojej stawki.
+Eine Spende mindert die Bemessungsgrundlage, nicht die Steuer selbst. Deshalb ist die Erstattung ein Teil des gespendeten Betrags, abhängig von Ihrem Steuersatz.
 
-## Czego nie odliczysz
+## Was man nicht absetzen kann
 
-- Darowizn na rzecz osób fizycznych.
-- Darowizn, które zostały Ci zwrócone w jakiejkolwiek formie.
-- Darowizn zaliczonych do kosztów uzyskania przychodów.
-- Wartości nieodpłatnie wykonanej pracy lub usług — odliczeniu podlegają pieniądze i rzeczy.
+- Spenden an Privatpersonen.
+- Spenden, die Ihnen in irgendeiner Form zurückgegeben wurden.
+- Spenden, die als Betriebsausgaben verbucht wurden.
+- Den Wert unentgeltlich geleisteter Arbeit oder Dienstleistungen — absetzbar sind Geld und Sachen.
 
-## Dane do zeznania
+## Angaben für die Steuererklärung
 
-Jeśli przekazujesz darowiznę Fundacji Lepszy Dom Lepsze Jutro, w zeznaniu podasz:
+Wenn Sie an die Stiftung Lepszy Dom Lepsze Jutro spenden, geben Sie in der Erklärung an:
 
-- **Nazwa:** Fundacja Lepszy Dom Lepsze Jutro
-- **Adres:** ul. Złota 75A/7, 00-819 Warszawa
-- **NIP:** 5273002294
+- **Name:** Fundacja Lepszy Dom Lepsze Jutro
+- **Adresse:** ul. Złota 75A/7, 00-819 Warszawa, Polen
+- **NIP (Steuernummer):** 5273002294
 - **KRS:** 0000971976
-- **Rachunek:** Erste Bank Polska, 51 1090 2590 0000 0001 5074 2996, tytuł przelewu: „Darowizna”
+- **Konto:** Erste Bank Polska, 51 1090 2590 0000 0001 5074 2996 (IBAN PL51 1090 2590 0000 0001 5074 2996, SWIFT WBKPPLPP), Verwendungszweck: „Darowizna“
 
-Zeznanie PIT za 2026 rok składasz do 30 kwietnia 2027 roku. Darowiznę przekazaną do 31 grudnia 2026 odliczysz już w tym rozliczeniu.
+Die PIT-Erklärung für 2026 ist bis zum 30. April 2027 abzugeben. Eine bis zum 31. Dezember 2026 geleistete Spende können Sie bereits in dieser Erklärung absetzen.
 
-## Pytania i odpowiedzi
+## Fragen und Antworten
 
-### Czy darowiznę odliczam od podatku, czy od dochodu?
+### Setze ich die Spende von der Steuer oder vom Einkommen ab?
 
-Od dochodu (przy ryczałcie od przychodu). Zmniejsza ona podstawę opodatkowania, więc podatek spada o część darowizny równą Twojej stawce.
+Vom Einkommen (bei der Pauschalsteuer vom Umsatz). Sie mindert die Bemessungsgrundlage, sodass die Steuer um den Teil der Spende sinkt, der Ihrem Steuersatz entspricht.
 
-### Czy mogę odliczyć darowiznę, jeśli rozliczam się liniowo?
+### Kann ich eine Spende absetzen, wenn ich linear besteuert werde?
 
-Nie. Ulga przysługuje przy skali podatkowej i ryczałcie ewidencjonowanym.
+Nein. Die Vergünstigung gilt beim progressiven Tarif und bei der Pauschalsteuer.
 
-### Czy firma może przekazać darowiznę rzeczową?
+### Kann ein Unternehmen eine Sachspende leisten?
 
-Tak. Po przekazaniu rzeczy otrzymasz od Fundacji protokół z opisem darowizny, jej wartością i potwierdzeniem przyjęcia. Formy współpracy opisujemy na stronie [Dla firm](/dla-firm).
+Ja. Nach der Übergabe erhalten Sie von der Stiftung ein Protokoll mit Beschreibung der Spende, ihrem Wert und der Annahmebestätigung. Formen der Zusammenarbeit beschreiben wir auf der Seite [Für Unternehmen](/dla-firm).
 
-### Gdzie mogę przekazać darowiznę?
+### Wohin kann ich spenden?
 
-Na rachunek Fundacji podany wyżej. Możesz też [przygotować paczkę dla domu dziecka](/aktualnosci/paczka-dla-domu-dziecka) albo zgłosić firmę do programu [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+Auf das oben genannte Konto der Stiftung. Sie können auch [ein Paket für ein Kinderheim vorbereiten](/aktualnosci/paczka-dla-domu-dziecka) oder Ihr Unternehmen für das Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka) anmelden.
 
-*Artykuł ma charakter informacyjny i nie zastępuje porady podatkowej. W razie wątpliwości skonsultuj rozliczenie z księgową lub doradcą podatkowym. Stan prawny na 1 grudnia 2026.*
+*Der Artikel dient nur der Information und ersetzt keine Steuerberatung. Im Zweifel wenden Sie sich an eine Buchhaltung oder Steuerberatung. Rechtsstand: 1. Dezember 2026.*
 
-## Zobacz też
+## Siehe auch
 
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Spenden — Überweisungsdaten](/darowizna)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)

@@ -1,59 +1,59 @@
 ---
-title: "Listy do Mikołaja od dzieci z domów dziecka: jak to działa"
+title: "Briefe an den Weihnachtsmann von Kindern aus Kinderheimen: so funktioniert es"
 date: "2026-12-01T09:10:00+01:00"
-category: "Święta"
-filters: ["Święta"]
-excerpt: "Dzieci z placówek opiekuńczo-wychowawczych piszą listy do Mikołaja. Sprawdź, jak wybrać list w portalu Fundacji, zarezerwować go i przygotować prezent."
+category: "Weihnachten"
+filters: ["Weihnachten"]
+excerpt: "Kinder aus Betreuungseinrichtungen schreiben Briefe an den Weihnachtsmann. So wählen Sie einen Brief im Portal der Stiftung, reservieren ihn und bereiten ein Geschenk vor."
 image: "/assets/aktualnosci/swieta-2025-169-dzieci.jpg"
-imageAlt: "Grafika podsumowująca świąteczną akcję Fundacji: prezenty dla dzieci z 18 placówek oraz rodzin zastępczych"
+imageAlt: "Grafik zur Weihnachtsaktion der Stiftung: Geschenke für Kinder aus 18 Einrichtungen und Pflegefamilien"
 draft: false
 ---
 
-W akcji Fundacji Lepszy Dom Lepsze Jutro dzieci z placówek opiekuńczo-wychowawczych piszą listy do Świętego Mikołaja. Ty wybierasz jeden z nich w portalu Fundacji, rezerwujesz go i kupujesz prezent zgodnie z jego treścią. Dzięki rezerwacji wiadomo, że list został już wybrany i nikt inny nie przygotuje tego samego prezentu.
+In der Aktion der Stiftung Lepszy Dom Lepsze Jutro schreiben Kinder aus Betreuungseinrichtungen Briefe an den Weihnachtsmann. Sie wählen einen davon im Portal der Stiftung, reservieren ihn und kaufen ein Geschenk nach seinem Inhalt. Durch die Reservierung ist klar, dass der Brief bereits gewählt wurde und niemand anderes dasselbe Geschenk vorbereitet.
 
-## Jak to działa — trzy kroki
+## So funktioniert es — drei Schritte
 
-1. **Wybierz list.** Otwórz [portal Fundacji](https://portal.fundacjalepszydomlepszejutro.pl) i przejrzyj dostępne listy.
-2. **Zarezerwuj go.** Rezerwacja oznacza, że ten list jest już Twój.
-3. **Przygotuj prezent.** Kup to, o czym dziecko napisało w liście, i zapakuj prezent.
+1. **Brief wählen.** Öffnen Sie das [Portal der Stiftung](https://portal.fundacjalepszydomlepszejutro.pl) (auf Polnisch) und sehen Sie sich die verfügbaren Briefe an.
+2. **Reservieren.** Die Reservierung bedeutet, dass dieser Brief jetzt Ihrer ist.
+3. **Geschenk vorbereiten.** Kaufen Sie, was sich das Kind im Brief gewünscht hat, und packen Sie das Geschenk ein.
 
-Sposób przekazania prezentu ustalamy z darczyńcą. Jeśli masz pytania, zadzwoń: [570 747 779](tel:+48570747779).
+Wie das Geschenk übergeben wird, vereinbaren wir mit jedem Spender. Bei Fragen rufen Sie an: [+48 570 747 779](tel:+48570747779).
 
-## Dlaczego list, a nie paczka „w ciemno”?
+## Warum ein Brief und kein Paket „ins Blaue“?
 
-Paczka przygotowana bez wiedzy o odbiorcy często mija się z jego potrzebami. List pokazuje, co dziecko lubi i o czym marzy — klocki do zbudowania wymarzonego miasta, książkę pełną przygód albo grę na wspólne wieczory. Dziecko dostaje wtedy prezent, który wybrało samo, a nie przypadkowy upominek.
+Ein Paket ohne Wissen über den Empfänger geht oft an seinem Bedarf vorbei. Ein Brief zeigt, was ein Kind mag und wovon es träumt — Bausteine für eine Traumstadt, ein Buch voller Abenteuer oder ein Spiel für gemeinsame Abende. Das Kind bekommt dann ein Geschenk, das es selbst ausgewählt hat, und kein zufälliges.
 
-## Jak wybrać list, który dasz radę spełnić?
+## Wie wählt man einen Brief, den man erfüllen kann?
 
-- **Przeczytaj cały list przed rezerwacją.** Zwróć uwagę na wiek dziecka i to, o co prosi.
-- **Wybierz list w swoim zasięgu.** Lepiej spełnić jeden list w całości niż kilka po części.
-- **Kupuj to, co jest w liście.** Jeśli czegoś nie da się kupić, skontaktuj się z Fundacją przed zakupem zamiennika.
-- **Dołącz kartkę.** Kilka ciepłych słów wystarczy. Podpowiedzi znajdziesz w tekście [Życzenia świąteczne dla dzieci](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
+- **Lesen Sie den ganzen Brief vor der Reservierung.** Achten Sie auf das Alter und den Wunsch des Kindes.
+- **Wählen Sie einen Brief in Ihrer Reichweite.** Lieber einen Brief ganz erfüllen als mehrere teilweise.
+- **Kaufen Sie, was im Brief steht.** Wenn etwas nicht erhältlich ist, kontaktieren Sie die Stiftung, bevor Sie einen Ersatz kaufen.
+- **Legen Sie eine Karte bei.** Ein paar herzliche Worte genügen. Ideen finden Sie im Text [Weihnachtswünsche für Kinder](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
 
-## Pytania i odpowiedzi
+## Fragen und Antworten
 
-### Kto pisze listy?
+### Wer schreibt die Briefe?
 
-Listy przygotowują dzieci z placówek opiekuńczo-wychowawczych.
+Die Briefe schreiben Kinder aus Betreuungseinrichtungen.
 
-### Gdzie wybieram list?
+### Wo wähle ich einen Brief?
 
-W portalu Fundacji: [portal.fundacjalepszydomlepszejutro.pl](https://portal.fundacjalepszydomlepszejutro.pl).
+Im Portal der Stiftung: [portal.fundacjalepszydomlepszejutro.pl](https://portal.fundacjalepszydomlepszejutro.pl).
 
-### Co oznacza rezerwacja?
+### Was bedeutet die Reservierung?
 
-Rezerwacja wskazuje, że dany list został już wybrany przez darczyńcę.
+Die Reservierung zeigt, dass ein Spender diesen Brief bereits gewählt hat.
 
-### Nie znalazłem listu dla siebie. Jak jeszcze mogę pomóc?
+### Ich habe keinen passenden Brief gefunden. Wie kann ich noch helfen?
 
-Możesz przygotować [paczkę dla domu dziecka](/aktualnosci/paczka-dla-domu-dziecka) w ramach Świątecznej Zbiórki Pełnej Miłości albo [wesprzeć zbiórkę na Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26).
+Sie können ein [Paket für ein Kinderheim](/aktualnosci/paczka-dla-domu-dziecka) im Rahmen der Weihnachtssammlung voller Liebe vorbereiten oder [die Spendenaktion auf Siepomaga.pl unterstützen](https://www.siepomaga.pl/dzieciece-marzenia26).
 
-### Czy firma może wziąć udział w akcji?
+### Kann ein Unternehmen teilnehmen?
 
-Tak. Zbiórki pracownicze prowadzimy w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+Ja. Mitarbeitersammlungen führen wir im Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka) durch.
 
-## Zobacz też
+## Siehe auch
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)
+- [Spenden — Überweisungsdaten](/darowizna)

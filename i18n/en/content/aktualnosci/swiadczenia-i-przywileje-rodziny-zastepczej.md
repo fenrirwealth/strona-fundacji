@@ -1,80 +1,82 @@
 ---
-title: "Ile dostaje rodzina zastępcza? Świadczenia i przywileje 2026"
+title: "How much does a foster family receive in Poland? Benefits and entitlements 2026"
 date: "2026-12-01T15:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Kwoty na utrzymanie dziecka od 1 czerwca 2026 r., 800+, wynagrodzenie rodzin zawodowych, świadczenia dodatkowe, urlop i wsparcie koordynatora — w jednym miejscu."
+category: "Guide"
+filters: ["Partnerships"]
+excerpt: "Child maintenance amounts from 1 June 2026, the 800+ benefit, pay for professional foster families, additional benefits, leave and coordinator support — all in one place."
 image: "/assets/aktualnosci/zima-w-domu-dziecka-6.webp"
-imageAlt: "Pokój zabaw z huśtawką i zabawkami sensorycznymi"
+imageAlt: "A playroom with a swing and sensory toys"
 draft: false
 ---
 
-Rodzina zastępcza dostaje na każde umieszczone u niej dziecko świadczenie na pokrycie kosztów jego utrzymania. Od 1 czerwca 2026 r. wynosi ono co najmniej **1 075 zł** miesięcznie w rodzinie spokrewnionej oraz **1 628 zł** w rodzinie niezawodowej, zawodowej i w rodzinnym domu dziecka. Do tego dochodzi **800 zł** świadczenia wychowawczego na każde dziecko do 18. roku życia. Rodzina zawodowa i prowadzący rodzinny dom dziecka otrzymują dodatkowo wynagrodzenie — co najmniej **4 100 zł** miesięcznie.
+> This guide describes the Polish foster care system.
 
-> Stan prawny na 1 grudnia 2026 r. Podstawa: ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (t.j. Dz.U. z 2026 r. poz. 980), obwieszczenie M.P. z 2026 r. poz. 341 oraz ustawa o pomocy państwa w wychowywaniu dzieci. Podane kwoty są minimalne — rada powiatu może je podwyższyć. Wysokość świadczeń w swoim powiecie potwierdzisz u organizatora rodzinnej pieczy zastępczej (najczęściej PCPR).
+In Poland, a foster family receives a benefit to cover the maintenance costs of each child placed with it. From 1 June 2026 it is at least **PLN 1,075** a month in a kinship foster family and **PLN 1,628** in a non-professional or professional foster family and in a family children's home. On top of that comes the **PLN 800** child-raising benefit for each child under 18. Professional foster families and those running a family children's home also receive pay — at least **PLN 4,100** a month.
 
-## Świadczenia obowiązkowe — kwoty od 1 czerwca 2026 r.
+> Legal status as of 1 December 2026. Basis: the Act of 9 June 2011 on family support and the foster care system (consolidated text, Journal of Laws 2026, item 980), the notice in Monitor Polski 2026, item 341, and the Act on state support in raising children. The amounts given are minimums — the county council may raise them. You can confirm the amounts in your county with the family foster care organiser (usually the PCPR).
 
-| Świadczenie | Komu przysługuje | Kwota minimalna miesięcznie |
+## Mandatory benefits — amounts from 1 June 2026
+
+| Benefit | Who is entitled | Minimum monthly amount |
 |---|---|---|
-| Na utrzymanie dziecka | Rodzina zastępcza spokrewniona | 1 075 zł |
-| Na utrzymanie dziecka | Rodzina niezawodowa, zawodowa, rodzinny dom dziecka | 1 628 zł |
-| Dodatek na dziecko z orzeczeniem o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności | Wszystkie formy rodzinnej pieczy | 328 zł |
-| Świadczenie wychowawcze (800+) | Wszystkie formy rodzinnej pieczy, na dziecko do 18. roku życia | 800 zł |
+| Child maintenance | Kinship foster family | PLN 1,075 |
+| Child maintenance | Non-professional or professional foster family, family children's home | PLN 1,628 |
+| Supplement for a child with a disability certificate or a certificate of significant or moderate disability | All forms of family foster care | PLN 328 |
+| Child-raising benefit (800+) | All forms of family foster care, for a child under 18 | PLN 800 |
 
-Kwoty świadczenia na utrzymanie dziecka i dodatku są co roku waloryzowane od 1 czerwca. Na dziecko umieszczone w pieczy zastępczej świadczenie wychowawcze przysługuje wyłącznie rodzinie zastępczej (albo prowadzącemu rodzinny dom dziecka lub placówkę), a nie rodzicom biologicznym. Wnioski o 800+ na dzieci w pieczy rozpatruje powiat.
+The child maintenance benefit and the supplement are indexed every year from 1 June. For a child placed in foster care, the child-raising benefit goes only to the foster family (or whoever runs the family children's home or facility), not to the biological parents. Applications for 800+ for children in foster care are handled by the county.
 
-## Wynagrodzenie rodziny zawodowej i rodzinnego domu dziecka
+## Pay for professional foster families and family children's homes
 
-Rodzinie zastępczej zawodowej i prowadzącemu rodzinny dom dziecka przysługuje miesięczne wynagrodzenie nie niższe niż **4 100 zł**. Rodzina zawodowa pełniąca funkcję pogotowia rodzinnego otrzymuje co najmniej **124% tej kwoty**, czyli 5 084 zł. Wysokość wynagrodzenia w umowie ze starostą zależy m.in. od kwalifikacji, ukończonych szkoleń i ocen rodziny. Wiele powiatów płaci więcej niż ustawowe minimum. Więcej o tej formie pieczy przeczytasz w tekście [Rodzina zastępcza zawodowa](/aktualnosci/rodzina-zastepcza-zawodowa).
+A professional foster family and a person running a family children's home are entitled to monthly pay of at least **PLN 4,100**. A professional foster family acting as an emergency family receives at least **124% of this amount**, i.e. PLN 5,084. The pay in the contract with the starosta depends on qualifications, completed training and the family's assessments, among other things. Many counties pay more than the statutory minimum. Read more about this form of care in [Professional foster family](/aktualnosci/rodzina-zastepcza-zawodowa).
 
-Rodzina spokrewniona i niezawodowa nie otrzymują wynagrodzenia — tylko świadczenia na dziecko.
+Kinship and non-professional foster families receive no pay — only benefits for the child.
 
-## Świadczenia dodatkowe (przyznawane przez starostę)
+## Additional benefits (granted by the starosta)
 
-Te świadczenia są fakultatywne: przyznaje je starosta, a zasady i kwoty zależą od powiatu. Najczęściej obejmują:
+These benefits are discretionary: the starosta grants them, and the rules and amounts depend on the county. Most often they include:
 
-- **jednorazowe świadczenie na potrzeby dziecka przyjmowanego do rodziny** — np. na łóżko, ubrania czy wyprawkę;
-- **dofinansowanie do wypoczynku** dziecka poza miejscem zamieszkania;
-- **świadczenie na wydarzenia losowe** i inne nieprzewidziane koszty związane z opieką;
-- **środki na utrzymanie lokalu mieszkalnego** — dla rodzin niezawodowych i zawodowych oraz rodzinnych domów dziecka, na zasadach przewidzianych w ustawie;
-- w określonych przypadkach (zwłaszcza przy większej liczbie dzieci) — zatrudnienie osoby do pomocy przy opiece i pracach domowych.
+- **a one-off benefit for the needs of a child joining the family** — e.g. for a bed, clothes or a starter kit;
+- **funding for the child's holiday** away from home;
+- **a benefit for unforeseen events** and other unexpected care-related costs;
+- **funds for maintaining the home** — for non-professional and professional foster families and family children's homes, under the rules set out in the act;
+- in certain cases (especially with more children) — employing a person to help with care and housework.
 
-## Przywileje i wsparcie poza pieniędzmi
+## Entitlements and non-financial support
 
-- **Koordynator rodzinnej pieczy zastępczej** — pomaga w sprawach dziecka, kontaktach z sądem, szkołą i rodziną biologiczną.
-- **Szkolenia, poradnictwo i pomoc specjalistów** — organizowane przez organizatora pieczy, także po przyjęciu dziecka.
-- **Rodzina pomocowa** — przejmuje czasowo opiekę nad dzieckiem, gdy rodzina zastępcza nie może jej sprawować, np. z powodu choroby lub wypoczynku.
-- **Urlop na warunkach urlopu macierzyńskiego** — przysługuje pracownikowi, który przyjął dziecko na wychowanie jako rodzina zastępcza. Nie dotyczy rodzin zastępczych zawodowych.
-- **Pomoc dla wychowanka po 18. roku życia** — osoba usamodzielniana może otrzymać m.in. pomoc na kontynuowanie nauki i na usamodzielnienie. Kwoty również są waloryzowane od 1 czerwca.
+- **Family foster care coordinator** — helps with the child's matters and contacts with the court, school and biological family.
+- **Training, counselling and specialist help** — organised by the foster care organiser, also after the child arrives.
+- **Support family** — temporarily takes over care of the child when the foster family cannot provide it, e.g. due to illness or a holiday.
+- **Leave on the terms of maternity leave** — available to an employee who has taken a child into care as a foster family. It does not apply to professional foster families.
+- **Help for young people after 18** — a person becoming independent can receive help to continue education and to start an independent life, among other things. These amounts are also indexed from 1 June.
 
-## Czy świadczenia na dziecko zależą od dochodu?
+## Do child benefits depend on income?
 
-Nie. Świadczenie na pokrycie kosztów utrzymania dziecka i 800+ nie zależą od dochodu rodziny zastępczej. Kwota świadczenia na utrzymanie może natomiast zostać obniżona, jeśli dziecko ma własny dochód, np. alimenty lub rentę rodzinną. Zasady tego obniżenia określa ustawa — szczegóły wyjaśni organizator pieczy.
+No. The child maintenance benefit and 800+ don't depend on the foster family's income. The maintenance benefit may, however, be reduced if the child has their own income, e.g. maintenance payments or a survivor's pension. The act sets out the rules for this reduction — the foster care organiser will explain the details.
 
-## Najczęstsze pytania
+## Frequently asked questions
 
-**Czy babcia wychowująca wnuka dostaje świadczenie?**
-Tak, jeśli sąd ustanowił ją rodziną zastępczą spokrewnioną. Przysługuje jej wtedy co najmniej 1 075 zł na dziecko oraz 800+.
+**Does a grandmother raising her grandchild receive a benefit?**
+Yes, if the court has appointed her as a kinship foster family. She is then entitled to at least PLN 1,075 per child plus 800+.
 
-**Gdzie złożyć wniosek?**
-U organizatora rodzinnej pieczy zastępczej lub w jednostce wskazanej przez starostę (zwykle PCPR).
+**Where do I apply?**
+To the family foster care organiser or the unit designated by the starosta (usually the PCPR).
 
-## Jak wspieramy rodziny zastępcze
+## How we support foster families
 
-Świadczenia nie pokrywają wszystkich potrzeb — zwłaszcza na początku, gdy dziecko trafia do rodziny bez własnych rzeczy. Fundacja Lepszy Dom Lepsze Jutro przekazuje rodzinom zastępczym i placówkom dary rzeczowe przez cały rok. Zobacz [listę najczęstszych potrzeb](/aktualnosci/czego-potrzebuja-domy-dziecka) albo przeczytaj, [jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza).
+Benefits don't cover every need — especially at the start, when a child arrives in a family without their own belongings. The Lepszy Dom Lepsze Jutro Foundation gives in-kind donations to foster families and care facilities all year round. See the [list of the most common needs](/aktualnosci/czego-potrzebuja-domy-dziecka) or read [how to become a foster family](/aktualnosci/jak-zostac-rodzina-zastepcza).
 
-## Źródła
+## Sources (in Polish)
 
-- Ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, t.j. Dz.U. z 2026 r. poz. 980 — [Internetowy System Aktów Prawnych](https://isap.sejm.gov.pl/)
-- [Obwieszczenie w sprawie wysokości kwot świadczeń od 1 czerwca 2026 r. (M.P. z 2026 r. poz. 341)](https://www.infor.pl/akt-prawny/MPO.2026.089.0000341,obwieszczenie-ministra-rodziny-pracy-i-polityki-spolecznej-w-sprawie-wysokosci-kwot-swiadczen-przyslugujacych-rodzinie-zastepczej-i-prowadzacemu-rodzinny-dom-dziecka-wysokosci-pomocy-dla-osoby-usamodz.html)
-- [Najważniejsze informacje o programie „Rodzina 800+”](https://www.gov.pl/web/rodzina/najwazniejsze-informacje-o-programie-rodzina-502) — Ministerstwo Rodziny, Pracy i Polityki Społecznej
-- [Świadczenia przysługujące rodzinom zastępczym](https://samorzad.gov.pl/web/pcpr-swiebodzin/swiadczenia-przyslugujace-rodzinom-zastepczym) — PCPR w Świebodzinie
-- [Od 1 czerwca wzrosną świadczenia dla rodzin zastępczych](https://www.rp.pl/praca-emerytury-i-renty/art44206001-od-1-czerwca-wzrosna-swiadczenia-dla-rodzin-zastepczych-oto-nowe-kwoty) — Rzeczpospolita
+- Act of 9 June 2011 on family support and the foster care system, consolidated text, Journal of Laws 2026, item 980 — [Internet System of Legal Acts](https://isap.sejm.gov.pl/)
+- [Notice on benefit amounts from 1 June 2026 (Monitor Polski 2026, item 341)](https://www.infor.pl/akt-prawny/MPO.2026.089.0000341,obwieszczenie-ministra-rodziny-pracy-i-polityki-spolecznej-w-sprawie-wysokosci-kwot-swiadczen-przyslugujacych-rodzinie-zastepczej-i-prowadzacemu-rodzinny-dom-dziecka-wysokosci-pomocy-dla-osoby-usamodz.html)
+- [Key information about the “Rodzina 800+” programme](https://www.gov.pl/web/rodzina/najwazniejsze-informacje-o-programie-rodzina-502) — Ministry of Family, Labour and Social Policy
+- [Benefits for foster families](https://samorzad.gov.pl/web/pcpr-swiebodzin/swiadczenia-przyslugujace-rodzinom-zastepczym) — PCPR in Świebodzin
+- [Foster family benefits rise from 1 June](https://www.rp.pl/praca-emerytury-i-renty/art44206001-od-1-czerwca-wzrosna-swiadczenia-dla-rodzin-zastepczych-oto-nowe-kwoty) — Rzeczpospolita
 
-*Stan prawny na 1 grudnia 2026 r. Kwoty świadczeń zmieniają się co roku od 1 czerwca.*
+*Legal status as of 1 December 2026. Benefit amounts change every year from 1 June.*
 
-## Zobacz też
+## See also
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Make a donation — bank details](/darowizna)

@@ -1,61 +1,61 @@
 ---
-title: "Zbiórka w firmie dla dzieci. Jak zaplanować pomoc krok po kroku?"
+title: "Eine Sammlung für Kinder im Unternehmen. Wie plant man die Hilfe Schritt für Schritt?"
 date: "2026-11-26T21:15:00+01:00"
-category: "Współpraca z firmami"
-filters: ["Współprace"]
-excerpt: "Od sprawdzenia potrzeb po przekazanie darów i podsumowanie dla zespołu. Praktyczny plan firmowej zbiórki z Fundacją Lepszy Dom Lepsze Jutro."
+category: "Zusammenarbeit mit Unternehmen"
+filters: ["Kooperationen"]
+excerpt: "Von der Bedarfsklärung bis zur Übergabe der Spenden und der Zusammenfassung für das Team. Ein praktischer Plan für eine Firmensammlung mit der Stiftung Lepszy Dom Lepsze Jutro."
 image: "/assets/aktualnosci/przekazanie-darow.webp"
-imageAlt: "Przekazanie darów w działaniach Fundacji Lepszy Dom Lepsze Jutro"
+imageAlt: "Übergabe von Spenden im Rahmen der Tätigkeit der Stiftung Lepszy Dom Lepsze Jutro"
 draft: false
 ---
 
-Firmowa zbiórka zaczyna się od konkretnego pytania: czego teraz potrzebują odbiorcy pomocy? Dopiero odpowiedź pozwala wybrać rzeczy, określić termin i zaprosić pracowników do udziału. Zespół wie wtedy, na co przeznacza czas i środki, a Fundacja może przygotować przekazanie wsparcia.
+Eine Firmensammlung beginnt mit einer konkreten Frage: Was brauchen die Empfänger gerade? Erst die Antwort erlaubt es, Sachen auszuwählen, einen Termin festzulegen und die Mitarbeitenden einzuladen. Das Team weiß dann, wofür es Zeit und Mittel einsetzt, und die Stiftung kann die Übergabe vorbereiten.
 
-Fundacja Lepszy Dom Lepsze Jutro współpracuje z firmami przy darowiznach, zbiórkach pracowniczych i wolontariacie. [Poznaj formy współpracy z biznesem](/dla-firm) i wybierz taką, która odpowiada możliwościom Twojego zespołu.
+Die Stiftung Lepszy Dom Lepsze Jutro arbeitet mit Unternehmen bei Spenden, Mitarbeitersammlungen und Freiwilligenarbeit zusammen. [Lernen Sie die Formen der Zusammenarbeit mit Unternehmen kennen](/dla-firm) und wählen Sie die, die zu den Möglichkeiten Ihres Teams passt.
 
-## 1. Ustal potrzeby przed ogłoszeniem zbiórki
+## 1. Klären Sie den Bedarf, bevor Sie die Sammlung ankündigen
 
-Napisz do Fundacji, że chcesz zorganizować akcję. Podaj miejscowość, przybliżony termin, liczbę zainteresowanych osób i propozycję wsparcia. Zapytaj o aktualną listę potrzeb, wymagany stan rzeczy oraz warunki ich przekazania.
+Schreiben Sie der Stiftung, dass Sie eine Aktion organisieren möchten. Nennen Sie den Ort, einen ungefähren Termin, die Zahl der Interessierten und einen Vorschlag zur Unterstützung. Fragen Sie nach der aktuellen Bedarfsliste, dem erforderlichen Zustand der Sachen und den Übergabebedingungen.
 
-Nie każda akcja wymaga tego samego. Artykuły szkolne, wyposażenie domu czy prezenty dla konkretnego dziecka trzeba dobrać do ustalonego celu. Wcześniejsza rozmowa pomaga uniknąć zbierania przedmiotów, których odbiorcy obecnie nie potrzebują.
+Nicht jede Aktion braucht dasselbe. Schulsachen, Haushaltsausstattung oder Geschenke für ein bestimmtes Kind müssen zum vereinbarten Ziel passen. Ein Gespräch vorab hilft, keine Gegenstände zu sammeln, die die Empfänger derzeit nicht brauchen.
 
-## 2. Wybierz koordynatora i prosty plan
+## 2. Bestimmen Sie eine Koordination und einen einfachen Plan
 
-Wyznacz jedną osobę kontaktową po stronie firmy. Zapiszcie początek i koniec akcji, miejsce zbierania rzeczy, sposób oznaczania paczek i zasady kontaktu. Ustalcie z Fundacją transport albo odbiór przed rozpoczęciem zbiórki.
+Benennen Sie eine Kontaktperson im Unternehmen. Halten Sie Beginn und Ende der Aktion, den Sammelort, die Kennzeichnung der Pakete und die Kommunikationswege fest. Vereinbaren Sie Transport oder Abholung mit der Stiftung vor Beginn der Sammlung.
 
-Jeżeli firma ma kilka oddziałów, przyda się wspólna lista potrzeb z osobami odpowiedzialnymi za poszczególne pozycje. Dzięki temu zespół może uzupełniać brakujące rzeczy, zamiast przypadkowo powielać te same zakupy.
+Hat das Unternehmen mehrere Standorte, hilft eine gemeinsame Bedarfsliste mit Verantwortlichen für einzelne Positionen. So kann das Team Lücken füllen, statt versehentlich dieselben Einkäufe doppelt zu machen.
 
-## 3. Przygotuj czytelne zaproszenie dla pracowników
+## 3. Bereiten Sie eine klare Einladung für die Mitarbeitenden vor
 
-W wiadomości do zespołu wystarczy odpowiedzieć na pięć pytań:
+Die Nachricht an das Team muss nur fünf Fragen beantworten:
 
-- Jaki jest cel akcji i z jaką organizacją współpracujemy?
-- Jakie rzeczy zostały uzgodnione i w jakim mają być stanie?
-- Do kiedy i gdzie można je przekazać?
-- Kto odpowiada na pytania?
-- Kiedy uczestnicy otrzymają podsumowanie?
+- Was ist das Ziel der Aktion und mit welcher Organisation arbeiten wir zusammen?
+- Welche Sachen wurden vereinbart und in welchem Zustand sollen sie sein?
+- Bis wann und wo kann man sie abgeben?
+- Wer beantwortet Fragen?
+- Wann erhalten die Teilnehmenden eine Zusammenfassung?
 
-Jeśli planujecie zbiórkę środków, ustalcie z Fundacją właściwy kanał wsparcia i podajcie go w komunikacie. Materiały oraz sposób oznaczenia organizacji również warto uzgodnić przed publikacją zaproszenia.
+Wenn Sie Geld sammeln möchten, vereinbaren Sie mit der Stiftung den richtigen Spendenweg und nennen Sie ihn in der Mitteilung. Auch Materialien und die Nennung der Organisation sollten vor der Veröffentlichung der Einladung abgestimmt werden.
 
-## 4. Uporządkuj dary przed przekazaniem
+## 4. Ordnen Sie die Spenden vor der Übergabe
 
-Sprawdźcie zgodność z ustaloną listą. Opiszcie zawartość paczek i przygotujcie krótkie zestawienie. Nie wkładajcie do przesyłek informacji o dzieciach, których nie trzeba udostępniać uczestnikom akcji. Materiały do komunikacji firmy powinny być uzgodnione z organizatorem.
+Prüfen Sie sie anhand der vereinbarten Liste. Beschriften Sie den Inhalt der Pakete und erstellen Sie eine kurze Aufstellung. Legen Sie keine Informationen über die Kinder in die Sendungen, die die Teilnehmenden nicht brauchen. Materialien für die Kommunikation des Unternehmens sollten mit dem Veranstalter abgestimmt sein.
 
-Przy prezentach dla konkretnych dzieci kierujcie się wskazanym sposobem rezerwacji i przekazania. W aktualnej akcji świątecznej [portal listów do Świętego Mikołaja](https://portal.fundacjalepszydomlepszejutro.pl) pozwala zapoznać się z dziecięcymi marzeniami. Dostępność listów i zasady udziału sprawdźcie przed zakupami.
+Bei Geschenken für bestimmte Kinder halten Sie sich an die angegebene Art der Reservierung und Übergabe. In der aktuellen Weihnachtsaktion können Sie im [Portal der Briefe an den Weihnachtsmann](https://portal.fundacjalepszydomlepszejutro.pl) (auf Polnisch) die Wünsche der Kinder lesen. Prüfen Sie Verfügbarkeit und Regeln vor dem Einkauf.
 
-## 5. Zamknij akcję podsumowaniem
+## 5. Schließen Sie die Aktion mit einer Zusammenfassung ab
 
-Po przekazaniu pomocy podziękujcie uczestnikom i przekażcie potwierdzone informacje o rezultacie. W podsumowaniu można wskazać, co przygotował zespół i kiedy przekazano dary. Zakres dokumentów oraz materiałów od Fundacji ustalcie przy planowaniu współpracy.
+Danken Sie nach der Übergabe den Teilnehmenden und teilen Sie bestätigte Informationen über das Ergebnis. Die Zusammenfassung kann nennen, was das Team vorbereitet hat und wann die Spenden übergeben wurden. Welche Dokumente und Materialien die Stiftung bereitstellt, klären Sie bei der Planung.
 
-Jeśli zespół chce kontynuować działania, zapytajcie o kolejne potrzeby albo [wolontariat i pomoc organizacyjną](/aktualnosci/wolontariat-jak-sie-zglosic). Stała współpraca może mieć inny zakres niż jednorazowa zbiórka.
+Wenn das Team weitermachen möchte, fragen Sie nach weiterem Bedarf oder nach [Freiwilligenarbeit und organisatorischer Hilfe](/aktualnosci/wolontariat-jak-sie-zglosic). Eine dauerhafte Zusammenarbeit kann einen anderen Umfang haben als eine einmalige Sammlung.
 
-## Rozpocznij od wiadomości do Fundacji
+## Beginnen Sie mit einer Nachricht an die Stiftung
 
-Nie trzeba mieć od razu gotowej kampanii. Opisz możliwości firmy i zaproponuj termin rozmowy. Wspólnie można ustalić cel, logistykę i kolejne kroki.
+Sie brauchen nicht sofort eine fertige Kampagne. Beschreiben Sie die Möglichkeiten Ihres Unternehmens und schlagen Sie einen Gesprächstermin vor. Gemeinsam lassen sich Ziel, Logistik und nächste Schritte festlegen.
 
-**[Napisz w sprawie firmowej zbiórki](/kontakt?temat=wspolpraca-firmy#formularz)** · [Zobacz współpracę z firmami](/dla-firm)
+**[Schreiben Sie uns wegen einer Firmensammlung](/kontakt?temat=wspolpraca-firmy#formularz)** · [Zusammenarbeit mit Unternehmen](/dla-firm)
 
-## Zobacz też
+## Siehe auch
 
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)

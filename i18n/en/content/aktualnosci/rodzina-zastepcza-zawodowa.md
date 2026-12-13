@@ -1,90 +1,96 @@
 ---
-title: "Rodzina zastępcza zawodowa — wynagrodzenie, warunki, umowa"
+title: "Professional foster family in Poland — pay, conditions, contract"
 date: "2026-12-01T16:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Rodzina zastępcza zawodowa w 2026 r.: wynagrodzenie, pogotowie rodzinne, rodzina specjalistyczna i umowa ze starostą. Czym różni się od niezawodowej."
+category: "Guide"
+filters: ["Partnerships"]
+excerpt: "Professional foster families in Poland in 2026: pay, emergency foster care, specialist families and the contract with the starosta. How it differs from non-professional foster care."
 image: "/assets/aktualnosci/dzien-dziecka-4.webp"
-imageAlt: "Książki, gry i zabawki przekazane dzieciom"
+imageAlt: "Books, games and toys given to children"
 draft: false
 ---
 
-Rodzina zastępcza zawodowa to rodzina, która opiekuje się dziećmi na podstawie umowy ze starostą i otrzymuje za to wynagrodzenie. Tworzą ją małżonkowie albo osoba niepozostająca w związku małżeńskim, którzy nie są dziadkami ani rodzeństwem dziecka. Ustawowe minimum wynagrodzenia wynosi **4 100 zł** miesięcznie, a w pogotowiu rodzinnym — **5 084 zł**. Oprócz wynagrodzenia rodzina dostaje świadczenie na utrzymanie każdego dziecka (od 1 czerwca 2026 r. co najmniej 1 628 zł) i 800+.
+> This guide describes the Polish foster care system.
 
-> Stan prawny na 1 grudnia 2026 r. Podstawa: ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (t.j. Dz.U. z 2026 r. poz. 980). Tekst ma charakter informacyjny. Warunki umowy i wynagrodzenie w Twoim powiecie ustala starosta — zapytaj organizatora rodzinnej pieczy zastępczej (najczęściej PCPR).
+A professional foster family looks after children under a contract with the starosta (head of the county) and is paid for it. It can be a married couple or a single person who are not the child's grandparents or siblings. The statutory minimum pay is **PLN 4,100** a month, and **PLN 5,084** for emergency foster care. In addition to pay, the family receives a maintenance benefit for each child (at least PLN 1,628 from 1 June 2026) and 800+.
 
-## Zawodowa czy niezawodowa — różnice
+> Legal status as of 1 December 2026. Basis: the Act of 9 June 2011 on family support and the foster care system (consolidated text, Journal of Laws 2026, item 980). This text is for information only. Contract terms and pay in your county are set by the starosta — ask the family foster care organiser (usually the PCPR).
 
-| | Rodzina niezawodowa | Rodzina zawodowa |
+**First step:** contact the family foster care organiser in your county — in Warsaw this is the [Warsaw Family Support Centre](https://www.wcpr.pl) (WCPR). We describe the general conditions and stages in the guide [How to become a foster family?](/aktualnosci/jak-zostac-rodzina-zastepcza)
+
+## Professional or non-professional — the differences
+
+| | Non-professional family | Professional family |
 |---|---|---|
-| Podstawa | Postanowienie sądu | Postanowienie sądu i umowa ze starostą |
-| Wynagrodzenie | Brak | Co najmniej 4 100 zł (pogotowie: 5 084 zł) |
-| Świadczenie na dziecko | Co najmniej 1 628 zł | Co najmniej 1 628 zł |
-| Stały dochód kandydatów | Wymagany | Nie jest wymagany ustawowo |
-| Kto może ją tworzyć | Osoby niespokrewnione lub dalsza rodzina | Osoby, które nie są wstępnymi ani rodzeństwem dziecka |
-| Liczba dzieci | Do 3 jednocześnie (z wyjątkami, np. dla rodzeństwa) | Do 3 jednocześnie (z wyjątkami, np. dla rodzeństwa) |
+| Basis | Court decision | Court decision and contract with the starosta |
+| Pay | None | At least PLN 4,100 (emergency care: PLN 5,084) |
+| Benefit per child | At least PLN 1,628 | At least PLN 1,628 |
+| Stable income of candidates | Required | Not required by law |
+| Who can form it | Unrelated people or more distant relatives | People who are not the child's ascendants or siblings |
+| Number of children | Up to 3 at once (with exceptions, e.g. for siblings) | Up to 3 at once (with exceptions, e.g. for siblings) |
 
-Obie formy wymagają spełnienia tych samych warunków ustawowych, kwalifikacji i szkolenia. Szczegóły opisaliśmy w tekście [Jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza).
+Both forms require meeting the same statutory conditions, qualification and training. We describe the details in [How to become a foster family](/aktualnosci/jak-zostac-rodzina-zastepcza).
 
-## Trzy rodzaje rodziny zawodowej
+## Three kinds of professional family
 
-**Rodzina zastępcza zawodowa** — przyjmuje dzieci na dłuższy czas, do powrotu do rodziny biologicznej, przysposobienia albo usamodzielnienia.
+**Professional foster family** — takes children in for a longer period, until they return to their biological family, are adopted or become independent.
 
-**Pogotowie rodzinne** — przyjmuje dzieci na krótki czas, do uregulowania ich sytuacji, często w trybie nagłym. Jednocześnie może przebywać w nim nie więcej niż troje dzieci, a ustawa ogranicza też maksymalny czas pobytu. Szkolenie kandydatów obejmuje dodatkowo przygotowanie do krótkiego pobytu dziecka i adaptacji do nowej sytuacji.
+**Emergency foster family** — takes children in for a short time until their situation is resolved, often at very short notice. No more than three children may stay at once, and the act also limits the maximum length of stay. Candidate training additionally covers preparing for a child's short stay and adaptation to a new situation.
 
-**Rodzina zawodowa specjalistyczna** — przyjmuje m.in. dzieci z orzeczeniem o niepełnosprawności, dzieci niedostosowane społecznie oraz małoletnie matki z dziećmi.
+**Specialist professional family** — takes in, among others, children with a disability certificate, socially maladjusted children and underage mothers with their children.
 
-## Wynagrodzenie rodziny zastępczej zawodowej w 2026 r.
+## Pay for professional foster families in 2026
 
-- **Rodzina zawodowa i prowadzący rodzinny dom dziecka:** co najmniej 4 100 zł miesięcznie.
-- **Pogotowie rodzinne:** co najmniej 124% tej kwoty, czyli 5 084 zł miesięcznie.
+- **Professional family and family children's home:** at least PLN 4,100 a month.
+- **Emergency foster family:** at least 124% of this amount, i.e. PLN 5,084 a month.
 
-To kwoty minimalne. Konkretną stawkę określa umowa ze starostą. Przy jej ustalaniu bierze się pod uwagę zwłaszcza kwalifikacje, ukończone szkolenia i oceny rodziny. Rada powiatu może uchwalić wyższe wynagrodzenia — tak robi wiele powiatów, np. w powiecie oławskim od 1 czerwca 2026 r. rodzina zawodowa z jednym dzieckiem otrzymuje co najmniej 5 688,47 zł brutto. Wynagrodzenia są waloryzowane wskaźnikiem cen towarów i usług konsumpcyjnych.
+These are minimum amounts. The actual rate is set in the contract with the starosta. It takes into account in particular qualifications, completed training and the family's assessments. The county council may adopt higher pay — many counties do; for example, in Oława county from 1 June 2026 a professional family with one child receives at least PLN 5,688.47 gross. Pay is indexed to the consumer price index.
 
-Do wynagrodzenia dochodzą świadczenia na dzieci:
+On top of pay come the child benefits:
 
-- co najmniej 1 628 zł miesięcznie na utrzymanie każdego dziecka;
-- 328 zł dodatku na dziecko z orzeczeniem o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności;
-- 800 zł świadczenia wychowawczego na dziecko do 18. roku życia.
+- at least PLN 1,628 a month for the maintenance of each child;
+- a PLN 328 supplement for a child with a disability certificate or a certificate of significant or moderate disability;
+- the PLN 800 child-raising benefit for a child under 18.
 
-Pełne zestawienie znajdziesz w tekście [Ile dostaje rodzina zastępcza](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej).
+You'll find the full overview in [How much does a foster family receive](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej).
 
-## Umowa ze starostą
+## The contract with the starosta
 
-Rodzina zawodowa zawiera umowę o pełnienie funkcji rodziny zastępczej zawodowej. Umowa określa m.in. wynagrodzenie oraz prawa i obowiązki stron. Rodzina zawodowa może też otrzymać środki na utrzymanie lokalu mieszkalnego, a w określonych sytuacjach — pomoc osoby zatrudnionej do pomocy przy opiece i pracach domowych.
+A professional family signs a contract to act as a professional foster family. The contract sets out pay and the rights and obligations of the parties, among other things. A professional family may also receive funds for maintaining their home and, in certain situations, help from a person employed to assist with care and housework.
 
-Rodzina zawodowa współpracuje z koordynatorem rodzinnej pieczy zastępczej i podlega okresowej ocenie. Gdy nie może czasowo sprawować opieki — np. z powodu choroby lub wypoczynku — dziecko trafia do rodziny pomocowej.
+A professional family works with a family foster care coordinator and is assessed periodically. When it temporarily cannot provide care — e.g. due to illness or a holiday — the child goes to a support family.
 
-## Dla kogo jest rodzina zawodowa?
+## Who is a professional family for?
 
-Ta forma pieczy jest dla osób, które chcą zająć się opieką nad dziećmi jako głównym zajęciem. Wymaga dyspozycyjności i gotowości na przyjmowanie dzieci po trudnych doświadczeniach — w przypadku pogotowia rodzinnego także w nocy i bez uprzedzenia. W zamian rodzina otrzymuje stałe wynagrodzenie, szkolenia i wsparcie specjalistów.
+This form of care is for people who want to make caring for children their main occupation. It requires availability and readiness to take in children with difficult experiences — for emergency foster care, also at night and without warning. In return the family receives a stable income, training and specialist support.
 
-## Najczęstsze pytania
+## Frequently asked questions
 
-**Czy rodzina zawodowa musi zrezygnować z pracy?**
-Ustawa nie wymaga tego wprost, ale opieka nad dziećmi wymaga dyspozycyjności. Możliwość łączenia jej z inną pracą warto omówić z organizatorem pieczy przed podpisaniem umowy.
+**Does a professional family have to give up work?**
+The act doesn't require it explicitly, but caring for children requires availability. It's worth discussing whether you can combine it with other work with the foster care organiser before signing the contract.
 
-**Czy rodzina zawodowa ma prawo do urlopu na warunkach urlopu macierzyńskiego?**
-Nie. Ten urlop przysługuje pracownikowi, który przyjął dziecko jako rodzina zastępcza, z wyjątkiem rodzin zastępczych zawodowych.
+**Is a professional family entitled to leave on the terms of maternity leave?**
+No. This leave is available to an employee who has taken in a child as a foster family, except for professional foster families.
 
-**Czy wynagrodzenie zależy od liczby dzieci?**
-Ustawa określa minimum niezależnie od liczby dzieci. Niektóre powiaty uzależniają wyższą stawkę od liczby przyjętych dzieci — sprawdź uchwałę swojej rady powiatu.
+**Does pay depend on the number of children?**
+The act sets a minimum regardless of the number of children. Some counties link a higher rate to the number of children taken in — check your county council's resolution.
 
-## Jak wspieramy rodziny zastępcze
+## How we support foster families
 
-Fundacja Lepszy Dom Lepsze Jutro pomaga rodzinom zastępczym i placówkom, przekazując dary rzeczowe przez cały rok — także rodzinom pełniącym funkcję pogotowia, do których dzieci trafiają nagle i bez własnych rzeczy. Zobacz, [czego najczęściej potrzebują](/aktualnosci/czego-potrzebuja-domy-dziecka).
+The Lepszy Dom Lepsze Jutro Foundation helps foster families and care facilities by giving in-kind donations all year round — including emergency foster families, who take in children suddenly and without belongings of their own. See [what they most often need](/aktualnosci/czego-potrzebuja-domy-dziecka), find out [how to support a foster family by buying a specific item](/poradniki/pomoc-rodzinie-zastepczej), or [ask about families' current needs](/kontakt?temat=biezace-potrzeby#formularz).
 
-## Źródła
+## Sources (in Polish)
 
-- Ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, t.j. Dz.U. z 2026 r. poz. 980 — [Internetowy System Aktów Prawnych](https://isap.sejm.gov.pl/)
-- [Art. 85 — wynagrodzenie rodziny zastępczej i prowadzącego rodzinny dom dziecka](https://lexlege.pl/ustawa-o-wspieraniu-rodziny-i-systemie-pieczy-zastepczej/art-85) — LexLege
-- [Uzasadnienie projektu nowelizacji (druk nr 1004)](https://api.sejm.gov.pl/sejm/term10/prints/1004/1004.pdf) — Sejm RP
-- [Uchwała Rady Powiatu w Oławie w sprawie podwyższenia świadczeń od 1 czerwca 2026 r.](https://www.inforlex.pl/download/akty_pdf,U70,2026,190,3217.pdf)
-- [Rozporządzenie w sprawie szkoleń dla kandydatów na rodziny zastępcze (Dz.U. 2023 poz. 2452)](https://api.sejm.gov.pl/eli/acts/DU/2023/2452/text.html)
+- Act of 9 June 2011 on family support and the foster care system, consolidated text, Journal of Laws 2026, item 980 — [Internet System of Legal Acts](https://isap.sejm.gov.pl/)
+- [Art. 85 — pay for foster families and those running a family children's home](https://lexlege.pl/ustawa-o-wspieraniu-rodziny-i-systemie-pieczy-zastepczej/art-85) — LexLege
+- [Explanatory memorandum to the amendment bill (print no. 1004)](https://api.sejm.gov.pl/sejm/term10/prints/1004/1004.pdf) — Sejm of the Republic of Poland
+- [Resolution of the Oława County Council on raising benefits from 1 June 2026](https://www.inforlex.pl/download/akty_pdf,U70,2026,190,3217.pdf)
+- [Regulation on training for foster family candidates (Journal of Laws 2023, item 2452)](https://api.sejm.gov.pl/eli/acts/DU/2023/2452/text.html)
 
-*Stan prawny na 1 grudnia 2026 r. Kwoty zmieniają się co roku.*
+*Legal status as of 1 December 2026. Amounts change every year.*
 
-## Zobacz też
+## See also
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [How to become a foster family? Conditions, stages and benefits](/aktualnosci/jak-zostac-rodzina-zastepcza)
+- [How to support a foster family](/poradniki/pomoc-rodzinie-zastepczej)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)

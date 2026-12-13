@@ -1,16 +1,16 @@
 ---
-title: "Świąteczna paczka od pracowników Elektrohome już u nas"
+title: "A Christmas package from Elektrohome employees has arrived"
 date: "2026-12-04T09:00:00+01:00"
-category: "Świąteczna ekipa"
-filters: ["Święta", "Współprace"]
-excerpt: "Odebraliśmy dary z firmowej zbiórki Elektrohome. Dziękujemy wszystkim pracownikom, którzy przygotowali niespodzianki dla dzieci."
+category: "Christmas team"
+filters: ["Christmas", "Partnerships"]
+excerpt: "We have collected the donations from Elektrohome's company collection. Thank you to all the employees who prepared surprises for the children."
 image: "/assets/aktualnosci/elektrohome-swieta.jpg"
-imageAlt: "Podziękowanie dla pracowników Elektrohome obok zdjęcia odebranych darów: kolorowych toreb, słodyczy i czerwonego plecaka."
+imageAlt: "A thank-you to Elektrohome employees next to a photo of the collected donations: colourful bags, sweets and a red backpack."
 draft: false
 ---
 
-Pracownicy [Elektrohome](https://elektrohome.pl) zorganizowali w swojej firmie świąteczną zbiórkę dla dzieci. Odebraliśmy już przygotowane przez nich dary. Wśród upominków są słodycze i czerwony plecak, który widać na zdjęciu.
+Employees of [Elektrohome](https://elektrohome.pl) organised a Christmas collection for children at their company. We have already collected the donations they prepared. Among the gifts are sweets and the red backpack you can see in the photo.
 
-Ekipo Elektrohome, dziękujemy każdej osobie, która przyniosła upominek, i wszystkim, którzy zebrali dary i przygotowali je do odbioru. Dzięki Wam dzieci z domów dziecka i rodzin zastępczych dostaną na święta niespodzianki od ludzi, którzy o nich pomyśleli.
+Elektrohome team, thank you to everyone who brought a gift and to all who collected the donations and got them ready for pickup. Thanks to you, children from children's homes and foster families will receive Christmas surprises from people who thought of them.
 
-Teraz nasza kolej na pakowanie. Gdy wszystko będzie gotowe, paczka ruszy w dalszą drogę do dzieci.
+Now it's our turn to pack. When everything is ready, the package will continue its journey to the children.

@@ -1,32 +1,32 @@
 ---
-title: "Do naszej akcji dołączył Polski Ken!"
+title: "Polski Ken has joined our campaign!"
 date: "2026-11-24T09:30:00+01:00"
-category: "Świąteczna ekipa"
-filters: ["Święta", "Współprace"]
-excerpt: "Michał Ken Przybyłowicz dołączył do świątecznej akcji Fundacji Lepszy Dom Lepsze Jutro. Razem zapraszamy do pomocy dzieciom z domów dziecka i rodzin zastępczych."
+category: "Christmas team"
+filters: ["Christmas", "Partnerships"]
+excerpt: "Michał Ken Przybyłowicz has joined the Christmas campaign of the Lepszy Dom Lepsze Jutro Foundation. Together we invite you to help children from children's homes and foster families."
 image: "/assets/aktualnosci/polski-ken-swiateczna-paczka.webp"
-imageAlt: "Michał Ken Przybyłowicz w białym swetrze na tle świątecznej choinki"
+imageAlt: "Michał Ken Przybyłowicz in a white jumper in front of a Christmas tree"
 draft: false
 ---
 
-**Do naszej akcji dołączył Michał Ken Przybyłowicz, znany jako Polski Ken. Michale, cieszymy się, że jesteś z nami!**
+**Michał Ken Przybyłowicz, known as Polski Ken, has joined our campaign. Michał, we're delighted to have you with us!**
 
-Przed nami wspólna misja: zamienić dziecięce marzenia w prezenty. Wymarzone klocki, książka, gra na wspólne wieczory — każdy upominek wybieramy z myślą o dziecku, jego wieku i zainteresowaniach. Chcemy, by otwieraniu paczek towarzyszyły radość i poczucie, że ktoś pamięta o tych marzeniach.
+We have a shared mission ahead: to turn children's dreams into gifts. The building bricks they dream of, a book, a game for evenings together — we choose every gift with the child, their age and interests in mind. We want the opening of each package to bring joy and the feeling that someone remembers these dreams.
 
-## Świąteczna paczka, do której możesz dołączyć
+## A Christmas package you can join
 
-Fundacja Lepszy Dom Lepsze Jutro po raz piąty organizuje Świąteczną Zbiórkę Pełną Miłości. Przygotowujemy prezenty dla dzieci z domów dziecka i rodzin zastępczych. Cieszymy się, że do grona osób wspierających tę inicjatywę dołączył Michał.
+For the fifth time, the Lepszy Dom Lepsze Jutro Foundation is organising the Świąteczna Zbiórka Pełna Miłości (Christmas Collection Full of Love). We are preparing gifts for children from children's homes and foster families. We are glad that Michał has joined the people supporting this initiative.
 
-Dziękujemy mu za wsparcie, a wszystkim darczyńcom i wolontariuszom — za wpłaty, przekazane prezenty i czas poświęcony na przygotowanie paczek.
+Thank you to him for his support, and to all donors and volunteers — for donations, gifts and the time spent preparing the packages.
 
-## Pomóż zamienić marzenia w prezenty
+## Help turn dreams into gifts
 
-Wesprzyj zbiórkę dowolną kwotą lub udostępnij informację o akcji. Każda wpłata pomaga kupić kolejne upominki, a udostępnienie może dotrzeć do następnej osoby, która zechce pomóc.
+Support the fundraiser with any amount or share information about the campaign. Every donation helps buy more gifts, and a share may reach the next person who wants to help.
 
-**[Dołącz do naszej świątecznej paczki — wesprzyj zbiórkę](https://www.siepomaga.pl/dzieciece-marzenia26)**
+**[Join our Christmas package — support the fundraiser](https://www.siepomaga.pl/dzieciece-marzenia26)**
 
-Chcesz przygotować prezent z konkretnego listu? [Zajrzyj do portalu listów do Świętego Mikołaja](https://portal.fundacjalepszydomlepszejutro.pl).
+Want to prepare a gift from a specific letter? [Visit the Letters to Santa portal](https://portal.fundacjalepszydomlepszejutro.pl) (in Polish).
 
-[Poznaj Michała na Instagramie — @polski_ken](https://www.instagram.com/polski_ken/) · [Zobacz nasz post na Facebooku](https://www.facebook.com/photo/?fbid=1138689078915442)
+[Meet Michał on Instagram — @polski_ken](https://www.instagram.com/polski_ken/) · [See our post on Facebook](https://www.facebook.com/photo/?fbid=1138689078915442)
 
-*Zdjęcie: Instagram @polski_ken, publikacja z 24 grudnia 2025 r. Wykorzystane za zgodą.*
+*Photo: Instagram @polski_ken, posted on 24 December 2025. Used with permission.*

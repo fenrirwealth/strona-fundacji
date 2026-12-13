@@ -1,56 +1,56 @@
 ---
-title: "Pomoc dla domów dziecka w Warszawie i rodzin zastępczych"
-seoTitle: "Domy dziecka w Warszawie — jak pomóc | Lepszy Dom Lepsze Jutro"
-description: "Fundacja z Warszawy wspiera domy dziecka, placówki opiekuńczo-wychowawcze i rodziny zastępcze: dary, wyprawki, paczki świąteczne. Sprawdź, jak możesz pomóc."
-lead: "Fundacja Lepszy Dom Lepsze Jutro działa w Warszawie. Wspieramy dzieci z domów dziecka, placówek opiekuńczo-wychowawczych i rodzin zastępczych — rzeczowo, finansowo i przez zbiórki prowadzone razem z ludźmi i firmami."
-eyebrow: "Domy dziecka · Warszawa"
+title: "Help for children's homes and foster families in Warsaw"
+seoTitle: "Children's homes in Warsaw — how to help | Lepszy Dom Lepsze Jutro"
+description: "A Warsaw foundation supporting children's homes, care facilities and foster families: donations, school kits, Christmas packages. See how you can help."
+lead: "The Lepszy Dom Lepsze Jutro Foundation works in Warsaw. We support children from children's homes, care facilities and foster families — with goods, money and collections run together with people and companies."
+eyebrow: "Children's homes · Warsaw"
 image: "/assets/aktualnosci/zima-w-domu-dziecka-1.webp"
-imageAlt: "Przedpokój w domu dziecka — półka z butami dzieci"
-cta: "Zapytaj o aktualne potrzeby"
+imageAlt: "The hallway of a children's home — a shelf with the children's shoes"
+cta: "Ask about current needs"
 ctaHref: "/kontakt"
 faq:
-  - q: "Jak pomóc domowi dziecka w Warszawie?"
-    a: "Najprościej przez organizację, która zna placówki i wie, czego brakuje teraz. Możesz przekazać dary po wcześniejszym uzgodnieniu, wpłacić darowiznę na konto Fundacji albo zgłosić się do wolontariatu."
-  - q: "Czy mogę zawieźć dary bezpośrednio do domu dziecka?"
-    a: "Tylko po uzgodnieniu z placówką. Dzieci mają swój rytm dnia, a placówka musi wiedzieć, kto i po co przychodzi. Jeśli przekazujesz dary przez Fundację, zadzwoń wcześniej — ustalimy, gdzie się przydadzą."
-  - q: "Czego najczęściej brakuje w domach dziecka?"
-    a: "Potrzeby zmieniają się w ciągu roku: buty i ubrania na kolejny sezon, wyprawki przed wrześniem, środki czystości, zabawki i rzeczy codziennego użytku. Pełną listę opisujemy w poradniku o potrzebach domów dziecka."
-  - q: "Czy pomagacie też rodzinom zastępczym?"
-    a: "Tak. Fundacja wspiera dzieci zarówno z placówek opiekuńczo-wychowawczych, jak i z rodzin zastępczych. Formy pomocy są takie same: dary, wpłaty i wolontariat."
-  - q: "Co dzieje się z darami, których jest za dużo?"
-    a: "Fundacja ma własny magazyn. Nadwyżki przechowujemy i przekazujemy w ciągu roku kolejnym potrzebującym."
+  - q: "How can I help a children's home in Warsaw?"
+    a: "The simplest way is through an organisation that knows the care facilities and what they need right now. You can give donations after agreeing them in advance, donate to the Foundation's account or sign up to volunteer."
+  - q: "Can I take donations directly to a children's home?"
+    a: "Only after agreeing it with the facility. Children have their own daily rhythm, and the facility needs to know who is coming and why. If you give donations through the Foundation, call us first — we will agree where they will be useful."
+  - q: "What do children's homes most often lack?"
+    a: "Needs change during the year: shoes and clothes for the next season, school kits before September, cleaning products, toys and everyday items. We describe the full list in our guide to what children's homes need."
+  - q: "Do you also help foster families?"
+    a: "Yes. The Foundation supports children both from care facilities and from foster families. The forms of help are the same: donations of goods, money and volunteering."
+  - q: "What happens to surplus donations?"
+    a: "The Foundation has its own warehouse. We store surplus and pass it on during the year to others in need."
 ---
 
-## Gdzie oddać rzeczy dla dzieci w Warszawie?
+## Where to donate things for children in Warsaw?
 
-Jeśli masz już zabawki lub ubrania, [sprawdź, jak zgłosić dary i uzgodnić miejsce przekazania](/poradniki/przekazanie-rzeczy). W pierwszej wiadomości wystarczą dzielnica, liczba rzeczy i ich stan. Gdy chcesz wesprzeć konkretną potrzebę, zobacz też, [jak przygotować pomoc dla rodziny zastępczej](/poradniki/pomoc-rodzinie-zastepczej).
+If you already have toys or clothes, [see how to offer donations and agree a handover place](/poradniki/przekazanie-rzeczy). In your first message, your district, the number of items and their condition are enough. If you want to meet a specific need, see also [how to prepare help for a foster family](/poradniki/pomoc-rodzinie-zastepczej).
 
-## Jak przygotować paczkę dla domu dziecka w Warszawie?
+## How to prepare a package for a children's home in Warsaw?
 
-Przed zakupami zadzwoń do Fundacji Lepszy Dom Lepsze Jutro pod numer **570 747 779**. Zapytaj, czego teraz brakuje, ile sztuk potrzeba oraz gdzie i kiedy przekazać paczkę. Jeśli chcesz kupić buty lub ubrania, potwierdź rozmiary.
+Before shopping, call the Lepszy Dom Lepsze Jutro Foundation on **+48 570 747 779**. Ask what is missing now, how many items are needed and where and when to hand over the package. If you want to buy shoes or clothes, confirm the sizes.
 
-Przy zbiórce w pracy podziel listę między chętnych. Jeśli potrzeba pięciu plecaków, wpisz każdy z nich w osobnym wierszu i poproś pracowników o zaznaczenie swojego wyboru. Wystarczą opisy rzeczy, bez imion i zdjęć dzieci.
+For a collection at work, divide the list among volunteers. If five backpacks are needed, put each one on a separate line and ask employees to mark their choice. Descriptions of the items are enough, without children's names or photos.
 
-## Co robimy dla domów dziecka
+## What we do for children's homes
 
-- **Dary rzeczowe.** Zbieramy i przekazujemy m.in. zabawki, wyprawki szkolne, ubrania i środki czystości — zawsze po ustaleniu, czego placówka potrzebuje.
-- **Akcje świąteczne.** W grudniu dzieci piszą [listy do Świętego Mikołaja](/listy-do-swietego-mikolaja), a darczyńcy i firmy spełniają ich marzenia. Zobacz też, [co przygotować do paczki](/aktualnosci/paczka-dla-domu-dziecka).
-- **Wyprawki szkolne.** Przed wrześniem kompletujemy przybory szkolne dla dzieci z placówek i rodzin w kryzysie.
-- **Pomoc przez cały rok.** Dzięki własnemu magazynowi dary nie przepadają — trafiają tam, gdzie są potrzebne, także po Świętach.
+- **Donations of goods.** We collect and pass on toys, school kits, clothes and cleaning products, among other things — always after confirming what the facility needs.
+- **Christmas campaigns.** In December, children write [letters to Santa](/listy-do-swietego-mikolaja), and donors and companies make their dreams come true. See also [what to put in a package](/aktualnosci/paczka-dla-domu-dziecka).
+- **School starter kits.** Before September we put together school supplies for children from care facilities and families in crisis.
+- **Help all year round.** Thanks to our own warehouse, donations don't go to waste — they go where they are needed, also after Christmas.
 
-## Jak możesz pomóc
+## How you can help
 
-1. **Sprawdź potrzeby.** Lista rzeczy, które przydają się przez cały rok: [Czego potrzebują domy dziecka](/aktualnosci/czego-potrzebuja-domy-dziecka).
-2. **Przekaż darowiznę.** Wpłata pozwala kupić dokładnie to, czego brakuje teraz. [Dane do przelewu](/darowizna).
-3. **Zostań wolontariuszem.** Pomagaj przy zbiórkach, pakowaniu i transporcie. [Wolontariat w Warszawie](/wolontariat).
-4. **Zaangażuj firmę.** Zbiórka pracownicza albo wolontariat zespołu: [Dla firm](/dla-firm) i [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+1. **Check the needs.** A list of things that are useful all year round: [What children's homes need](/aktualnosci/czego-potrzebuja-domy-dziecka).
+2. **Make a donation.** Money lets us buy exactly what is missing now. [Bank details](/darowizna).
+3. **Become a volunteer.** Help with collections, packing and transport. [Volunteering in Warsaw](/wolontariat).
+4. **Involve your company.** An employee collection or team volunteering: [For companies](/dla-firm) and [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
 
-Przed przekazaniem darów zadzwoń: [570 747 779](tel:+48570747779). Ustalimy, co jest potrzebne teraz.
+Call before handing over donations: [+48 570 747 779](tel:+48570747779). We will agree what is needed now.
 
-## Rodziny zastępcze
+## Foster families
 
-Wiele dzieci wychowuje się w rodzinnej pieczy zastępczej. Jeśli myślisz o tej drodze, przeczytaj [jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza), [jakie świadczenia przysługują rodzinie zastępczej](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) oraz czym jest [zawodowa rodzina zastępcza](/aktualnosci/rodzina-zastepcza-zawodowa).
+Many children grow up in family foster care. If you are considering this path, read [how to become a foster family](/aktualnosci/jak-zostac-rodzina-zastepcza), [what benefits foster families receive](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) and what a [professional foster family](/aktualnosci/rodzina-zastepcza-zawodowa) is (Polish law).
 
-## Pomagamy odpowiedzialnie
+## We help responsibly
 
-Nie publikujemy zdjęć ani danych, po których można rozpoznać dzieci. Nie organizujemy wizyt w placówkach bez ich zgody. Pytamy o potrzeby, zanim cokolwiek kupimy — dzięki temu pomoc trafia tam, gdzie jest najbardziej potrzebna.
+We don't publish photos or details that could identify children. We don't organise visits to care facilities without their consent. We ask about needs before we buy anything — so help goes where it is needed most.

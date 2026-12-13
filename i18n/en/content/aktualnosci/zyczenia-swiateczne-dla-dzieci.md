@@ -1,35 +1,37 @@
 ---
-title: "Życzenia świąteczne dla dzieci. Co napisać na kartce do prezentu?"
+title: "Christmas wishes for children. What to write on a gift card?"
 date: "2026-11-26T20:15:00+01:00"
-category: "Święta"
-filters: ["Święta"]
-excerpt: "Pomysły na krótkie, ciepłe życzenia do świątecznej paczki. Wybierz tekst dopasowany do prezentu i sprawdź, jak wesprzeć akcję Fundacji."
+category: "Christmas"
+filters: ["Christmas"]
+excerpt: "Ideas for short, warm wishes to put in a Christmas package. Choose a message that suits the gift and see how to support the Foundation's campaign."
 image: "/assets/aktualnosci/swieta-2025-169-dzieci.jpg"
-imageAlt: "Prezenty podczas świątecznej akcji Fundacji"
+imageAlt: "Gifts during the Foundation's Christmas campaign"
 draft: false
 ---
 
-Prezent jest już zapakowany, a na biurku wciąż leży pusta kartka. Co napisać dziecku, którego być może nigdy nie spotkasz? Wystarczą dwa zdania, które da się przeczytać jednym tchem. Pomyśl o drobnej przyjemności, której chcesz mu życzyć — śmiesznej rozgrywce, dobrej książce albo chwili na zrobienie czegoś po swojemu.
+The gift is already wrapped, but a blank card is still lying on the desk. What do you write to a child you may never meet? Two sentences that can be read in one breath are enough. Think of a small pleasure you want to wish them — a funny game, a good book or a moment to do something their own way.
 
-## Krótkie życzenia do świątecznej paczki
+> Gifts in the Foundation's campaign go to children in Poland, so it's best to write the card in Polish. Below each idea we give the Polish text you can copy.
 
-- **Do gry planszowej.** „Życzę Ci rozgrywki, którą będziecie wspominać jeszcze po świętach. Oby kostka choć raz posłuchała, ile oczek ma wyrzucić!”
-- **Do książki.** „Życzę Ci historii tak dobrej, że zechcesz przeczytać jeszcze jeden rozdział. A kiedy zamkniesz książkę — własnych pomysłów na dalszy ciąg.”
-- **Do zestawu kreatywnego.** „Niech spod Twoich rąk wyjdzie coś, czego jeszcze nikt nie wymyślił. Dużo frajdy z tworzenia!”
-- **Dla nastolatka lub nastolatki.** „Życzę Ci czasu na to, co naprawdę lubisz. Dobrych rozmów, dobrej muzyki i choć jednego dnia bez pośpiechu.”
-- **Kiedy niewiele wiesz o odbiorcy.** „Niech te święta przyniosą Ci coś, co wywoła uśmiech. Przesyłam Ci ciepłe pozdrowienia!”
+## Short wishes for a Christmas package
 
-## Jak nadać kartce osobisty ton?
+- **For a board game.** “I hope you have a game you'll still remember after Christmas. May the dice listen to you at least once!” — *„Życzę Ci rozgrywki, którą będziecie wspominać jeszcze po świętach. Oby kostka choć raz posłuchała, ile oczek ma wyrzucić!”*
+- **For a book.** “I hope you find a story so good that you'll want to read one more chapter. And when you close the book — your own ideas for what happens next.” — *„Życzę Ci historii tak dobrej, że zechcesz przeczytać jeszcze jeden rozdział. A kiedy zamkniesz książkę — własnych pomysłów na dalszy ciąg.”*
+- **For a craft set.** “May your hands create something no one has ever thought of. Have lots of fun creating!” — *„Niech spod Twoich rąk wyjdzie coś, czego jeszcze nikt nie wymyślił. Dużo frajdy z tworzenia!”*
+- **For a teenager.** “I wish you time for what you really enjoy. Good conversations, good music and at least one day without rushing.” — *„Życzę Ci czasu na to, co naprawdę lubisz. Dobrych rozmów, dobrej muzyki i choć jednego dnia bez pośpiechu.”*
+- **When you know little about the recipient.** “May this Christmas bring you something that makes you smile. Warm wishes!” — *„Niech te święta przyniosą Ci coś, co wywoła uśmiech. Przesyłam Ci ciepłe pozdrowienia!”*
 
-Jeśli dziecko wspomniało w liście o swoim zainteresowaniu, nawiąż właśnie do niego. Do paczki dla miłośnika kosmosu pasuje choćby „Ciekawe, jak nazwiesz pierwszą planetę, którą odkryjesz!”. Jeśli znasz tylko przybliżony wiek, wybierz prosty tekst i czytelne pismo. Swoje imię możesz dopisać pod życzeniami.
+## How to give the card a personal touch?
 
-W kartce od nieznajomej osoby najlepiej sprawdzają się słowa, które niczego od dziecka nie wymagają. Pomiń prośbę o zdjęcie, podziękowanie lub kontakt. Życzenia o wspólnej kolacji z rodzicami też warto zastąpić czymś, co pasuje do różnych domów i różnych świąt.
+If the child mentioned an interest in their letter, refer to it. For a space fan's package, something like “I wonder what you'll call the first planet you discover!” fits well. If you only know their approximate age, choose a simple message and clear handwriting. You can add your first name below the wishes.
 
-## Chcesz przygotować prezent?
+In a card from a stranger, words that ask nothing of the child work best. Leave out requests for a photo, a thank-you or contact. Wishes about a dinner with parents are also best replaced with something that suits different homes and different Christmases.
 
-W akcji Fundacji Lepszy Dom Lepsze Jutro punktem wyjścia jest list dziecka. Przed zakupem przeczytaj zasady wyboru listu i przekazania paczki. [Sprawdź akcję „Listy do Świętego Mikołaja”](/listy-do-swietego-mikolaja).
+## Want to prepare a gift?
 
-## Zobacz też
+In the Lepszy Dom Lepsze Jutro Foundation's campaign, the starting point is a child's letter. Before buying, read the rules for choosing a letter and handing over the package. [See the Letters to Santa campaign](/listy-do-swietego-mikolaja).
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+## See also
+
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)

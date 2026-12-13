@@ -92,10 +92,12 @@ export function findPaths(code) {
     if (node.type === 'StringLiteral' && node.value.startsWith('/') || node.type === 'StringLiteral' && node.value.startsWith(ORIGIN)) {
       out.push({ start: node.start, end: node.end, value: node.value, rootAllowed: hrefCtx, jsxAttr: parent?.type === 'JSXAttribute' });
     }
-    if (node.type === 'TemplateLiteral' && node.quasis[0]) {
-      const q = node.quasis[0];
-      const raw = q.value.raw;
-      if (raw.startsWith('/') || raw.startsWith(ORIGIN)) out.push({ start: q.start, end: q.end, value: raw, rootAllowed: hrefCtx, quasi: true });
+    if (node.type === 'TemplateLiteral') {
+      node.quasis.forEach((q, i) => {
+        const raw = q.value.raw;
+        // Początek szablonu albo ścieżka po ${origin}: `${origin}/aktualnosci/${slug}`.
+        if (raw.startsWith('/') || raw.startsWith(ORIGIN)) out.push({ start: q.start, end: q.end, value: raw, rootAllowed: i === 0 && hrefCtx, quasi: true });
+      });
     }
     for (const key of Object.keys(node)) {
       if (['loc','start','end','extra','leadingComments','trailingComments','innerComments','range'].includes(key)) continue;

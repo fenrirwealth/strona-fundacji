@@ -1,90 +1,96 @@
 ---
-title: "Rodzina zastępcza zawodowa — wynagrodzenie, warunki, umowa"
+title: "Professionelle Pflegefamilie in Polen — Vergütung, Voraussetzungen, Vertrag"
 date: "2026-12-01T16:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Rodzina zastępcza zawodowa w 2026 r.: wynagrodzenie, pogotowie rodzinne, rodzina specjalistyczna i umowa ze starostą. Czym różni się od niezawodowej."
+category: "Ratgeber"
+filters: ["Kooperationen"]
+excerpt: "Professionelle Pflegefamilie in Polen 2026: Vergütung, Bereitschaftspflege, spezialisierte Familie und Vertrag mit dem Landrat. Worin sie sich von der nichtprofessionellen unterscheidet."
 image: "/assets/aktualnosci/dzien-dziecka-4.webp"
-imageAlt: "Książki, gry i zabawki przekazane dzieciom"
+imageAlt: "Bücher, Spiele und Spielzeug, die Kindern übergeben wurden"
 draft: false
 ---
 
-Rodzina zastępcza zawodowa to rodzina, która opiekuje się dziećmi na podstawie umowy ze starostą i otrzymuje za to wynagrodzenie. Tworzą ją małżonkowie albo osoba niepozostająca w związku małżeńskim, którzy nie są dziadkami ani rodzeństwem dziecka. Ustawowe minimum wynagrodzenia wynosi **4 100 zł** miesięcznie, a w pogotowiu rodzinnym — **5 084 zł**. Oprócz wynagrodzenia rodzina dostaje świadczenie na utrzymanie każdego dziecka (od 1 czerwca 2026 r. co najmniej 1 628 zł) i 800+.
+> Dieser Ratgeber beschreibt das polnische Pflegekindersystem.
 
-> Stan prawny na 1 grudnia 2026 r. Podstawa: ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (t.j. Dz.U. z 2026 r. poz. 980). Tekst ma charakter informacyjny. Warunki umowy i wynagrodzenie w Twoim powiecie ustala starosta — zapytaj organizatora rodzinnej pieczy zastępczej (najczęściej PCPR).
+Eine professionelle Pflegefamilie betreut Kinder auf Grundlage eines Vertrags mit dem Landrat (starosta) und erhält dafür eine Vergütung. Sie besteht aus einem Ehepaar oder einer unverheirateten Person, die weder Großeltern noch Geschwister des Kindes sind. Das gesetzliche Minimum der Vergütung beträgt **4.100 PLN** monatlich, in der Bereitschaftspflege **5.084 PLN**. Zusätzlich erhält die Familie eine Unterhaltsleistung für jedes Kind (ab 1. Juni 2026 mindestens 1.628 PLN) und 800+.
 
-## Zawodowa czy niezawodowa — różnice
+> Rechtsstand: 1. Dezember 2026. Grundlage: Gesetz vom 9. Juni 2011 über Familienunterstützung und das Pflegekindersystem (konsolidierter Text, Gesetzblatt 2026, Pos. 980). Der Text dient nur der Information. Vertragsbedingungen und Vergütung in Ihrem Kreis legt der Landrat fest — fragen Sie den Träger der familiären Pflege (meist das PCPR).
 
-| | Rodzina niezawodowa | Rodzina zawodowa |
+**Erster Schritt:** Wenden Sie sich an den Träger der familiären Pflege in Ihrem Kreis — in Warschau ist das das [Warschauer Zentrum für Familienhilfe](https://www.wcpr.pl) (WCPR). Allgemeine Voraussetzungen und Etappen beschreiben wir im Ratgeber [Wie wird man Pflegefamilie?](/aktualnosci/jak-zostac-rodzina-zastepcza)
+
+## Professionell oder nichtprofessionell — die Unterschiede
+
+| | Nichtprofessionelle Familie | Professionelle Familie |
 |---|---|---|
-| Podstawa | Postanowienie sądu | Postanowienie sądu i umowa ze starostą |
-| Wynagrodzenie | Brak | Co najmniej 4 100 zł (pogotowie: 5 084 zł) |
-| Świadczenie na dziecko | Co najmniej 1 628 zł | Co najmniej 1 628 zł |
-| Stały dochód kandydatów | Wymagany | Nie jest wymagany ustawowo |
-| Kto może ją tworzyć | Osoby niespokrewnione lub dalsza rodzina | Osoby, które nie są wstępnymi ani rodzeństwem dziecka |
-| Liczba dzieci | Do 3 jednocześnie (z wyjątkami, np. dla rodzeństwa) | Do 3 jednocześnie (z wyjątkami, np. dla rodzeństwa) |
+| Grundlage | Gerichtsbeschluss | Gerichtsbeschluss und Vertrag mit dem Landrat |
+| Vergütung | Keine | Mindestens 4.100 PLN (Bereitschaftspflege: 5.084 PLN) |
+| Leistung pro Kind | Mindestens 1.628 PLN | Mindestens 1.628 PLN |
+| Festes Einkommen der Bewerber | Erforderlich | Gesetzlich nicht erforderlich |
+| Wer sie bilden kann | Nicht verwandte Personen oder entferntere Verwandte | Personen, die nicht Vorfahren oder Geschwister des Kindes sind |
+| Zahl der Kinder | Bis zu 3 gleichzeitig (mit Ausnahmen, z. B. für Geschwister) | Bis zu 3 gleichzeitig (mit Ausnahmen, z. B. für Geschwister) |
 
-Obie formy wymagają spełnienia tych samych warunków ustawowych, kwalifikacji i szkolenia. Szczegóły opisaliśmy w tekście [Jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza).
+Beide Formen erfordern dieselben gesetzlichen Voraussetzungen, Qualifizierung und Schulung. Einzelheiten beschreiben wir im Text [Wie wird man Pflegefamilie](/aktualnosci/jak-zostac-rodzina-zastepcza).
 
-## Trzy rodzaje rodziny zawodowej
+## Drei Arten professioneller Familien
 
-**Rodzina zastępcza zawodowa** — przyjmuje dzieci na dłuższy czas, do powrotu do rodziny biologicznej, przysposobienia albo usamodzielnienia.
+**Professionelle Pflegefamilie** — nimmt Kinder für längere Zeit auf, bis zur Rückkehr in die Herkunftsfamilie, zur Adoption oder zur Verselbstständigung.
 
-**Pogotowie rodzinne** — przyjmuje dzieci na krótki czas, do uregulowania ich sytuacji, często w trybie nagłym. Jednocześnie może przebywać w nim nie więcej niż troje dzieci, a ustawa ogranicza też maksymalny czas pobytu. Szkolenie kandydatów obejmuje dodatkowo przygotowanie do krótkiego pobytu dziecka i adaptacji do nowej sytuacji.
+**Bereitschaftspflegefamilie** — nimmt Kinder für kurze Zeit auf, bis ihre Situation geklärt ist, oft sehr kurzfristig. Gleichzeitig dürfen höchstens drei Kinder dort sein, und das Gesetz begrenzt auch die maximale Aufenthaltsdauer. Die Schulung umfasst zusätzlich die Vorbereitung auf kurze Aufenthalte und die Anpassung an eine neue Situation.
 
-**Rodzina zawodowa specjalistyczna** — przyjmuje m.in. dzieci z orzeczeniem o niepełnosprawności, dzieci niedostosowane społecznie oraz małoletnie matki z dziećmi.
+**Spezialisierte professionelle Familie** — nimmt unter anderem Kinder mit Behinderungsbescheid, sozial auffällige Kinder sowie minderjährige Mütter mit Kindern auf.
 
-## Wynagrodzenie rodziny zastępczej zawodowej w 2026 r.
+## Vergütung professioneller Pflegefamilien 2026
 
-- **Rodzina zawodowa i prowadzący rodzinny dom dziecka:** co najmniej 4 100 zł miesięcznie.
-- **Pogotowie rodzinne:** co najmniej 124% tej kwoty, czyli 5 084 zł miesięcznie.
+- **Professionelle Familie und familiäres Kinderheim:** mindestens 4.100 PLN monatlich.
+- **Bereitschaftspflegefamilie:** mindestens 124 % dieses Betrags, also 5.084 PLN monatlich.
 
-To kwoty minimalne. Konkretną stawkę określa umowa ze starostą. Przy jej ustalaniu bierze się pod uwagę zwłaszcza kwalifikacje, ukończone szkolenia i oceny rodziny. Rada powiatu może uchwalić wyższe wynagrodzenia — tak robi wiele powiatów, np. w powiecie oławskim od 1 czerwca 2026 r. rodzina zawodowa z jednym dzieckiem otrzymuje co najmniej 5 688,47 zł brutto. Wynagrodzenia są waloryzowane wskaźnikiem cen towarów i usług konsumpcyjnych.
+Das sind Mindestbeträge. Den konkreten Satz legt der Vertrag mit dem Landrat fest. Berücksichtigt werden vor allem Qualifikationen, abgeschlossene Schulungen und Bewertungen der Familie. Der Kreisrat kann höhere Vergütungen beschließen — das tun viele Kreise; im Kreis Oława etwa erhält eine professionelle Familie mit einem Kind ab 1. Juni 2026 mindestens 5.688,47 PLN brutto. Die Vergütungen werden an den Verbraucherpreisindex angepasst.
 
-Do wynagrodzenia dochodzą świadczenia na dzieci:
+Zur Vergütung kommen die Leistungen für die Kinder:
 
-- co najmniej 1 628 zł miesięcznie na utrzymanie każdego dziecka;
-- 328 zł dodatku na dziecko z orzeczeniem o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności;
-- 800 zł świadczenia wychowawczego na dziecko do 18. roku życia.
+- mindestens 1.628 PLN monatlich für den Unterhalt jedes Kindes;
+- 328 PLN Zuschlag für ein Kind mit Behinderungsbescheid oder Bescheid über einen erheblichen oder mittleren Behinderungsgrad;
+- 800 PLN Erziehungsleistung für ein Kind unter 18 Jahren.
 
-Pełne zestawienie znajdziesz w tekście [Ile dostaje rodzina zastępcza](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej).
+Die vollständige Übersicht finden Sie im Text [Wie viel bekommt eine Pflegefamilie](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej).
 
-## Umowa ze starostą
+## Vertrag mit dem Landrat
 
-Rodzina zawodowa zawiera umowę o pełnienie funkcji rodziny zastępczej zawodowej. Umowa określa m.in. wynagrodzenie oraz prawa i obowiązki stron. Rodzina zawodowa może też otrzymać środki na utrzymanie lokalu mieszkalnego, a w określonych sytuacjach — pomoc osoby zatrudnionej do pomocy przy opiece i pracach domowych.
+Die professionelle Familie schließt einen Vertrag über die Tätigkeit als professionelle Pflegefamilie. Der Vertrag regelt unter anderem die Vergütung sowie die Rechte und Pflichten der Parteien. Eine professionelle Familie kann auch Mittel für den Unterhalt der Wohnung und in bestimmten Situationen eine angestellte Hilfe für Betreuung und Hausarbeit erhalten.
 
-Rodzina zawodowa współpracuje z koordynatorem rodzinnej pieczy zastępczej i podlega okresowej ocenie. Gdy nie może czasowo sprawować opieki — np. z powodu choroby lub wypoczynku — dziecko trafia do rodziny pomocowej.
+Die professionelle Familie arbeitet mit einem Koordinator der familiären Pflege zusammen und wird regelmäßig bewertet. Wenn sie die Betreuung vorübergehend nicht ausüben kann — etwa wegen Krankheit oder Urlaub — kommt das Kind zu einer Unterstützungsfamilie.
 
-## Dla kogo jest rodzina zawodowa?
+## Für wen ist eine professionelle Familie?
 
-Ta forma pieczy jest dla osób, które chcą zająć się opieką nad dziećmi jako głównym zajęciem. Wymaga dyspozycyjności i gotowości na przyjmowanie dzieci po trudnych doświadczeniach — w przypadku pogotowia rodzinnego także w nocy i bez uprzedzenia. W zamian rodzina otrzymuje stałe wynagrodzenie, szkolenia i wsparcie specjalistów.
+Diese Form der Pflege ist für Menschen, die die Betreuung von Kindern zu ihrer Hauptbeschäftigung machen möchten. Sie erfordert Verfügbarkeit und die Bereitschaft, Kinder mit schwierigen Erfahrungen aufzunehmen — in der Bereitschaftspflege auch nachts und ohne Vorankündigung. Im Gegenzug erhält die Familie ein festes Einkommen, Schulungen und fachliche Unterstützung.
 
-## Najczęstsze pytania
+## Häufige Fragen
 
-**Czy rodzina zawodowa musi zrezygnować z pracy?**
-Ustawa nie wymaga tego wprost, ale opieka nad dziećmi wymaga dyspozycyjności. Możliwość łączenia jej z inną pracą warto omówić z organizatorem pieczy przed podpisaniem umowy.
+**Muss eine professionelle Familie ihre Arbeit aufgeben?**
+Das Gesetz verlangt es nicht ausdrücklich, aber die Betreuung erfordert Verfügbarkeit. Ob sie sich mit einer anderen Arbeit verbinden lässt, sollte man vor Vertragsunterzeichnung mit dem Träger der Pflege besprechen.
 
-**Czy rodzina zawodowa ma prawo do urlopu na warunkach urlopu macierzyńskiego?**
-Nie. Ten urlop przysługuje pracownikowi, który przyjął dziecko jako rodzina zastępcza, z wyjątkiem rodzin zastępczych zawodowych.
+**Hat eine professionelle Familie Anspruch auf Urlaub nach den Bedingungen des Mutterschaftsurlaubs?**
+Nein. Dieser Urlaub steht Beschäftigten zu, die ein Kind als Pflegefamilie aufgenommen haben, mit Ausnahme professioneller Pflegefamilien.
 
-**Czy wynagrodzenie zależy od liczby dzieci?**
-Ustawa określa minimum niezależnie od liczby dzieci. Niektóre powiaty uzależniają wyższą stawkę od liczby przyjętych dzieci — sprawdź uchwałę swojej rady powiatu.
+**Hängt die Vergütung von der Zahl der Kinder ab?**
+Das Gesetz legt ein Minimum unabhängig von der Kinderzahl fest. Manche Kreise knüpfen einen höheren Satz an die Zahl der aufgenommenen Kinder — prüfen Sie den Beschluss Ihres Kreisrats.
 
-## Jak wspieramy rodziny zastępcze
+## Wie wir Pflegefamilien unterstützen
 
-Fundacja Lepszy Dom Lepsze Jutro pomaga rodzinom zastępczym i placówkom, przekazując dary rzeczowe przez cały rok — także rodzinom pełniącym funkcję pogotowia, do których dzieci trafiają nagle i bez własnych rzeczy. Zobacz, [czego najczęściej potrzebują](/aktualnosci/czego-potrzebuja-domy-dziecka).
+Die Stiftung Lepszy Dom Lepsze Jutro hilft Pflegefamilien und Einrichtungen das ganze Jahr mit Sachspenden — auch Bereitschaftspflegefamilien, zu denen Kinder plötzlich und ohne eigene Sachen kommen. Sehen Sie sich an, [was sie am häufigsten brauchen](/aktualnosci/czego-potrzebuja-domy-dziecka), lesen Sie, [wie man eine Pflegefamilie mit dem Kauf eines konkreten Gegenstands unterstützt](/poradniki/pomoc-rodzinie-zastepczej), oder [fragen Sie nach dem aktuellen Bedarf der Familien](/kontakt?temat=biezace-potrzeby#formularz).
 
-## Źródła
+## Quellen (auf Polnisch)
 
-- Ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, t.j. Dz.U. z 2026 r. poz. 980 — [Internetowy System Aktów Prawnych](https://isap.sejm.gov.pl/)
-- [Art. 85 — wynagrodzenie rodziny zastępczej i prowadzącego rodzinny dom dziecka](https://lexlege.pl/ustawa-o-wspieraniu-rodziny-i-systemie-pieczy-zastepczej/art-85) — LexLege
-- [Uzasadnienie projektu nowelizacji (druk nr 1004)](https://api.sejm.gov.pl/sejm/term10/prints/1004/1004.pdf) — Sejm RP
-- [Uchwała Rady Powiatu w Oławie w sprawie podwyższenia świadczeń od 1 czerwca 2026 r.](https://www.inforlex.pl/download/akty_pdf,U70,2026,190,3217.pdf)
-- [Rozporządzenie w sprawie szkoleń dla kandydatów na rodziny zastępcze (Dz.U. 2023 poz. 2452)](https://api.sejm.gov.pl/eli/acts/DU/2023/2452/text.html)
+- Gesetz vom 9. Juni 2011 über Familienunterstützung und das Pflegekindersystem, konsolidierter Text, Gesetzblatt 2026, Pos. 980 — [Internet-System der Rechtsakte](https://isap.sejm.gov.pl/)
+- [Art. 85 — Vergütung der Pflegefamilie und des Betreibers eines familiären Kinderheims](https://lexlege.pl/ustawa-o-wspieraniu-rodziny-i-systemie-pieczy-zastepczej/art-85) — LexLege
+- [Begründung des Änderungsentwurfs (Drucksache Nr. 1004)](https://api.sejm.gov.pl/sejm/term10/prints/1004/1004.pdf) — Sejm der Republik Polen
+- [Beschluss des Kreisrats Oława über die Erhöhung der Leistungen ab 1. Juni 2026](https://www.inforlex.pl/download/akty_pdf,U70,2026,190,3217.pdf)
+- [Verordnung über Schulungen für Bewerber um Pflegefamilien (Gesetzblatt 2023, Pos. 2452)](https://api.sejm.gov.pl/eli/acts/DU/2023/2452/text.html)
 
-*Stan prawny na 1 grudnia 2026 r. Kwoty zmieniają się co roku.*
+*Rechtsstand: 1. Dezember 2026. Die Beträge ändern sich jedes Jahr.*
 
-## Zobacz też
+## Siehe auch
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Wie wird man Pflegefamilie? Voraussetzungen, Etappen und Leistungen](/aktualnosci/jak-zostac-rodzina-zastepcza)
+- [Wie man eine Pflegefamilie unterstützt](/poradniki/pomoc-rodzinie-zastepczej)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)

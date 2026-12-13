@@ -1,69 +1,69 @@
 ---
-title: "Świąteczna akcja charytatywna w firmie bez przymusu"
+title: "Eine Weihnachtsaktion im Unternehmen ohne Druck"
 date: "2026-12-01T09:20:00+01:00"
-category: "Dla firm"
-filters: ["Święta", "Współprace"]
-excerpt: "Jak zorganizować świąteczną akcję charytatywną w firmie, żeby nikt nie czuł presji. Pięć zasad, gotowy mail do pracowników i wsparcie Fundacji."
+category: "Für Unternehmen"
+filters: ["Weihnachten", "Kooperationen"]
+excerpt: "Wie organisiert man eine weihnachtliche Hilfsaktion im Unternehmen, ohne dass sich jemand unter Druck gesetzt fühlt? Fünf Regeln, eine fertige E-Mail an die Mitarbeitenden und Unterstützung durch die Stiftung."
 image: "/assets/aktualnosci/zbiorka-polish-airports-academy.webp"
-imageAlt: "Przekazanie darów zebranych w Polish Airports Academy przedstawicielom Fundacji"
+imageAlt: "Übergabe der bei der Polish Airports Academy gesammelten Spenden an Vertreter der Stiftung"
 draft: false
 ---
 
-Świąteczna akcja w firmie działa najlepiej, gdy udział jest naprawdę dobrowolny, a organizator nie musi sam szukać, komu pomóc. Dlatego w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka) Fundacja Lepszy Dom Lepsze Jutro wskazuje odbiorców i obejmuje akcję patronatem. Pracownicy sami decydują, czy i jak się włączą.
+Eine Weihnachtsaktion im Unternehmen funktioniert am besten, wenn die Teilnahme wirklich freiwillig ist und die Organisatoren nicht selbst suchen müssen, wem sie helfen. Deshalb benennt die Stiftung Lepszy Dom Lepsze Jutro im Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka) die Empfänger und übernimmt die Schirmherrschaft. Die Mitarbeitenden entscheiden selbst, ob und wie sie mitmachen.
 
-## Pięć zasad dobrej akcji
+## Fünf Regeln einer guten Aktion
 
-1. **Udział tylko dla chętnych.** Bez list obecności, bez kwot przypisanych do działów i bez sprawdzania, kto się dołożył. Presja zabiera akcji to, co w niej najlepsze.
-2. **Zbiórka otwarta zamiast składki.** Każdy daje to, co chce i na co go stać. Fundacja przyjmuje zbiórki otwarte, a nadwyżki trafiają do magazynu i są przekazywane potrzebującym w ciągu roku.
-3. **Konkretny odbiorca.** Ludzie chętniej pomagają, gdy wiedzą komu. Wskazanie odbiorców i ich potrzeb bierze na siebie Fundacja.
-4. **Jasny termin i jedno miejsce.** Wystarczy karton przy recepcji i data na plakacie. W tym roku dary rzeczowe do Świątecznej Zbiórki przyjmujemy do 11 grudnia 2026.
-5. **Podsumowanie dla zespołu.** Po akcji przygotowujemy podsumowanie, które możesz przekazać pracownikom. To dla wielu osób najważniejszy moment całej akcji.
+1. **Nur für Freiwillige.** Keine Teilnahmelisten, keine Beträge pro Abteilung und keine Kontrolle, wer etwas beigetragen hat. Druck nimmt der Aktion das Beste.
+2. **Offene Sammlung statt Umlage.** Jeder gibt, was er möchte und sich leisten kann. Die Stiftung nimmt offene Sammlungen an, Überschüsse kommen ins Lager und werden im Laufe des Jahres an Bedürftige weitergegeben.
+3. **Ein konkreter Empfänger.** Menschen helfen lieber, wenn sie wissen, wem. Die Benennung der Empfänger und ihres Bedarfs übernimmt die Stiftung.
+4. **Ein klarer Termin und ein Ort.** Ein Karton am Empfang und ein Datum auf dem Plakat genügen. In diesem Jahr haben wir Sachspenden für die Weihnachtssammlung bis zum 11. Dezember 2026 angenommen.
+5. **Eine Zusammenfassung für das Team.** Nach der Aktion erstellen wir eine Zusammenfassung, die Sie an die Mitarbeitenden weitergeben können. Für viele ist das der wichtigste Moment der ganzen Aktion.
 
-## Jakie formy akcji sprawdzają się w firmie?
+## Welche Aktionsformen bewähren sich im Unternehmen?
 
-- **Zbiórka prezentów.** Pracownicy przynoszą klocki, gry, książki, zestawy kreatywne lub kosmetyki dla młodzieży. Listę potrzeb ustalamy razem.
-- **Listy do Mikołaja.** Każda chętna osoba wybiera list dziecka w [portalu Fundacji](https://portal.fundacjalepszydomlepszejutro.pl) i przygotowuje prezent. [Zobacz, jak to działa](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
-- **Darowizna firmowa.** Firma przekazuje wpłatę na rachunek Fundacji. Darowiznę na cele pożytku publicznego można odliczyć od dochodu — [sprawdź limity i dokumenty](/aktualnosci/odliczenie-darowizny-od-podatku).
+- **Geschenksammlung.** Die Mitarbeitenden bringen Bausteine, Spiele, Bücher, Kreativsets oder Kosmetik für Jugendliche mit. Die Bedarfsliste legen wir gemeinsam fest.
+- **Briefe an den Weihnachtsmann.** Jede interessierte Person wählt einen Kinderbrief im [Portal der Stiftung](https://portal.fundacjalepszydomlepszejutro.pl) und bereitet ein Geschenk vor. [So funktioniert es](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
+- **Firmenspende.** Das Unternehmen überweist eine Spende auf das Konto der Stiftung. Für in Polen Steuerpflichtige ist eine Spende für gemeinnützige Zwecke vom Einkommen absetzbar — [Grenzen und Dokumente](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-Przykład z tego roku: [zbiórka w Polish Airports Academy](/aktualnosci/zbiorka-polish-airports-academy).
+Ein Beispiel aus diesem Jahr: [die Sammlung bei der Polish Airports Academy](/aktualnosci/zbiorka-polish-airports-academy).
 
-## Gotowy mail do pracowników
+## Eine fertige E-Mail an die Mitarbeitenden
 
-Skopiuj, dopasuj datę i miejsce, wyślij.
+Kopieren, Datum und Ort anpassen, abschicken.
 
-> **Temat:** Pierwsza Gwiazdka — świąteczna zbiórka dla dzieci (dla chętnych)
+> **Betreff:** Pierwsza Gwiazdka — Weihnachtssammlung für Kinder (freiwillig)
 >
-> Cześć,
+> Hallo zusammen,
 >
-> w tym roku włączamy się w program Pierwsza Gwiazdka Fundacji Lepszy Dom Lepsze Jutro. Zbieramy prezenty dla dzieci z domów dziecka i rodzin zastępczych.
+> in diesem Jahr machen wir beim Programm Pierwsza Gwiazdka der Stiftung Lepszy Dom Lepsze Jutro mit. Wir sammeln Geschenke für Kinder aus Kinderheimen und Pflegefamilien.
 >
-> Co zbieramy: klocki, gry planszowe, puzzle, książki, zestawy kreatywne, a dla nastolatków kosmetyki i drobne upominki.
+> Was wir sammeln: Bausteine, Brettspiele, Puzzles, Bücher, Kreativsets und für Jugendliche Kosmetik und kleine Geschenke.
 >
-> Gdzie: [miejsce w biurze]. Do kiedy: [data].
+> Wo: [Ort im Büro]. Bis: [Datum].
 >
-> Udział jest całkowicie dobrowolny. Jeśli chcesz pomóc w inny sposób, odezwij się do mnie.
+> Die Teilnahme ist völlig freiwillig. Wenn du auf andere Weise helfen möchtest, melde dich bei mir.
 >
-> Dziękuję!
+> Danke!
 
-## Pytania i odpowiedzi
+## Fragen und Antworten
 
-### Czy firma musi mieć dużą liczbę pracowników?
+### Muss ein Unternehmen viele Mitarbeitende haben?
 
-Nie. Zakres akcji dopasowujemy do możliwości zespołu. Kilkuosobowa firma może przygotować pomoc dla jednej rodziny.
+Nein. Den Umfang der Aktion passen wir an die Möglichkeiten des Teams an. Ein Unternehmen mit wenigen Mitarbeitenden kann Hilfe für eine Familie vorbereiten.
 
-### Kto wskazuje, komu pomagamy?
+### Wer entscheidet, wem geholfen wird?
 
-Fundacja. Wskazujemy odbiorców i ich aktualne potrzeby, więc po stronie firmy nie trzeba szukać placówek ani weryfikować zgłoszeń.
+Die Stiftung. Wir benennen die Empfänger und ihren aktuellen Bedarf, sodass Ihr Unternehmen weder Einrichtungen suchen noch Anfragen prüfen muss.
 
-### Czy możemy zrobić akcję także poza Świętami?
+### Können wir auch außerhalb von Weihnachten eine Aktion machen?
 
-Tak. Przez cały rok organizujemy zbiórki, w tym wyprawki przed rokiem szkolnym. Zobacz [plan zbiórki w firmie krok po kroku](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie) i [formy współpracy dla firm](/dla-firm).
+Ja. Wir organisieren das ganze Jahr Sammlungen, unter anderem Schulausstattung vor dem Schuljahr. Sehen Sie sich den [Schritt-für-Schritt-Plan für eine Sammlung im Unternehmen](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie) und die [Formen der Zusammenarbeit für Unternehmen](/dla-firm) an.
 
-### Jak zgłosić firmę?
+### Wie melden wir uns an?
 
-Napisz przez [formularz kontaktowy](/kontakt?temat=pierwsza-gwiazdka#formularz) lub zadzwoń: [570 747 779](tel:+48570747779).
+Schreiben Sie über das [Kontaktformular](/kontakt?temat=pierwsza-gwiazdka#formularz) oder rufen Sie an: [+48 570 747 779](tel:+48570747779).
 
-## Zobacz też
+## Siehe auch
 
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)

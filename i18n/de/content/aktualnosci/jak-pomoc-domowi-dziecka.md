@@ -1,66 +1,66 @@
 ---
-title: "Jak pomóc domowi dziecka przez cały rok, nie tylko w Święta"
+title: "Wie man einem Kinderheim das ganze Jahr hilft, nicht nur zu Weihnachten"
 date: "2026-12-01T09:40:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "W grudniu do placówek trafia najwięcej prezentów, a potrzeby trwają cały rok. Sprawdź, jak pomóc domowi dziecka rzeczowo, finansowo lub jako wolontariusz."
+category: "Ratgeber"
+filters: ["Kooperationen"]
+excerpt: "Im Dezember erhalten Einrichtungen die meisten Geschenke, der Bedarf besteht aber das ganze Jahr. So helfen Sie einem Kinderheim mit Sachspenden, Geld oder als Freiwillige(r)."
 image: "/assets/aktualnosci/zima-w-domu-dziecka-1.webp"
-imageAlt: "Przedpokój w domu dziecka — półka z butami dzieci"
+imageAlt: "Flur in einem Kinderheim — ein Regal mit den Schuhen der Kinder"
 draft: false
 ---
 
-Najwięcej pomocy trafia do domów dziecka w grudniu, a potrzeby nie kończą się po Świętach. Dzieci potrzebują butów na kolejny sezon, wyprawki przed wrześniem i porządnych łóżek przez cały rok. Najskuteczniej pomaga się przez organizację, która zna placówki i wie, czego brakuje właśnie teraz.
+Die meiste Hilfe erhalten Kinderheime im Dezember, doch der Bedarf endet nicht nach Weihnachten. Kinder brauchen Schuhe für die nächste Saison, Schulausstattung vor September und ordentliche Betten das ganze Jahr. Am wirksamsten hilft man über eine Organisation, die die Einrichtungen kennt und weiß, was gerade fehlt.
 
-## Dlaczego warto pomagać poza Świętami
+## Warum es sich lohnt, auch außerhalb von Weihnachten zu helfen
 
-Kiedy grudniowe paczki zostaną rozdane, zainteresowanie placówkami spada. Potrzeby zostają — zmieniają się tylko pory roku. Zimą zobaczyliśmy w jednym z domów dziecka, jak wiele brakuje do zwykłej codzienności. [Przeczytaj, co tam zastaliśmy](/aktualnosci/zima-w-domu-dziecka).
+Wenn die Dezemberpakete verteilt sind, sinkt das Interesse an den Einrichtungen. Der Bedarf bleibt — nur die Jahreszeiten ändern sich. Im Winter haben wir in einem Kinderheim gesehen, wie viel zum gewöhnlichen Alltag fehlt. [Lesen Sie, was wir dort vorgefunden haben](/aktualnosci/zima-w-domu-dziecka).
 
-## Pomoc rzeczowa
+## Sachspenden
 
-Fundacja zbiera i przekazuje m.in. zabawki, wyprawki szkolne i środki czystości. Przed przekazaniem darów zadzwoń: [570 747 779](tel:+48570747779). Ustalimy, co jest teraz potrzebne, żeby rzeczy trafiły tam, gdzie się przydadzą.
+Die Stiftung sammelt und übergibt unter anderem Spielzeug, Schulausstattung und Reinigungsmittel. Rufen Sie vor der Übergabe von Spenden an: [+48 570 747 779](tel:+48570747779). Wir klären, was gerade gebraucht wird, damit die Sachen dort ankommen, wo sie nützlich sind.
 
-Mamy własny magazyn. Jeśli dary przekraczają bieżące potrzeby jednej placówki, przechowujemy je i przekazujemy w ciągu roku kolejnym potrzebującym.
+Wir haben ein eigenes Lager. Wenn Spenden den aktuellen Bedarf einer Einrichtung übersteigen, lagern wir sie und geben sie im Laufe des Jahres an weitere Bedürftige weiter.
 
-## Wsparcie finansowe
+## Finanzielle Unterstützung
 
-Wpłata daje Fundacji możliwość kupienia dokładnie tego, czego w danej chwili brakuje. Możesz przelać dowolną kwotę na rachunek Fundacji ([więcej o darowiznach](/darowizna)):
+Eine Geldspende ermöglicht es der Stiftung, genau das zu kaufen, was gerade fehlt. Sie können einen beliebigen Betrag auf das Konto der Stiftung überweisen ([mehr über Spenden](/darowizna)):
 
-- **Erste Bank Polska:** 51 1090 2590 0000 0001 5074 2996
-- **Odbiorca:** Fundacja Lepszy Dom Lepsze Jutro
-- **Tytuł:** Darowizna
+- **Erste Bank Polska:** 51 1090 2590 0000 0001 5074 2996 (IBAN PL51 1090 2590 0000 0001 5074 2996, SWIFT WBKPPLPP)
+- **Empfänger:** Fundacja Lepszy Dom Lepsze Jutro
+- **Verwendungszweck:** Darowizna (Spende)
 
-Darowiznę na cele pożytku publicznego możesz odliczyć od dochodu. [Sprawdź limity i potrzebne dokumenty](/aktualnosci/odliczenie-darowizny-od-podatku).
+In Polen Steuerpflichtige können eine Spende für gemeinnützige Zwecke vom Einkommen absetzen. [Grenzen und nötige Dokumente](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-## Wolontariat
+## Freiwilligenarbeit
 
-Możesz pomóc swoim czasem: przy zbiórkach, pakowaniu darów, transporcie albo organizacji akcji. Zobacz, [jak zgłosić się do wolontariatu](/aktualnosci/wolontariat-jak-sie-zglosic).
+Sie können mit Ihrer Zeit helfen: bei Sammlungen, beim Packen von Spenden, beim Transport oder bei der Organisation von Aktionen. Lesen Sie, [wie Sie sich als Freiwillige(r) melden](/aktualnosci/wolontariat-jak-sie-zglosic).
 
-## Pomoc firmy
+## Hilfe durch Unternehmen
 
-Firmy mogą przekazać darowiznę, zorganizować zbiórkę pracowniczą albo wolontariat zespołu. Opisujemy to na stronie [Dla firm](/dla-firm), a w okresie świątecznym w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+Unternehmen können spenden, eine Mitarbeitersammlung oder Corporate Volunteering organisieren. Wir beschreiben das auf der Seite [Für Unternehmen](/dla-firm) und in der Weihnachtszeit im Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
 
-## O czym pamiętać
+## Woran Sie denken sollten
 
-- **Nie przyjeżdżaj do placówki bez uzgodnienia.** Dzieci mają swój rytm dnia, a placówka musi wiedzieć, kto i po co przychodzi.
-- **Szanuj prywatność dzieci.** Nie publikuj ich zdjęć ani danych, po których można je rozpoznać.
-- **Pytaj o potrzeby, zanim kupisz.** Rzeczy dobrane do bieżących potrzeb pomagają bardziej niż przypadkowe dary.
+- **Kommen Sie nicht ohne Absprache in eine Einrichtung.** Kinder haben ihren Tagesrhythmus, und die Einrichtung muss wissen, wer warum kommt.
+- **Respektieren Sie die Privatsphäre der Kinder.** Veröffentlichen Sie keine Fotos oder Daten, durch die man sie erkennen könnte.
+- **Fragen Sie nach dem Bedarf, bevor Sie kaufen.** Sachen passend zum aktuellen Bedarf helfen mehr als zufällige Spenden.
 
-## Pytania i odpowiedzi
+## Fragen und Antworten
 
-### Czy mogę przekazać używane rzeczy?
+### Kann ich gebrauchte Sachen abgeben?
 
-Zanim je przekażesz, zadzwoń do Fundacji. Ustalimy, czy i gdzie się przydadzą.
+Rufen Sie vor der Übergabe die Stiftung an. Wir klären, ob und wo sie nützlich sind.
 
-### Jak pomóc dzieciom z rodzin zastępczych?
+### Wie hilft man Kindern in Pflegefamilien?
 
-Fundacja wspiera zarówno dzieci z placówek opiekuńczo-wychowawczych, jak i z rodzin zastępczych. Formy pomocy są takie same: dary rzeczowe, wpłaty i wolontariat.
+Die Stiftung unterstützt Kinder aus Betreuungseinrichtungen ebenso wie aus Pflegefamilien. Die Formen der Hilfe sind gleich: Sachspenden, Geldspenden und Freiwilligenarbeit.
 
-### Czy mogę pomóc jednorazowo?
+### Kann ich einmalig helfen?
 
-Tak. Każda forma pomocy jest ważna — także jednorazowa wpłata lub jedna paczka.
+Ja. Jede Form der Hilfe zählt — auch eine einmalige Spende oder ein einzelnes Paket.
 
-## Zobacz też
+## Siehe auch
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)
+- [Spenden — Überweisungsdaten](/darowizna)

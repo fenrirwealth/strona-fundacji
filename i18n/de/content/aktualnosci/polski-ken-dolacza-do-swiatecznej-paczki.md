@@ -1,32 +1,32 @@
 ---
-title: "Do naszej akcji dołączył Polski Ken!"
+title: "Polski Ken unterstützt unsere Aktion!"
 date: "2026-11-24T09:30:00+01:00"
-category: "Świąteczna ekipa"
-filters: ["Święta", "Współprace"]
-excerpt: "Michał Ken Przybyłowicz dołączył do świątecznej akcji Fundacji Lepszy Dom Lepsze Jutro. Razem zapraszamy do pomocy dzieciom z domów dziecka i rodzin zastępczych."
+category: "Weihnachtsteam"
+filters: ["Weihnachten", "Kooperationen"]
+excerpt: "Michał Ken Przybyłowicz unterstützt die Weihnachtsaktion der Stiftung Lepszy Dom Lepsze Jutro. Gemeinsam laden wir ein, Kindern aus Kinderheimen und Pflegefamilien zu helfen."
 image: "/assets/aktualnosci/polski-ken-swiateczna-paczka.webp"
-imageAlt: "Michał Ken Przybyłowicz w białym swetrze na tle świątecznej choinki"
+imageAlt: "Michał Ken Przybyłowicz im weißen Pullover vor einem Weihnachtsbaum"
 draft: false
 ---
 
-**Do naszej akcji dołączył Michał Ken Przybyłowicz, znany jako Polski Ken. Michale, cieszymy się, że jesteś z nami!**
+**Michał Ken Przybyłowicz, bekannt als Polski Ken, unterstützt unsere Aktion. Michał, wir freuen uns, dass du dabei bist!**
 
-Przed nami wspólna misja: zamienić dziecięce marzenia w prezenty. Wymarzone klocki, książka, gra na wspólne wieczory — każdy upominek wybieramy z myślą o dziecku, jego wieku i zainteresowaniach. Chcemy, by otwieraniu paczek towarzyszyły radość i poczucie, że ktoś pamięta o tych marzeniach.
+Vor uns liegt eine gemeinsame Mission: Kinderwünsche in Geschenke zu verwandeln. Die ersehnten Bausteine, ein Buch, ein Spiel für gemeinsame Abende — jedes Geschenk wählen wir mit Blick auf das Kind, sein Alter und seine Interessen. Wir möchten, dass das Öffnen der Pakete Freude bringt und das Gefühl, dass jemand an diese Wünsche denkt.
 
-## Świąteczna paczka, do której możesz dołączyć
+## Ein Weihnachtspaket, bei dem Sie mitmachen können
 
-Fundacja Lepszy Dom Lepsze Jutro po raz piąty organizuje Świąteczną Zbiórkę Pełną Miłości. Przygotowujemy prezenty dla dzieci z domów dziecka i rodzin zastępczych. Cieszymy się, że do grona osób wspierających tę inicjatywę dołączył Michał.
+Die Stiftung Lepszy Dom Lepsze Jutro organisiert zum fünften Mal die Świąteczna Zbiórka Pełna Miłości (Weihnachtssammlung voller Liebe). Wir bereiten Geschenke für Kinder aus Kinderheimen und Pflegefamilien vor. Wir freuen uns, dass Michał zu den Unterstützern dieser Initiative gehört.
 
-Dziękujemy mu za wsparcie, a wszystkim darczyńcom i wolontariuszom — za wpłaty, przekazane prezenty i czas poświęcony na przygotowanie paczek.
+Wir danken ihm für seine Unterstützung und allen Spenderinnen, Spendern und Freiwilligen — für Spenden, Geschenke und die Zeit, die sie in das Packen investieren.
 
-## Pomóż zamienić marzenia w prezenty
+## Helfen Sie, Wünsche in Geschenke zu verwandeln
 
-Wesprzyj zbiórkę dowolną kwotą lub udostępnij informację o akcji. Każda wpłata pomaga kupić kolejne upominki, a udostępnienie może dotrzeć do następnej osoby, która zechce pomóc.
+Unterstützen Sie die Spendenaktion mit einem beliebigen Betrag oder teilen Sie die Information über die Aktion. Jede Spende hilft, weitere Geschenke zu kaufen, und jedes Teilen kann die nächste Person erreichen, die helfen möchte.
 
-**[Dołącz do naszej świątecznej paczki — wesprzyj zbiórkę](https://www.siepomaga.pl/dzieciece-marzenia26)**
+**[Machen Sie mit beim Weihnachtspaket — Spendenaktion unterstützen](https://www.siepomaga.pl/dzieciece-marzenia26)**
 
-Chcesz przygotować prezent z konkretnego listu? [Zajrzyj do portalu listów do Świętego Mikołaja](https://portal.fundacjalepszydomlepszejutro.pl).
+Möchten Sie ein Geschenk nach einem konkreten Brief vorbereiten? [Besuchen Sie das Portal der Briefe an den Weihnachtsmann](https://portal.fundacjalepszydomlepszejutro.pl) (auf Polnisch).
 
-[Poznaj Michała na Instagramie — @polski_ken](https://www.instagram.com/polski_ken/) · [Zobacz nasz post na Facebooku](https://www.facebook.com/photo/?fbid=1138689078915442)
+[Michał auf Instagram — @polski_ken](https://www.instagram.com/polski_ken/) · [Unser Beitrag auf Facebook](https://www.facebook.com/photo/?fbid=1138689078915442)
 
-*Zdjęcie: Instagram @polski_ken, publikacja z 24 grudnia 2025 r. Wykorzystane za zgodą.*
+*Foto: Instagram @polski_ken, veröffentlicht am 24. Dezember 2025. Verwendet mit Zustimmung.*

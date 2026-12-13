@@ -1,63 +1,63 @@
 ---
-title: "Paczka dla domu dziecka: co kupić i jak ją przygotować"
+title: "A package for a children's home: what to buy and how to prepare it"
 date: "2026-12-01T09:00:00+01:00"
-category: "Święta"
-filters: ["Święta"]
-excerpt: "Co włożyć do świątecznej paczki dla dziecka z domu dziecka lub rodziny zastępczej, czego unikać i jak przekazać dary Fundacji do 11 grudnia 2026."
+category: "Christmas"
+filters: ["Christmas"]
+excerpt: "What to put in a Christmas package for a child from a children's home or foster family, what to avoid and how to hand over donations to the Foundation by 11 December 2026."
 image: "/assets/aktualnosci/dzien-dziecka-1.webp"
-imageAlt: "Dary zebrane przez Fundację: gry, zabawki edukacyjne, puzzle i ubrania"
+imageAlt: "Donations collected by the Foundation: games, educational toys, puzzles and clothes"
 draft: false
 ---
 
-Najlepsza paczka dla domu dziecka odpowiada na potrzebę konkretnego dziecka, a nie na nasze wyobrażenie o prezencie. Zanim coś kupisz, ustal, dla kogo jest paczka: w jakim wieku jest dziecko i czym się interesuje. W piątej edycji Świątecznej Zbiórki Pełnej Miłości Fundacja Lepszy Dom Lepsze Jutro przyjmuje dary rzeczowe do **11 grudnia 2026**.
+The best package for a children's home answers the need of a specific child, not our idea of a gift. Before you buy anything, find out who the package is for: how old the child is and what they are interested in. In the fifth edition of the Christmas Collection Full of Love, the Lepszy Dom Lepsze Jutro Foundation accepts in-kind donations until **11 December 2026**.
 
-## Co kupić? Pomysły według wieku
+## What to buy? Ideas by age
 
-Tegoroczna zbiórka obejmuje klocki LEGO, gry planszowe, puzzle, książki, zestawy kreatywne i zabawki, a dla młodzieży także kosmetyki i drobne upominki. Tak możesz je dopasować do wieku dziecka:
+This year's collection includes LEGO bricks, board games, puzzles, books, craft sets and toys, and for teenagers also cosmetics and small gifts. Here is how to match them to a child's age:
 
-- **Młodsze dzieci.** Klocki, puzzle z dużymi elementami, książki z obrazkami, przytulanki i zabawki do wspólnej zabawy.
-- **Dzieci w wieku szkolnym.** Gry planszowe, zestawy kreatywne do malowania lub konstruowania, książki przygodowe i większe zestawy klocków.
-- **Nastolatki.** Kosmetyki, upominki i rzeczy związane z zainteresowaniami — muzyką, sportem, rysowaniem. O starszych dzieciach łatwo zapomnieć, a one też czekają na prezent dopasowany do wieku.
+- **Younger children.** Building bricks, puzzles with large pieces, picture books, cuddly toys and toys for playing together.
+- **School-age children.** Board games, craft sets for painting or building, adventure books and larger brick sets.
+- **Teenagers.** Cosmetics, gifts and things related to their interests — music, sport, drawing. Older children are easy to forget, yet they too are waiting for an age-appropriate gift.
 
-Jeśli nie wiesz, dla kogo dokładnie będzie paczka, wybierz grę planszową lub zestaw kreatywny. Z takich prezentów może korzystać kilkoro dzieci naraz.
+If you don't know exactly who the package is for, choose a board game or a craft set. Several children can use gifts like these at once.
 
-## Czego lepiej nie wkładać do paczki
+## What not to put in a package
 
-- **Rzeczy zniszczonych lub niekompletnych.** Gra bez części albo puzzle z brakującym elementem bardziej rozczarowują, niż cieszą.
-- **Prezentów wymagających stałej opieki lub kosztów.** Na przykład żywych zwierząt czy sprzętu, który wymaga abonamentu.
-- **Bardzo drogiego prezentu dla jednego dziecka.** W placówce dzieci mieszkają razem, więc duża różnica w wartości paczek bywa przykra dla pozostałych.
-- **Prośby o kontakt lub zdjęcie.** Na kartce zostaw ciepłe słowa, które niczego od dziecka nie wymagają. Podpowiedzi znajdziesz w tekście [Życzenia świąteczne dla dzieci](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
+- **Damaged or incomplete items.** A game with missing parts or a puzzle with a missing piece disappoints more than it pleases.
+- **Gifts requiring constant care or costs.** For example live animals or equipment that needs a subscription.
+- **A very expensive gift for one child.** Children in a care facility live together, so a big difference in the value of packages can upset the others.
+- **A request for contact or a photo.** On the card, leave warm words that ask nothing of the child. You'll find ideas in [Christmas wishes for children](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
 
-## Jak przygotować i przekazać paczkę
+## How to prepare and hand over a package
 
-1. **Zadzwoń lub napisz do Fundacji** — tel. [570 747 779](tel:+48570747779). Wspólnie ustalimy, czego teraz potrzeba i jak przekazać dary.
-2. **Kup i zapakuj prezent.** Dołącz kartkę z krótkimi życzeniami.
-3. **Wyślij paczkę do Paczkomatu WAW552M** albo przekaż ją w sposób uzgodniony z Fundacją. Przed wysyłką poproś nas o dane odbiorcy.
-4. **Zdąż do 11 grudnia 2026.** To termin przekazania darów rzeczowych w tegorocznej zbiórce.
+1. **Call or write to the Foundation** — tel. [+48 570 747 779](tel:+48570747779). Together we will agree what is needed now and how to hand over the donations.
+2. **Buy and wrap the gift.** Add a card with short wishes.
+3. **Send the package to InPost Paczkomat WAW552M** or hand it over in a way agreed with the Foundation. Before sending, ask us for the recipient details.
+4. **Make it by 11 December 2026.** That is the deadline for in-kind donations in this year's collection.
 
-W poprzedniej edycji przygotowaliśmy w ten sposób paczki dla [169 dzieci z 18 placówek oraz rodzin zastępczych](/aktualnosci/swieta-2025).
+In the previous edition we prepared packages this way for [169 children from 18 care facilities and foster families](/aktualnosci/swieta-2025).
 
-## Nie masz czasu na zakupy?
+## No time to shop?
 
-Możesz [wesprzeć zbiórkę na Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26) dowolną kwotą. Za zebrane środki kupimy klocki, gry, książki, zabawki i upominki dopasowane do wieku dzieci. Wpłaty przyjmujemy do 3 lutego 2027.
+You can [support the fundraiser on Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26) with any amount. With the funds raised we will buy bricks, games, books, toys and gifts matched to the children's age. We accept donations until 3 February 2027.
 
-Jeśli wolisz spełnić marzenie konkretnego dziecka, wybierz list w akcji [Listy do Świętego Mikołaja](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
+If you'd rather make a specific child's dream come true, choose a letter in the [Letters to Santa](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka) campaign.
 
-## Pytania i odpowiedzi
+## Questions and answers
 
-### Do kiedy można przekazać paczkę?
+### Until when can I hand over a package?
 
-Dary rzeczowe w tegorocznej zbiórce przyjmujemy do 11 grudnia 2026. Wpłaty na Siepomaga.pl są możliwe do 3 lutego 2027.
+We accept in-kind donations for this year's collection until 11 December 2026. Donations on Siepomaga.pl are possible until 3 February 2027.
 
-### Czy mogę przygotować prezent dla konkretnego dziecka?
+### Can I prepare a gift for a specific child?
 
-Tak. W akcji Listy do Świętego Mikołaja wybierasz list w portalu Fundacji, rezerwujesz go i kupujesz prezent zgodnie z jego treścią.
+Yes. In the Letters to Santa campaign you choose a letter on the Foundation's portal, reserve it and buy a gift based on what it says.
 
-### Moja firma chce zorganizować zbiórkę. Od czego zacząć?
+### My company wants to organise a collection. Where do we start?
 
-Zbiórki pracownicze prowadzimy w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka). Fundacja wskazuje odbiorców, obejmuje akcję patronatem i koordynuje przekazanie darów.
+We run employee collections in the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme. The Foundation identifies the recipients, takes the campaign under its patronage and coordinates the handover of donations.
 
-## Zobacz też
+## See also
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Make a donation — bank details](/darowizna)

@@ -1,96 +1,104 @@
 ---
-title: "Czego potrzebują domy dziecka? Lista rzeczy na cały rok"
+title: "Was brauchen Kinderheime? Eine Liste für das ganze Jahr"
 date: "2026-12-01T12:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Czego potrzebują domy dziecka i rodziny zastępcze: higiena, ubrania w rozmiarach, przybory szkolne, rzeczy dla maluchów. Sprawdź też, czego nie przekazywać."
+category: "Ratgeber"
+filters: ["Kooperationen"]
+excerpt: "Was Kinderheime und Pflegefamilien brauchen: Hygieneartikel, Kleidung in passenden Größen, Schulsachen, Dinge für die Kleinsten. Und was man besser nicht spendet."
 image: "/assets/aktualnosci/dzien-dziecka-2.webp"
-imageAlt: "Dary dla dzieci: gry edukacyjne, zestawy plastyczne, chusteczki i ubrania"
+imageAlt: "Spenden für Kinder: Lernspiele, Bastelsets, Taschentücher und Kleidung"
 draft: false
 ---
 
-Domy dziecka i rodziny zastępcze najczęściej potrzebują rzeczy, które szybko się zużywają: środków czystości, kosmetyków, bielizny, butów i przyborów szkolnych. Drugą grupą są rzeczy dopasowane do konkretnego dziecka — ubrania w jego rozmiarze albo wyprawka do jego klasy. Potrzeby zmieniają się z tygodnia na tydzień, dlatego zanim coś kupisz, zapytaj placówkę albo organizację, która z nią współpracuje.
+Kinderheime und Pflegefamilien brauchen am häufigsten Dinge, die schnell verbraucht werden: Reinigungsmittel, Körperpflege, Unterwäsche, Schuhe und Schulsachen. Die zweite Gruppe sind Dinge, die zu einem bestimmten Kind passen — Kleidung in seiner Größe oder Schulausstattung für seine Klasse. Der Bedarf ändert sich von Woche zu Woche. Fragen Sie deshalb vor dem Kauf bei der Einrichtung oder einer mit ihr zusammenarbeitenden Organisation nach.
 
-> To lista typowych potrzeb zebrana z ogłoszeń placówek, rodzin zastępczych i organizacji pomocowych. Nie jest zamówieniem konkretnej placówki. Aktualne potrzeby dzieci i rodzin, którym pomaga Fundacja Lepszy Dom Lepsze Jutro, potwierdzimy przez telefon: [570 747 779](tel:+48570747779).
+> Diese Liste typischen Bedarfs stammt aus Aufrufen von Einrichtungen, Pflegefamilien und Hilfsorganisationen. Sie ist keine Bestellung einer bestimmten Einrichtung. Den aktuellen Bedarf der Kinder und Familien, denen die Stiftung Lepszy Dom Lepsze Jutro hilft, bestätigen wir telefonisch: [+48 570 747 779](tel:+48570747779).
 
-## Higiena i codzienność
+## Kurz gesagt: wo man in Warschau Spielzeug und Kleidung für Kinder abgeben kann
 
-Te rzeczy kończą się najszybciej i są potrzebne przez cały rok. Zbiórki na rzecz domów dziecka często skupiają się właśnie na chemii, środkach czystości i kosmetykach codziennego użytku.
+- **Was gerade gebraucht wird:** Hygieneartikel, Kleidung und Schuhe in angegebenen Größen, Schulsachen und Dinge für die Jüngsten. Die aktuelle Liste bestätigen wir telefonisch — [+48 570 747 779](tel:+48570747779) — oder über das [Kontaktformular](/kontakt?temat=biezace-potrzeby#formularz).
+- **Was vorher abgesprochen werden muss:** gebrauchte Kleidung und Spielzeug, größere Mengen, Möbel und Geräte. Beschreiben Sie die Sachen (Art, Größe, Zustand, Stückzahl) und warten Sie auf die Bestätigung, ob und wem sie nützen.
+- **Bevor Sie etwas schicken oder bringen:** Rufen Sie an und nennen Sie Stadtteil, Art der Sachen und Termin. Die Sitzadresse der Stiftung ist keine Sammelstelle. Für den Versand nutzen wir die InPost-Paketstation WAW552M — die Empfängerdaten nennen wir vor dem Versand.
 
-- Proszki i płyny do prania, płyny do naczyń, środki do sprzątania.
-- **Środki dla alergików** — w badaniu opublikowanym na portalu DomyDziecka.org trzy na cztery domy dziecka wskazywały, że takich środków im brakuje.
-- Szampony, żele pod prysznic, mydło, pasty i szczoteczki do zębów.
-- Papier toaletowy, chusteczki, ręczniki papierowe.
-- Dla nastolatków: dezodoranty, kosmetyki do pielęgnacji, maszynki do golenia, gumki i szczotki do włosów.
+Schritt für Schritt beschreiben wir das im Ratgeber [Wo gibt man in Warschau Spielzeug und Kleidung ab?](/poradniki/przekazanie-rzeczy)
 
-## Ubrania i buty — w konkretnych rozmiarach
+## Hygiene und Alltag
 
-Listy potrzeb placówek i rodzin zastępczych zwykle podają rozmiar przy każdej pozycji. Ubranie „na oko” często się nie przyda.
+Diese Dinge gehen am schnellsten aus und werden das ganze Jahr gebraucht. Sammlungen für Kinderheime konzentrieren sich oft genau auf Haushaltschemie, Reinigungsmittel und Körperpflege für den Alltag.
 
-- Bielizna, skarpetki, piżamy.
-- Kapcie i buty sportowe.
-- Kurtki, czapki i rękawiczki na nadchodzący sezon.
-- Dresy, bluzy i koszulki na co dzień.
+- Waschpulver und Flüssigwaschmittel, Spülmittel, Putzmittel.
+- **Produkte für Allergiker** — in einer auf dem Portal DomyDziecka.org veröffentlichten Umfrage gaben drei von vier Kinderheimen an, dass ihnen solche Produkte fehlen.
+- Shampoos, Duschgels, Seife, Zahnpasta und Zahnbürsten.
+- Toilettenpapier, Taschentücher, Küchenrollen.
+- Für Jugendliche: Deodorants, Pflegeprodukte, Rasierer, Haargummis und Haarbürsten.
 
-Przekazuj rzeczy nowe albo w bardzo dobrym stanie, i tylko po uzgodnieniu rozmiarów.
+## Kleidung und Schuhe — in konkreten Größen
 
-## Szkoła i rozwój
+Bedarfslisten von Einrichtungen und Pflegefamilien nennen meist bei jeder Position die Größe. Kleidung „nach Augenmaß“ ist oft nicht verwendbar.
 
-Przed wrześniem rośnie zapotrzebowanie na wyprawki, ale przybory zużywają się przez cały rok szkolny.
+- Unterwäsche, Socken, Schlafanzüge.
+- Hausschuhe und Sportschuhe.
+- Jacken, Mützen und Handschuhe für die kommende Saison.
+- Jogginganzüge, Sweatshirts und T-Shirts für den Alltag.
 
-- Plecaki i piórniki.
-- Zeszyty, bloki, kredki, farby, plastelina, papier kolorowy, długopisy.
-- Książki dopasowane do wieku i lektury szkolne.
-- Gry planszowe i zestawy kreatywne.
+Geben Sie nur neue oder sehr gut erhaltene Sachen ab, und nur nach Absprache der Größen.
 
-## Rzeczy dla najmłodszych
+## Schule und Entwicklung
 
-Dotyczy zwłaszcza rodzin zastępczych pełniących funkcję pogotowia rodzinnego, do których trafiają małe dzieci, często nagle i bez własnych rzeczy.
+Vor September steigt der Bedarf an Schulausstattung, verbraucht werden die Sachen aber das ganze Schuljahr.
 
-- Pieluchy w różnych rozmiarach i chusteczki nawilżane.
-- Ubranka niemowlęce i dziecięce.
-- Bezpieczne akcesoria dopasowane do wieku dziecka.
+- Rucksäcke und Federmäppchen.
+- Hefte, Zeichenblöcke, Buntstifte, Farben, Knete, Buntpapier, Kugelschreiber.
+- Altersgerechte Bücher und Schullektüre.
+- Brettspiele und Kreativsets.
 
-## Dom i usamodzielnienie
+## Dinge für die Kleinsten
 
-- Pościel, ręczniki, koce.
-- Dla młodzieży, która usamodzielnia się po opuszczeniu pieczy: garnki, patelnie, talerze, sztućce i podstawowe wyposażenie pierwszego mieszkania.
+Das betrifft vor allem Bereitschaftspflegefamilien, zu denen kleine Kinder kommen, oft plötzlich und ohne eigene Sachen.
 
-## Na co potrzebne są pieniądze
+- Windeln in verschiedenen Größen und Feuchttücher.
+- Baby- und Kinderkleidung.
+- Sicheres Zubehör passend zum Alter des Kindes.
 
-Części potrzeb nie da się zaspokoić paczką. Placówki wskazywały, że pieniądze przeznaczyłyby przede wszystkim na wakacje i wyjazdy, meble oraz remonty. Zbiórki na remont łazienki czy pokoju w domu dziecka nie są rzadkością.
+## Wohnen und Selbstständigkeit
 
-Zakwaterowanie, remonty oraz wyposażenie mieszkań to również cele statutowe naszej Fundacji. Wpłata na jej rachunek pozwala kupić dokładnie to, czego w danej chwili brakuje. Darowiznę możesz [odliczyć od dochodu](/aktualnosci/odliczenie-darowizny-od-podatku).
+- Bettwäsche, Handtücher, Decken.
+- Für Jugendliche, die nach dem Verlassen der Pflege selbstständig werden: Töpfe, Pfannen, Teller, Besteck und Grundausstattung für die erste Wohnung.
 
-## Czego lepiej nie przekazywać bez pytania
+## Wofür Geld gebraucht wird
 
-- **Używanych ubrań.** Organizacje pomocowe alarmowały, że po apelach dostają stosy odzieży, której nie mogą wykorzystać, i prosiły o niewysyłanie paczek.
-- **Rzeczy uszkodzonych lub niekompletnych.**
-- **Dużych ilości słodyczy i zabawek w grudniu.** Uczestnicy debaty Forum Darczyńców zwracali uwagę, że przed Świętami domy dziecka są zasypywane prezentami, a przez resztę roku pomoc słabnie.
+Manchen Bedarf kann ein Paket nicht decken. Einrichtungen gaben an, dass sie Geld vor allem für Ferien und Ausflüge, Möbel und Renovierungen verwenden würden. Spendenaktionen für die Renovierung eines Bads oder Zimmers in einem Kinderheim sind keine Seltenheit.
 
-## Nie zapominaj o rodzinach zastępczych
+Unterbringung, Renovierungen und Wohnungsausstattung sind auch satzungsmäßige Zwecke unserer Stiftung. Eine Spende auf ihr Konto ermöglicht es, genau das zu kaufen, was gerade fehlt. In Polen Steuerpflichtige können die Spende [vom Einkommen absetzen](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-W tej samej debacie podkreślano, że domy dziecka kojarzą się z pomocą, a o rodzinnych formach pieczy zastępczej darczyńcy często zapominają. Rodziny zastępcze mają te same potrzeby — a niekiedy nagłe, gdy pod ich opiekę trafia dziecko bez żadnych rzeczy. Fundacja Lepszy Dom Lepsze Jutro pomaga zarówno placówkom, jak i rodzinom zastępczym. Jeśli myślisz o tym, by samemu stworzyć dom dla dziecka, przeczytaj, [jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza).
+## Was man nicht ohne Nachfrage abgeben sollte
 
-## Jak przekazać dary przez Fundację
+- **Gebrauchte Kleidung.** Hilfsorganisationen warnten, dass sie nach Aufrufen Berge von Kleidung erhalten, die sie nicht verwenden können, und baten darum, keine Pakete zu schicken.
+- **Beschädigte oder unvollständige Sachen.**
+- **Große Mengen Süßigkeiten und Spielzeug im Dezember.** Teilnehmende einer Debatte des Forum Darczyńców (Spenderforum) wiesen darauf hin, dass Kinderheime vor Weihnachten mit Geschenken überhäuft werden, während die Hilfe im Rest des Jahres nachlässt.
 
-1. Zadzwoń: [570 747 779](tel:+48570747779). Powiedz, co chcesz przekazać, a my potwierdzimy, czy i komu się przyda.
-2. Przekaż rzeczy w sposób, który uzgodnimy. Do wysyłki służy Paczkomat WAW552M — dane odbiorcy podamy przed wysyłką.
-3. Nadwyżek nie wyrzucamy. Fundacja ma własny magazyn, więc przekazujemy je w ciągu roku kolejnym potrzebującym.
+## Vergessen Sie die Pflegefamilien nicht
 
-Firmy zapraszamy do [zbiórek pracowniczych](/dla-firm). Więcej sposobów pomocy znajdziesz w tekście [Jak pomóc domowi dziecka przez cały rok](/aktualnosci/jak-pomoc-domowi-dziecka).
+In derselben Debatte wurde betont, dass man Hilfe mit Kinderheimen verbindet, während Spender familiäre Formen der Pflege oft vergessen. Pflegefamilien haben denselben Bedarf — und manchmal einen dringenden, wenn ein Kind ohne jede Sachen zu ihnen kommt. Die Stiftung Lepszy Dom Lepsze Jutro hilft sowohl Einrichtungen als auch Pflegefamilien. Wenn Sie selbst daran denken, einem Kind ein Zuhause zu geben, lesen Sie, [wie man Pflegefamilie wird](/aktualnosci/jak-zostac-rodzina-zastepcza).
 
-## Źródła
+## Wie man über die Stiftung spendet
 
-- [Debata „Jak mądrze i skutecznie pomagać dzieciom osieroconym”](https://www.gazetaprawna.pl/praca/artykuly/100029,debata-jak-madrze-i-skutecznie-pomagac-dzieciom-osieroconym.html) — Gazeta Prawna
-- [Badanie potrzeb domów dziecka (2013)](https://www.domydziecka.org/uploadUser/files/JELP_badanie_potrzeb_domow_dziecka_09_12_2013%20(2).doc) — portal DomyDziecka.org
-- [Podsumowanie działalności portalu DomyDziecka.org w 2019 roku](https://www.domydziecka.org/uploadUser/file/sprawozdania/podsumowanie_dzialalnosci_DomyDziecka.org_2019.pdf)
-- [Fundacje proszą o niewysyłanie ubrań](https://spidersweb.pl/2025/11/odziez-recykling-utylizacja-fundacje-pszok.html) — Spider's Web
+1. Rufen Sie an: [+48 570 747 779](tel:+48570747779). Sagen Sie, was Sie geben möchten, und wir bestätigen, ob und wem es nützt.
+2. Übergeben Sie die Sachen auf die vereinbarte Weise. Für den Versand nutzen wir die InPost-Paketstation WAW552M — die Empfängerdaten nennen wir vor dem Versand.
+3. Überschüsse werfen wir nicht weg. Die Stiftung hat ein eigenes Lager und gibt sie im Laufe des Jahres an weitere Bedürftige weiter.
 
-*Stan na 1 grudnia 2026. Listę aktualizujemy na podstawie zgłoszeń placówek i rodzin, którym pomagamy.*
+Unternehmen laden wir zu [Mitarbeitersammlungen](/dla-firm) ein. Weitere Möglichkeiten finden Sie im Text [Wie man einem Kinderheim das ganze Jahr hilft](/aktualnosci/jak-pomoc-domowi-dziecka).
 
-## Zobacz też
+## Quellen (auf Polnisch)
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Debatte „Wie man verwaisten Kindern klug und wirksam hilft“](https://www.gazetaprawna.pl/praca/artykuly/100029,debata-jak-madrze-i-skutecznie-pomagac-dzieciom-osieroconym.html) — Gazeta Prawna
+- [Bedarfsumfrage unter Kinderheimen (2013)](https://www.domydziecka.org/uploadUser/files/JELP_badanie_potrzeb_domow_dziecka_09_12_2013%20(2).doc) — Portal DomyDziecka.org
+- [Tätigkeitsbericht des Portals DomyDziecka.org 2019](https://www.domydziecka.org/uploadUser/file/sprawozdania/podsumowanie_dzialalnosci_DomyDziecka.org_2019.pdf)
+- [Stiftungen bitten, keine Kleidung zu schicken](https://spidersweb.pl/2025/11/odziez-recykling-utylizacja-fundacje-pszok.html) — Spider's Web
+
+*Stand: 1. Dezember 2026. Wir aktualisieren die Liste anhand der Meldungen der Einrichtungen und Familien, denen wir helfen.*
+
+## Siehe auch
+
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Spenden — Überweisungsdaten](/darowizna)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)

@@ -1,61 +1,61 @@
 ---
-title: "Zbiórka w firmie dla dzieci. Jak zaplanować pomoc krok po kroku?"
+title: "A company collection for children. How to plan help step by step?"
 date: "2026-11-26T21:15:00+01:00"
-category: "Współpraca z firmami"
-filters: ["Współprace"]
-excerpt: "Od sprawdzenia potrzeb po przekazanie darów i podsumowanie dla zespołu. Praktyczny plan firmowej zbiórki z Fundacją Lepszy Dom Lepsze Jutro."
+category: "Working with companies"
+filters: ["Partnerships"]
+excerpt: "From checking needs to handing over donations and a summary for the team. A practical plan for a company collection with the Lepszy Dom Lepsze Jutro Foundation."
 image: "/assets/aktualnosci/przekazanie-darow.webp"
-imageAlt: "Przekazanie darów w działaniach Fundacji Lepszy Dom Lepsze Jutro"
+imageAlt: "Handing over donations as part of the Lepszy Dom Lepsze Jutro Foundation's activities"
 draft: false
 ---
 
-Firmowa zbiórka zaczyna się od konkretnego pytania: czego teraz potrzebują odbiorcy pomocy? Dopiero odpowiedź pozwala wybrać rzeczy, określić termin i zaprosić pracowników do udziału. Zespół wie wtedy, na co przeznacza czas i środki, a Fundacja może przygotować przekazanie wsparcia.
+A company collection starts with a specific question: what do the recipients need right now? Only the answer lets you choose items, set a deadline and invite employees to take part. The team then knows what it is spending time and money on, and the Foundation can prepare the handover.
 
-Fundacja Lepszy Dom Lepsze Jutro współpracuje z firmami przy darowiznach, zbiórkach pracowniczych i wolontariacie. [Poznaj formy współpracy z biznesem](/dla-firm) i wybierz taką, która odpowiada możliwościom Twojego zespołu.
+The Lepszy Dom Lepsze Jutro Foundation works with companies on donations, employee collections and volunteering. [Discover the forms of cooperation with business](/dla-firm) and choose the one that suits your team's capacity.
 
-## 1. Ustal potrzeby przed ogłoszeniem zbiórki
+## 1. Agree the needs before announcing the collection
 
-Napisz do Fundacji, że chcesz zorganizować akcję. Podaj miejscowość, przybliżony termin, liczbę zainteresowanych osób i propozycję wsparcia. Zapytaj o aktualną listę potrzeb, wymagany stan rzeczy oraz warunki ich przekazania.
+Write to the Foundation that you want to organise a campaign. Give the town, an approximate date, the number of interested people and a proposal for support. Ask for the current list of needs, the required condition of items and the handover conditions.
 
-Nie każda akcja wymaga tego samego. Artykuły szkolne, wyposażenie domu czy prezenty dla konkretnego dziecka trzeba dobrać do ustalonego celu. Wcześniejsza rozmowa pomaga uniknąć zbierania przedmiotów, których odbiorcy obecnie nie potrzebują.
+Not every campaign needs the same things. School supplies, household equipment or gifts for a specific child must be matched to the agreed goal. Talking first helps avoid collecting items the recipients don't currently need.
 
-## 2. Wybierz koordynatora i prosty plan
+## 2. Choose a coordinator and a simple plan
 
-Wyznacz jedną osobę kontaktową po stronie firmy. Zapiszcie początek i koniec akcji, miejsce zbierania rzeczy, sposób oznaczania paczek i zasady kontaktu. Ustalcie z Fundacją transport albo odbiór przed rozpoczęciem zbiórki.
+Appoint one contact person on the company side. Write down the start and end of the campaign, the collection point, how packages will be labelled and how you will communicate. Agree transport or pickup with the Foundation before the collection starts.
 
-Jeżeli firma ma kilka oddziałów, przyda się wspólna lista potrzeb z osobami odpowiedzialnymi za poszczególne pozycje. Dzięki temu zespół może uzupełniać brakujące rzeczy, zamiast przypadkowo powielać te same zakupy.
+If the company has several branches, a shared list of needs with people responsible for individual items helps. That way the team can fill gaps instead of accidentally duplicating the same purchases.
 
-## 3. Przygotuj czytelne zaproszenie dla pracowników
+## 3. Prepare a clear invitation for employees
 
-W wiadomości do zespołu wystarczy odpowiedzieć na pięć pytań:
+The message to the team only needs to answer five questions:
 
-- Jaki jest cel akcji i z jaką organizacją współpracujemy?
-- Jakie rzeczy zostały uzgodnione i w jakim mają być stanie?
-- Do kiedy i gdzie można je przekazać?
-- Kto odpowiada na pytania?
-- Kiedy uczestnicy otrzymają podsumowanie?
+- What is the goal of the campaign and which organisation are we working with?
+- Which items have been agreed and what condition should they be in?
+- Until when and where can they be dropped off?
+- Who answers questions?
+- When will participants receive a summary?
 
-Jeśli planujecie zbiórkę środków, ustalcie z Fundacją właściwy kanał wsparcia i podajcie go w komunikacie. Materiały oraz sposób oznaczenia organizacji również warto uzgodnić przed publikacją zaproszenia.
+If you plan to raise money, agree the right donation channel with the Foundation and include it in the announcement. It's also worth agreeing materials and how the organisation is named before publishing the invitation.
 
-## 4. Uporządkuj dary przed przekazaniem
+## 4. Sort the donations before handover
 
-Sprawdźcie zgodność z ustaloną listą. Opiszcie zawartość paczek i przygotujcie krótkie zestawienie. Nie wkładajcie do przesyłek informacji o dzieciach, których nie trzeba udostępniać uczestnikom akcji. Materiały do komunikacji firmy powinny być uzgodnione z organizatorem.
+Check them against the agreed list. Label the contents of the packages and prepare a short summary. Don't put information about the children into the parcels that participants don't need. Materials for the company's own communication should be agreed with the organiser.
 
-Przy prezentach dla konkretnych dzieci kierujcie się wskazanym sposobem rezerwacji i przekazania. W aktualnej akcji świątecznej [portal listów do Świętego Mikołaja](https://portal.fundacjalepszydomlepszejutro.pl) pozwala zapoznać się z dziecięcymi marzeniami. Dostępność listów i zasady udziału sprawdźcie przed zakupami.
+For gifts for specific children, follow the indicated way of reserving and handing them over. In the current Christmas campaign, the [Letters to Santa portal](https://portal.fundacjalepszydomlepszejutro.pl) (in Polish) lets you read the children's wishes. Check letter availability and the rules before shopping.
 
-## 5. Zamknij akcję podsumowaniem
+## 5. Close the campaign with a summary
 
-Po przekazaniu pomocy podziękujcie uczestnikom i przekażcie potwierdzone informacje o rezultacie. W podsumowaniu można wskazać, co przygotował zespół i kiedy przekazano dary. Zakres dokumentów oraz materiałów od Fundacji ustalcie przy planowaniu współpracy.
+After handing over the help, thank the participants and share confirmed information about the result. The summary can say what the team prepared and when the donations were handed over. Agree which documents and materials the Foundation will provide when planning the cooperation.
 
-Jeśli zespół chce kontynuować działania, zapytajcie o kolejne potrzeby albo [wolontariat i pomoc organizacyjną](/aktualnosci/wolontariat-jak-sie-zglosic). Stała współpraca może mieć inny zakres niż jednorazowa zbiórka.
+If the team wants to continue, ask about further needs or [volunteering and organisational help](/aktualnosci/wolontariat-jak-sie-zglosic). Ongoing cooperation can have a different scope than a one-off collection.
 
-## Rozpocznij od wiadomości do Fundacji
+## Start with a message to the Foundation
 
-Nie trzeba mieć od razu gotowej kampanii. Opisz możliwości firmy i zaproponuj termin rozmowy. Wspólnie można ustalić cel, logistykę i kolejne kroki.
+You don't need a ready-made campaign right away. Describe what your company can do and suggest a time to talk. Together we can agree the goal, logistics and next steps.
 
-**[Napisz w sprawie firmowej zbiórki](/kontakt?temat=wspolpraca-firmy#formularz)** · [Zobacz współpracę z firmami](/dla-firm)
+**[Write about a company collection](/kontakt?temat=wspolpraca-firmy#formularz)** · [See cooperation with companies](/dla-firm)
 
-## Zobacz też
+## See also
 
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)

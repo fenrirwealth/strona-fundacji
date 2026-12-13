@@ -1,30 +1,30 @@
 ---
-title: "Umysłownik wspiera 5. Świąteczną Zbiórkę Pełną Miłości"
+title: "Umysłownik unterstützt die 5. Weihnachtssammlung voller Liebe"
 date: "2026-12-09T09:40:00+01:00"
-category: "Świąteczna ekipa"
-filters: ["Święta", "Współprace"]
-excerpt: "Dziękujemy zespołowi Umysłownika za wsparcie naszej akcji. Poznajcie ich pomysły na wspólny grudniowy wieczór i pobierzcie bezpłatne taloniki do świątecznej skarpety."
+category: "Weihnachtsteam"
+filters: ["Weihnachten", "Kooperationen"]
+excerpt: "Wir danken dem Team von Umysłownik für die Unterstützung unserer Aktion. Entdecken Sie Ideen für einen gemeinsamen Dezemberabend und kostenlose Gutscheine für den Weihnachtsstrumpf."
 image: "/assets/aktualnosci/umyslownik-swieta.jpg"
-imageAlt: "Umysłownik wspiera świąteczną zbiórkę Fundacji Lepszy Dom Lepsze Jutro. Okładka publikacji „24 Dni Kreatywnego Grudnia” obok gałązki i kredek."
+imageAlt: "Umysłownik unterstützt die Weihnachtssammlung der Stiftung Lepszy Dom Lepsze Jutro. Das Cover der Publikation „24 Tage kreativer Dezember“ neben einem Zweig und Buntstiften."
 draft: false
 ---
 
-W grudniu w naszej Fundacji czytamy listy do Świętego Mikołaja i przygotowujemy prezenty dla dzieci z domów dziecka i rodzin zastępczych. W tym roku dołączył do nas Umysłownik. Dziękujemy całemu zespołowi za wsparcie naszej świątecznej akcji!
+Im Dezember lesen wir in unserer Stiftung Briefe an den Weihnachtsmann und bereiten Geschenke für Kinder aus Kinderheimen und Pflegefamilien vor. In diesem Jahr ist Umysłownik dazugekommen. Wir danken dem ganzen Team für die Unterstützung unserer Weihnachtsaktion!
 
-## Co robi Dziadek do Orzechów, kiedy wszyscy śpią?
+## Was macht der Nussknacker, wenn alle schlafen?
 
-Może pilnuje prezentów, a może wymyka się na nocną wyprawę? W jednej z zabaw Umysłownika młodsze dzieci kolorują papierową postać i z pomocą dorosłego mocują jej ruchome ręce i nogi. Starsze wymyślają, co wydarzyło się nocą, i rysują krótki komiks.
+Vielleicht bewacht er die Geschenke, vielleicht schleicht er sich zu einem nächtlichen Abenteuer davon? In einem Spiel von Umysłownik malen jüngere Kinder eine Papierfigur aus und befestigen mit Hilfe eines Erwachsenen ihre beweglichen Arme und Beine. Ältere denken sich aus, was in der Nacht geschah, und zeichnen einen kurzen Comic.
 
-Tak pracuje Umysłownik. Daje dzieciom początek historii, a one decydują, co będzie dalej. Dzięki zadaniom o różnym stopniu trudności rodzeństwo może tworzyć razem. Jedno dziecko wprawia bohatera w ruch, drugie rysuje jego przygody.
+So arbeitet Umysłownik. Es gibt Kindern den Anfang einer Geschichte, und sie entscheiden, wie es weitergeht. Dank Aufgaben mit unterschiedlichem Schwierigkeitsgrad können Geschwister gemeinsam gestalten. Ein Kind bringt den Helden in Bewegung, das andere zeichnet seine Abenteuer.
 
-## Co włożyć do świątecznej skarpety?
+## Was kommt in den Weihnachtsstrumpf?
 
-Na początek wystarczy kilka zwiniętych karteczek. W bezpłatnym kalendarzu Umysłownika znajdziecie ponad 30 taloników z pomysłami na rodzinny czas. Wydrukujcie je, włóżcie do skarpety i wylosujcie plan na wieczór. Może dziś urządzicie biwak pod choinką?
+Für den Anfang genügen ein paar zusammengerollte Zettel. Im kostenlosen Kalender von Umysłownik finden Sie über 30 Gutscheine mit Ideen für Familienzeit. Drucken Sie sie aus, stecken Sie sie in einen Strumpf und losen Sie den Plan für den Abend aus. Vielleicht schlagen Sie heute ein Lager unter dem Weihnachtsbaum auf?
 
-Na zdjęciu pokazujemy osobną, płatną publikację „24 Dni Kreatywnego Grudnia”. To ręcznie ilustrowany e-book dla dzieci w wieku 5–10 lat. Wśród wyzwań są szyfrowanie wiadomości, domowe podchody i projektowanie własnej gry planszowej.
+Auf dem Foto zeigen wir eine separate, kostenpflichtige Publikation, „24 Dni Kreatywnego Grudnia“ (24 Tage kreativer Dezember). Es ist ein handillustriertes E-Book für Kinder von 5 bis 10 Jahren. Zu den Aufgaben gehören das Verschlüsseln von Nachrichten, eine Schnitzeljagd zu Hause und das Entwerfen eines eigenen Brettspiels.
 
-[Pobierz bezpłatne taloniki na swój e-mail](https://sklep.umyslownik.pl/next/public/catalog/product/kalendarz-adwentowy)
+[Kostenlose Gutscheine per E-Mail erhalten](https://sklep.umyslownik.pl/next/public/catalog/product/kalendarz-adwentowy) (auf Polnisch)
 
-[Zobacz zabawę z Dziadkiem do Orzechów na Instagramie](https://www.instagram.com/umyslownik.pl/reel/DgrixqEhq0l/)
+[Das Nussknacker-Spiel auf Instagram ansehen](https://www.instagram.com/umyslownik.pl/reel/DgrixqEhq0l/)
 
-[Poznaj materiały Umysłownika](https://umyslownik.pl/)
+[Materialien von Umysłownik entdecken](https://umyslownik.pl/)

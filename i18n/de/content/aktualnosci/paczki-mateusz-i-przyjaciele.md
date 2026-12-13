@@ -1,33 +1,33 @@
 ---
-title: "Kolejne paczki, kolejne spełnione marzenia. Dziękujemy, Mateusz i Przyjaciele!"
+title: "Weitere Pakete, weitere erfüllte Wünsche. Danke, Mateusz und Freunde!"
 date: "2026-12-03T12:30:00+01:00"
-category: "Listy do Mikołaja"
-filters: ["Święta", "Współprace"]
-excerpt: "Prezenty od Mateusza i Przyjaciół, przygotowane według podjętych listów do Świętego Mikołaja, są już w Fundacji. Teraz pakujemy je w kartony i wysyłamy do dzieci."
+category: "Briefe an den Weihnachtsmann"
+filters: ["Weihnachten", "Kooperationen"]
+excerpt: "Die Geschenke von Mateusz und Freunden, vorbereitet nach übernommenen Briefen an den Weihnachtsmann, sind bei der Stiftung angekommen. Jetzt packen wir sie in Kartons und schicken sie an die Kinder."
 image: "/assets/aktualnosci/paczki-mateusz-i-przyjaciele.jpg"
-imageAlt: "Świąteczne prezenty od Mateusza i Przyjaciół ułożone przy bagażniku samochodu w garażu"
+imageAlt: "Weihnachtsgeschenke von Mateusz und Freunden, aufgereiht am Kofferraum eines Autos in einer Garage"
 draft: false
 ---
 
-**Mateusz i Przyjaciele, Wasze prezenty są już u nas! Dziękujemy!**
+**Mateusz und Freunde, eure Geschenke sind bei uns angekommen! Danke!**
 
-Każda z tych paczek zaczęła się od listu. Dzieci napisały do Świętego Mikołaja o swoich marzeniach, a Mateusz i Przyjaciele podjęli te listy i przygotowali prezenty z sercem — dokładnie według tego, o czym pisały dzieci. Kolorowe torby, pudełka w świątecznym papierze i podpisane upominki zapełniły cały bagażnik.
+Jedes dieser Pakete begann mit einem Brief. Kinder schrieben dem Weihnachtsmann von ihren Wünschen, und Mateusz und Freunde übernahmen diese Briefe und bereiteten Geschenke mit viel Herz vor — genau so, wie die Kinder es geschrieben hatten. Bunte Taschen, Schachteln in Weihnachtspapier und beschriftete Geschenke füllten den ganzen Kofferraum.
 
-## Z listów — w prezenty
+## Aus Briefen werden Geschenke
 
-Tak właśnie działa akcja Listy do Świętego Mikołaja. Darczyńca wybiera list w [portalu listów](https://portal.fundacjalepszydomlepszejutro.pl), kupuje lub przygotowuje prezent i przekazuje go Fundacji. My dbamy o to, by paczka trafiła do dziecka, które o niej marzyło. Dzięki temu prezent odpowiada na potrzebę konkretnej osoby, a nie na nasze wyobrażenie o tym, co mogłoby się spodobać.
+Genau so funktioniert die Aktion Briefe an den Weihnachtsmann. Ein Spender wählt einen Brief im [Briefportal](https://portal.fundacjalepszydomlepszejutro.pl), kauft oder bereitet ein Geschenk vor und übergibt es der Stiftung. Wir sorgen dafür, dass das Paket das Kind erreicht, das sich danach gesehnt hat. So entspricht das Geschenk dem Bedarf eines konkreten Menschen und nicht unserer Vorstellung davon, was gefallen könnte.
 
-## Co dalej z paczkami?
+## Wie geht es mit den Paketen weiter?
 
-Prezenty są już w Fundacji. Przed nami jeszcze dwa kroki:
+Die Geschenke sind bereits bei der Stiftung. Zwei Schritte stehen noch bevor:
 
-1. **Pakowanie** — prezenty trafiają do kartonów, tak by bezpiecznie przetrwały drogę.
-2. **Wysyłka** — paczki ruszają do dzieci z domów dziecka i rodzin zastępczych.
+1. **Packen** — die Geschenke kommen in Kartons, damit sie den Weg sicher überstehen.
+2. **Versand** — die Pakete machen sich auf den Weg zu Kindern aus Kinderheimen und Pflegefamilien.
 
-O tym, jak dotarły, napiszemy w kolejnych aktualnościach.
+Wie sie angekommen sind, berichten wir in den nächsten Neuigkeiten.
 
-## Chcesz dołączyć?
+## Möchten Sie mitmachen?
 
-Jeśli chcesz, tak jak Mateusz i Przyjaciele, spełnić marzenie z listu, [sprawdź zasady akcji Listy do Świętego Mikołaja](/listy-do-swietego-mikolaja) i wybierz list w portalu. Możesz też [wesprzeć świąteczną zbiórkę na Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26) — każda wpłata pomaga kupić kolejne upominki. Podpowiedzi, co włożyć do paczki, znajdziesz w poradniku [Paczka dla domu dziecka: co kupić i jak ją przygotować](/aktualnosci/paczka-dla-domu-dziecka).
+Wenn Sie wie Mateusz und Freunde einen Wunsch aus einem Brief erfüllen möchten, [lesen Sie die Regeln der Aktion Briefe an den Weihnachtsmann](/listy-do-swietego-mikolaja) und wählen Sie einen Brief im Portal. Sie können auch [die Weihnachtssammlung auf Siepomaga.pl unterstützen](https://www.siepomaga.pl/dzieciece-marzenia26) — jede Spende hilft, weitere Geschenke zu kaufen. Tipps, was in ein Paket gehört, finden Sie im Ratgeber [Ein Paket für ein Kinderheim: was kaufen und wie vorbereiten](/aktualnosci/paczka-dla-domu-dziecka).
 
-Dziękujemy wszystkim, którzy w tym roku zamieniają dziecięce listy w prezenty. Dobro wraca w paczkach!
+Danke an alle, die in diesem Jahr Kinderbriefe in Geschenke verwandeln. Gutes kommt in Paketen zurück!

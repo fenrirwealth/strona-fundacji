@@ -1,39 +1,39 @@
 ---
-title: "Oterra dodaje kolorów świętom naszych podopiecznych"
+title: "Oterra bringt Farbe in das Weihnachtsfest unserer Kinder"
 date: "2026-12-09T10:10:01+01:00"
-category: "Świąteczna ekipa"
-filters: ["Święta", "Współprace"]
-excerpt: "Pracownicy firmy Oterra odpowiedzieli na listy dzieci do Świętego Mikołaja. Pod firmową choinką czekają już paczki przygotowane w ramach 5. Świątecznej Zbiórki Pełnej Miłości."
+category: "Weihnachtsteam"
+filters: ["Weihnachten", "Kooperationen"]
+excerpt: "Die Mitarbeitenden von Oterra haben auf Kinderbriefe an den Weihnachtsmann geantwortet. Unter dem Firmenweihnachtsbaum warten bereits Pakete aus der 5. Weihnachtssammlung voller Liebe."
 image: "/assets/aktualnosci/oterra/zespol.jpg"
-imageAlt: "Zespół Oterra przy choince z prezentami dla dzieci"
+imageAlt: "Das Oterra-Team am Weihnachtsbaum mit Geschenken für Kinder"
 gallery:
   - image: "/assets/aktualnosci/oterra/prezenty.webp"
-    alt: "Puzzle, gra karciana, zabawki i słodycze pod firmową choinką"
+    alt: "Puzzle, Kartenspiel, Spielzeug und Süßigkeiten unter dem Firmenweihnachtsbaum"
   - image: "/assets/aktualnosci/oterra/kokarda.webp"
-    alt: "Uczestniczka akcji z prezentem ozdobionym dużą czerwoną kokardą"
+    alt: "Eine Teilnehmerin mit einem Geschenk mit großer roter Schleife"
   - image: "/assets/aktualnosci/oterra/worek.webp"
-    alt: "Uczestnik akcji z czerwonym workiem prezentów na ramieniu"
+    alt: "Ein Teilnehmer mit einem roten Geschenksack über der Schulter"
   - image: "/assets/aktualnosci/oterra/choinka.webp"
-    alt: "Gotowe paczki w czerwonych i zielonych workach w biurze Oterra"
+    alt: "Fertige Pakete in roten und grünen Säcken im Büro von Oterra"
 draft: false
 ---
 
-Na choince w biurze Oterra można wypatrzyć rożki lodowe, babeczki, a nawet kawałek pizzy. Trudno o bardziej trafny zestaw ozdób dla firmy, która specjalizuje się w naturalnych barwnikach spożywczych. Z jej rozwiązań korzystają między innymi producenci lodów, słodyczy i napojów.
+Am Weihnachtsbaum im Büro von Oterra entdeckt man Eistüten, Cupcakes und sogar ein Stück Pizza. Passender könnte der Schmuck für ein Unternehmen kaum sein, das sich auf natürliche Lebensmittelfarben spezialisiert. Seine Lösungen nutzen unter anderem Hersteller von Eis, Süßwaren und Getränken.
 
-W tym roku naszą uwagę przyciągnęło jednak to, co znalazło się pod drzewkiem. Obok paczki z wielką czerwoną kokardą stanęły zielone i czerwone worki pełne upominków. Pracownicy Oterra przygotowali je dla dzieci, które napisały listy do Świętego Mikołaja.
+In diesem Jahr fiel uns aber vor allem auf, was unter dem Baum lag. Neben einem Paket mit großer roter Schleife standen grüne und rote Säcke voller Geschenke. Die Mitarbeitenden von Oterra haben sie für Kinder vorbereitet, die Briefe an den Weihnachtsmann geschrieben haben.
 
-## Odpowiedź, którą można rozpakować
+## Eine Antwort zum Auspacken
 
-W dziecięcym liście czasem najważniejsze jest jedno słowo. Imię ulubionego bohatera, tytuł gry albo nazwa drużyny. To właśnie taki szczegół pomaga wybrać prezent, po którym dziecko od razu pozna, że ktoś uważnie przeczytał jego list.
+In einem Kinderbrief ist manchmal ein einziges Wort das wichtigste. Der Name des Lieblingshelden, der Titel eines Spiels oder der Name einer Mannschaft. Genau so ein Detail hilft, ein Geschenk zu wählen, an dem das Kind sofort erkennt, dass jemand seinen Brief aufmerksam gelesen hat.
 
-**Dziękujemy całemu zespołowi Oterra** za czas poświęcony na poznanie dziecięcych życzeń, wybieranie upominków i wspólne pakowanie prezentów. Kiedy oglądamy Wasze zdjęcia, szczególnie cieszy nas to grupowe. Dzieci adresowały swoje listy do jednego Mikołaja, a przy choince widać, jak wielu ma pomocników.
+**Wir danken dem ganzen Oterra-Team** für die Zeit, die es sich für die Wünsche der Kinder, die Auswahl der Geschenke und das gemeinsame Einpacken genommen hat. Beim Ansehen Ihrer Fotos freut uns das Gruppenbild besonders. Die Kinder schrieben ihre Briefe an einen Weihnachtsmann, und am Baum sieht man, wie viele Helfer er hat.
 
-[Poznaj zespół Oterra na LinkedIn](https://www.linkedin.com/company/oterra/)
+[Das Oterra-Team auf LinkedIn](https://www.linkedin.com/company/oterra/)
 
-## Dołącz do świątecznej zbiórki
+## Machen Sie mit bei der Weihnachtssammlung
 
-Fundacja Lepszy Dom Lepsze Jutro już po raz piąty organizuje Świąteczną Zbiórkę Pełną Miłości dla dzieci z domów dziecka, placówek opiekuńczych i rodzin zastępczych. Z wpłat kupujemy prezenty dopasowane do wieku i zainteresowań dzieci.
+Die Stiftung Lepszy Dom Lepsze Jutro organisiert zum fünften Mal die Weihnachtssammlung voller Liebe für Kinder aus Kinderheimen, Betreuungseinrichtungen und Pflegefamilien. Mit den Spenden kaufen wir Geschenke passend zu Alter und Interessen der Kinder.
 
-[Pomóż nam spełnić kolejne świąteczne życzenia](https://www.siepomaga.pl/dzieciece-marzenia26)
+[Helfen Sie uns, weitere Weihnachtswünsche zu erfüllen](https://www.siepomaga.pl/dzieciece-marzenia26)
 
-*Zdjęcia udostępniła firma [Oterra](https://oterra.com/).*
+*Fotos zur Verfügung gestellt von [Oterra](https://oterra.com/).*

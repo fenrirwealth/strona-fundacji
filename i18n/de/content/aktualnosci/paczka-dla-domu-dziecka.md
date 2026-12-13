@@ -1,63 +1,63 @@
 ---
-title: "Paczka dla domu dziecka: co kupić i jak ją przygotować"
+title: "Ein Paket für ein Kinderheim: was kaufen und wie vorbereiten"
 date: "2026-12-01T09:00:00+01:00"
-category: "Święta"
-filters: ["Święta"]
-excerpt: "Co włożyć do świątecznej paczki dla dziecka z domu dziecka lub rodziny zastępczej, czego unikać i jak przekazać dary Fundacji do 11 grudnia 2026."
+category: "Weihnachten"
+filters: ["Weihnachten"]
+excerpt: "Was gehört in ein Weihnachtspaket für ein Kind aus einem Kinderheim oder einer Pflegefamilie, was sollte man vermeiden und wie übergibt man Spenden an die Stiftung bis zum 11. Dezember 2026?"
 image: "/assets/aktualnosci/dzien-dziecka-1.webp"
-imageAlt: "Dary zebrane przez Fundację: gry, zabawki edukacyjne, puzzle i ubrania"
+imageAlt: "Von der Stiftung gesammelte Spenden: Spiele, Lernspielzeug, Puzzles und Kleidung"
 draft: false
 ---
 
-Najlepsza paczka dla domu dziecka odpowiada na potrzebę konkretnego dziecka, a nie na nasze wyobrażenie o prezencie. Zanim coś kupisz, ustal, dla kogo jest paczka: w jakim wieku jest dziecko i czym się interesuje. W piątej edycji Świątecznej Zbiórki Pełnej Miłości Fundacja Lepszy Dom Lepsze Jutro przyjmuje dary rzeczowe do **11 grudnia 2026**.
+Das beste Paket für ein Kinderheim entspricht dem Bedarf eines konkreten Kindes und nicht unserer Vorstellung von einem Geschenk. Bevor Sie etwas kaufen, klären Sie, für wen das Paket ist: wie alt das Kind ist und wofür es sich interessiert. In der fünften Ausgabe der Weihnachtssammlung voller Liebe nimmt die Stiftung Lepszy Dom Lepsze Jutro Sachspenden bis zum **11. Dezember 2026** an.
 
-## Co kupić? Pomysły według wieku
+## Was kaufen? Ideen nach Alter
 
-Tegoroczna zbiórka obejmuje klocki LEGO, gry planszowe, puzzle, książki, zestawy kreatywne i zabawki, a dla młodzieży także kosmetyki i drobne upominki. Tak możesz je dopasować do wieku dziecka:
+Die diesjährige Sammlung umfasst LEGO-Steine, Brettspiele, Puzzles, Bücher, Kreativsets und Spielzeug, für Jugendliche auch Kosmetik und kleine Geschenke. So passen Sie sie an das Alter des Kindes an:
 
-- **Młodsze dzieci.** Klocki, puzzle z dużymi elementami, książki z obrazkami, przytulanki i zabawki do wspólnej zabawy.
-- **Dzieci w wieku szkolnym.** Gry planszowe, zestawy kreatywne do malowania lub konstruowania, książki przygodowe i większe zestawy klocków.
-- **Nastolatki.** Kosmetyki, upominki i rzeczy związane z zainteresowaniami — muzyką, sportem, rysowaniem. O starszych dzieciach łatwo zapomnieć, a one też czekają na prezent dopasowany do wieku.
+- **Jüngere Kinder.** Bausteine, Puzzles mit großen Teilen, Bilderbücher, Kuscheltiere und Spielzeug zum gemeinsamen Spielen.
+- **Schulkinder.** Brettspiele, Kreativsets zum Malen oder Bauen, Abenteuerbücher und größere Bausteinsets.
+- **Jugendliche.** Kosmetik, Geschenke und Dinge rund um ihre Interessen — Musik, Sport, Zeichnen. Ältere Kinder werden leicht vergessen, dabei warten auch sie auf ein altersgerechtes Geschenk.
 
-Jeśli nie wiesz, dla kogo dokładnie będzie paczka, wybierz grę planszową lub zestaw kreatywny. Z takich prezentów może korzystać kilkoro dzieci naraz.
+Wenn Sie nicht genau wissen, für wen das Paket ist, wählen Sie ein Brettspiel oder ein Kreativset. Solche Geschenke können mehrere Kinder gleichzeitig nutzen.
 
-## Czego lepiej nie wkładać do paczki
+## Was besser nicht ins Paket gehört
 
-- **Rzeczy zniszczonych lub niekompletnych.** Gra bez części albo puzzle z brakującym elementem bardziej rozczarowują, niż cieszą.
-- **Prezentów wymagających stałej opieki lub kosztów.** Na przykład żywych zwierząt czy sprzętu, który wymaga abonamentu.
-- **Bardzo drogiego prezentu dla jednego dziecka.** W placówce dzieci mieszkają razem, więc duża różnica w wartości paczek bywa przykra dla pozostałych.
-- **Prośby o kontakt lub zdjęcie.** Na kartce zostaw ciepłe słowa, które niczego od dziecka nie wymagają. Podpowiedzi znajdziesz w tekście [Życzenia świąteczne dla dzieci](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
+- **Beschädigte oder unvollständige Sachen.** Ein Spiel ohne Teile oder ein Puzzle mit fehlendem Stück enttäuscht mehr, als es freut.
+- **Geschenke, die ständige Pflege oder Kosten erfordern.** Zum Beispiel lebende Tiere oder Geräte mit Abonnement.
+- **Ein sehr teures Geschenk für ein einzelnes Kind.** In einer Einrichtung leben Kinder zusammen, daher kann ein großer Wertunterschied der Pakete die anderen kränken.
+- **Die Bitte um Kontakt oder ein Foto.** Schreiben Sie auf die Karte herzliche Worte, die vom Kind nichts verlangen. Ideen finden Sie im Text [Weihnachtswünsche für Kinder](/aktualnosci/zyczenia-swiateczne-dla-dzieci).
 
-## Jak przygotować i przekazać paczkę
+## Wie bereitet man ein Paket vor und übergibt es?
 
-1. **Zadzwoń lub napisz do Fundacji** — tel. [570 747 779](tel:+48570747779). Wspólnie ustalimy, czego teraz potrzeba i jak przekazać dary.
-2. **Kup i zapakuj prezent.** Dołącz kartkę z krótkimi życzeniami.
-3. **Wyślij paczkę do Paczkomatu WAW552M** albo przekaż ją w sposób uzgodniony z Fundacją. Przed wysyłką poproś nas o dane odbiorcy.
-4. **Zdąż do 11 grudnia 2026.** To termin przekazania darów rzeczowych w tegorocznej zbiórce.
+1. **Rufen Sie die Stiftung an oder schreiben Sie uns** — Tel. [+48 570 747 779](tel:+48570747779). Gemeinsam klären wir, was gerade gebraucht wird und wie die Spenden übergeben werden.
+2. **Kaufen und verpacken Sie das Geschenk.** Legen Sie eine Karte mit kurzen Wünschen bei.
+3. **Schicken Sie das Paket an die InPost-Paketstation WAW552M** oder übergeben Sie es auf mit der Stiftung vereinbarte Weise. Fragen Sie uns vor dem Versand nach den Empfängerdaten.
+4. **Schaffen Sie es bis zum 11. Dezember 2026.** Das ist die Frist für Sachspenden in der diesjährigen Sammlung.
 
-W poprzedniej edycji przygotowaliśmy w ten sposób paczki dla [169 dzieci z 18 placówek oraz rodzin zastępczych](/aktualnosci/swieta-2025).
+In der vorigen Ausgabe haben wir so Pakete für [169 Kinder aus 18 Einrichtungen und Pflegefamilien](/aktualnosci/swieta-2025) vorbereitet.
 
-## Nie masz czasu na zakupy?
+## Keine Zeit zum Einkaufen?
 
-Możesz [wesprzeć zbiórkę na Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26) dowolną kwotą. Za zebrane środki kupimy klocki, gry, książki, zabawki i upominki dopasowane do wieku dzieci. Wpłaty przyjmujemy do 3 lutego 2027.
+Sie können [die Spendenaktion auf Siepomaga.pl](https://www.siepomaga.pl/dzieciece-marzenia26) mit einem beliebigen Betrag unterstützen. Mit den Mitteln kaufen wir Bausteine, Spiele, Bücher, Spielzeug und Geschenke passend zum Alter der Kinder. Spenden nehmen wir bis zum 3. Februar 2027 an.
 
-Jeśli wolisz spełnić marzenie konkretnego dziecka, wybierz list w akcji [Listy do Świętego Mikołaja](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
+Wenn Sie lieber den Wunsch eines konkreten Kindes erfüllen möchten, wählen Sie einen Brief in der Aktion [Briefe an den Weihnachtsmann](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
 
-## Pytania i odpowiedzi
+## Fragen und Antworten
 
-### Do kiedy można przekazać paczkę?
+### Bis wann kann ich ein Paket übergeben?
 
-Dary rzeczowe w tegorocznej zbiórce przyjmujemy do 11 grudnia 2026. Wpłaty na Siepomaga.pl są możliwe do 3 lutego 2027.
+Sachspenden für die diesjährige Sammlung nehmen wir bis zum 11. Dezember 2026 an. Spenden auf Siepomaga.pl sind bis zum 3. Februar 2027 möglich.
 
-### Czy mogę przygotować prezent dla konkretnego dziecka?
+### Kann ich ein Geschenk für ein bestimmtes Kind vorbereiten?
 
-Tak. W akcji Listy do Świętego Mikołaja wybierasz list w portalu Fundacji, rezerwujesz go i kupujesz prezent zgodnie z jego treścią.
+Ja. In der Aktion Briefe an den Weihnachtsmann wählen Sie einen Brief im Portal der Stiftung, reservieren ihn und kaufen ein Geschenk nach seinem Inhalt.
 
-### Moja firma chce zorganizować zbiórkę. Od czego zacząć?
+### Mein Unternehmen möchte eine Sammlung organisieren. Wo fangen wir an?
 
-Zbiórki pracownicze prowadzimy w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka). Fundacja wskazuje odbiorców, obejmuje akcję patronatem i koordynuje przekazanie darów.
+Mitarbeitersammlungen führen wir im Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka) durch. Die Stiftung benennt die Empfänger, übernimmt die Schirmherrschaft und koordiniert die Übergabe der Spenden.
 
-## Zobacz też
+## Siehe auch
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Spenden — Überweisungsdaten](/darowizna)

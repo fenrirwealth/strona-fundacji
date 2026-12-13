@@ -1,69 +1,69 @@
 ---
-title: "Świąteczna akcja charytatywna w firmie bez przymusu"
+title: "A Christmas charity campaign at work, without pressure"
 date: "2026-12-01T09:20:00+01:00"
-category: "Dla firm"
-filters: ["Święta", "Współprace"]
-excerpt: "Jak zorganizować świąteczną akcję charytatywną w firmie, żeby nikt nie czuł presji. Pięć zasad, gotowy mail do pracowników i wsparcie Fundacji."
+category: "For companies"
+filters: ["Christmas", "Partnerships"]
+excerpt: "How to organise a Christmas charity campaign at work so that nobody feels pressured. Five principles, a ready-made email to employees and support from the Foundation."
 image: "/assets/aktualnosci/zbiorka-polish-airports-academy.webp"
-imageAlt: "Przekazanie darów zebranych w Polish Airports Academy przedstawicielom Fundacji"
+imageAlt: "Handing over donations collected at Polish Airports Academy to representatives of the Foundation"
 draft: false
 ---
 
-Świąteczna akcja w firmie działa najlepiej, gdy udział jest naprawdę dobrowolny, a organizator nie musi sam szukać, komu pomóc. Dlatego w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka) Fundacja Lepszy Dom Lepsze Jutro wskazuje odbiorców i obejmuje akcję patronatem. Pracownicy sami decydują, czy i jak się włączą.
+A Christmas campaign at work works best when taking part is truly voluntary and the organiser doesn't have to find recipients alone. That's why in the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme, the Lepszy Dom Lepsze Jutro Foundation identifies the recipients and takes the campaign under its patronage. Employees decide for themselves whether and how to join in.
 
-## Pięć zasad dobrej akcji
+## Five principles of a good campaign
 
-1. **Udział tylko dla chętnych.** Bez list obecności, bez kwot przypisanych do działów i bez sprawdzania, kto się dołożył. Presja zabiera akcji to, co w niej najlepsze.
-2. **Zbiórka otwarta zamiast składki.** Każdy daje to, co chce i na co go stać. Fundacja przyjmuje zbiórki otwarte, a nadwyżki trafiają do magazynu i są przekazywane potrzebującym w ciągu roku.
-3. **Konkretny odbiorca.** Ludzie chętniej pomagają, gdy wiedzą komu. Wskazanie odbiorców i ich potrzeb bierze na siebie Fundacja.
-4. **Jasny termin i jedno miejsce.** Wystarczy karton przy recepcji i data na plakacie. W tym roku dary rzeczowe do Świątecznej Zbiórki przyjmujemy do 11 grudnia 2026.
-5. **Podsumowanie dla zespołu.** Po akcji przygotowujemy podsumowanie, które możesz przekazać pracownikom. To dla wielu osób najważniejszy moment całej akcji.
+1. **Only for those who want to.** No attendance lists, no amounts assigned to departments and no checking who contributed. Pressure takes away the best part of a campaign.
+2. **An open collection instead of a levy.** Everyone gives what they want and can afford. The Foundation accepts open collections, and surplus goes to the warehouse and is passed on to people in need during the year.
+3. **A specific recipient.** People are more willing to help when they know whom they are helping. The Foundation takes on identifying the recipients and their needs.
+4. **A clear deadline and one place.** A box at reception and a date on a poster are enough. This year we accepted in-kind donations for the Christmas Collection until 11 December 2026.
+5. **A summary for the team.** After the campaign we prepare a summary you can share with employees. For many people this is the most important moment of the whole campaign.
 
-## Jakie formy akcji sprawdzają się w firmie?
+## Which forms of campaign work well at a company?
 
-- **Zbiórka prezentów.** Pracownicy przynoszą klocki, gry, książki, zestawy kreatywne lub kosmetyki dla młodzieży. Listę potrzeb ustalamy razem.
-- **Listy do Mikołaja.** Każda chętna osoba wybiera list dziecka w [portalu Fundacji](https://portal.fundacjalepszydomlepszejutro.pl) i przygotowuje prezent. [Zobacz, jak to działa](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
-- **Darowizna firmowa.** Firma przekazuje wpłatę na rachunek Fundacji. Darowiznę na cele pożytku publicznego można odliczyć od dochodu — [sprawdź limity i dokumenty](/aktualnosci/odliczenie-darowizny-od-podatku).
+- **A gift collection.** Employees bring building bricks, games, books, craft sets or cosmetics for teenagers. We agree the list of needs together.
+- **Letters to Santa.** Each volunteer chooses a child's letter on the [Foundation's portal](https://portal.fundacjalepszydomlepszejutro.pl) and prepares a gift. [See how it works](/aktualnosci/listy-do-mikolaja-dzieci-z-domu-dziecka).
+- **A company donation.** The company transfers a donation to the Foundation's account. For Polish taxpayers, a donation for public benefit purposes can be deducted from income — [see the limits and documents](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-Przykład z tego roku: [zbiórka w Polish Airports Academy](/aktualnosci/zbiorka-polish-airports-academy).
+An example from this year: [the collection at Polish Airports Academy](/aktualnosci/zbiorka-polish-airports-academy).
 
-## Gotowy mail do pracowników
+## A ready-made email to employees
 
-Skopiuj, dopasuj datę i miejsce, wyślij.
+Copy it, adjust the date and place, and send.
 
-> **Temat:** Pierwsza Gwiazdka — świąteczna zbiórka dla dzieci (dla chętnych)
+> **Subject:** Pierwsza Gwiazdka — Christmas collection for children (voluntary)
 >
-> Cześć,
+> Hi everyone,
 >
-> w tym roku włączamy się w program Pierwsza Gwiazdka Fundacji Lepszy Dom Lepsze Jutro. Zbieramy prezenty dla dzieci z domów dziecka i rodzin zastępczych.
+> this year we are joining the Pierwsza Gwiazdka programme of the Lepszy Dom Lepsze Jutro Foundation. We are collecting gifts for children from children's homes and foster families.
 >
-> Co zbieramy: klocki, gry planszowe, puzzle, książki, zestawy kreatywne, a dla nastolatków kosmetyki i drobne upominki.
+> What we are collecting: building bricks, board games, puzzles, books, craft sets, and for teenagers cosmetics and small gifts.
 >
-> Gdzie: [miejsce w biurze]. Do kiedy: [data].
+> Where: [place in the office]. Until: [date].
 >
-> Udział jest całkowicie dobrowolny. Jeśli chcesz pomóc w inny sposób, odezwij się do mnie.
+> Taking part is completely voluntary. If you would like to help in another way, get in touch with me.
 >
-> Dziękuję!
+> Thank you!
 
-## Pytania i odpowiedzi
+## Questions and answers
 
-### Czy firma musi mieć dużą liczbę pracowników?
+### Does a company need a large number of employees?
 
-Nie. Zakres akcji dopasowujemy do możliwości zespołu. Kilkuosobowa firma może przygotować pomoc dla jednej rodziny.
+No. We adapt the scope of the campaign to the team's capacity. A company of a few people can prepare help for one family.
 
-### Kto wskazuje, komu pomagamy?
+### Who decides whom we help?
 
-Fundacja. Wskazujemy odbiorców i ich aktualne potrzeby, więc po stronie firmy nie trzeba szukać placówek ani weryfikować zgłoszeń.
+The Foundation. We identify the recipients and their current needs, so your company doesn't have to look for care facilities or verify requests.
 
-### Czy możemy zrobić akcję także poza Świętami?
+### Can we run a campaign outside Christmas too?
 
-Tak. Przez cały rok organizujemy zbiórki, w tym wyprawki przed rokiem szkolnym. Zobacz [plan zbiórki w firmie krok po kroku](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie) i [formy współpracy dla firm](/dla-firm).
+Yes. We organise collections all year round, including school kits before the school year. See the [step-by-step plan for a collection at work](/aktualnosci/jak-zorganizowac-zbiorke-w-firmie) and [forms of cooperation for companies](/dla-firm).
 
-### Jak zgłosić firmę?
+### How do we sign up?
 
-Napisz przez [formularz kontaktowy](/kontakt?temat=pierwsza-gwiazdka#formularz) lub zadzwoń: [570 747 779](tel:+48570747779).
+Write via the [contact form](/kontakt?temat=pierwsza-gwiazdka#formularz) or call [+48 570 747 779](tel:+48570747779).
 
-## Zobacz też
+## See also
 
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)

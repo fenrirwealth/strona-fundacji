@@ -1,66 +1,66 @@
 ---
-title: "Jak pomóc domowi dziecka przez cały rok, nie tylko w Święta"
+title: "How to help a children's home all year round, not just at Christmas"
 date: "2026-12-01T09:40:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "W grudniu do placówek trafia najwięcej prezentów, a potrzeby trwają cały rok. Sprawdź, jak pomóc domowi dziecka rzeczowo, finansowo lub jako wolontariusz."
+category: "Guide"
+filters: ["Partnerships"]
+excerpt: "Most gifts reach care facilities in December, but needs last all year. See how to help a children's home with goods, money or as a volunteer."
 image: "/assets/aktualnosci/zima-w-domu-dziecka-1.webp"
-imageAlt: "Przedpokój w domu dziecka — półka z butami dzieci"
+imageAlt: "The hallway of a children's home — a shelf with the children's shoes"
 draft: false
 ---
 
-Najwięcej pomocy trafia do domów dziecka w grudniu, a potrzeby nie kończą się po Świętach. Dzieci potrzebują butów na kolejny sezon, wyprawki przed wrześniem i porządnych łóżek przez cały rok. Najskuteczniej pomaga się przez organizację, która zna placówki i wie, czego brakuje właśnie teraz.
+Children's homes receive the most help in December, but needs don't end after Christmas. Children need shoes for the next season, school kits before September and proper beds all year round. The most effective way to help is through an organisation that knows the care facilities and what they are missing right now.
 
-## Dlaczego warto pomagać poza Świętami
+## Why it's worth helping outside Christmas
 
-Kiedy grudniowe paczki zostaną rozdane, zainteresowanie placówkami spada. Potrzeby zostają — zmieniają się tylko pory roku. Zimą zobaczyliśmy w jednym z domów dziecka, jak wiele brakuje do zwykłej codzienności. [Przeczytaj, co tam zastaliśmy](/aktualnosci/zima-w-domu-dziecka).
+Once the December packages have been handed out, interest in care facilities drops. The needs remain — only the seasons change. In winter we saw in one children's home how much is missing from ordinary daily life. [Read what we found there](/aktualnosci/zima-w-domu-dziecka).
 
-## Pomoc rzeczowa
+## Help with goods
 
-Fundacja zbiera i przekazuje m.in. zabawki, wyprawki szkolne i środki czystości. Przed przekazaniem darów zadzwoń: [570 747 779](tel:+48570747779). Ustalimy, co jest teraz potrzebne, żeby rzeczy trafiły tam, gdzie się przydadzą.
+The Foundation collects and passes on toys, school kits and cleaning products, among other things. Call before handing over donations: [+48 570 747 779](tel:+48570747779). We will agree what is needed now, so the items go where they will be useful.
 
-Mamy własny magazyn. Jeśli dary przekraczają bieżące potrzeby jednej placówki, przechowujemy je i przekazujemy w ciągu roku kolejnym potrzebującym.
+We have our own warehouse. If donations exceed the current needs of one facility, we store them and pass them on during the year to others in need.
 
-## Wsparcie finansowe
+## Financial support
 
-Wpłata daje Fundacji możliwość kupienia dokładnie tego, czego w danej chwili brakuje. Możesz przelać dowolną kwotę na rachunek Fundacji ([więcej o darowiznach](/darowizna)):
+A donation lets the Foundation buy exactly what is missing at the moment. You can transfer any amount to the Foundation's account ([more about donations](/darowizna)):
 
-- **Erste Bank Polska:** 51 1090 2590 0000 0001 5074 2996
-- **Odbiorca:** Fundacja Lepszy Dom Lepsze Jutro
-- **Tytuł:** Darowizna
+- **Erste Bank Polska:** 51 1090 2590 0000 0001 5074 2996 (IBAN PL51 1090 2590 0000 0001 5074 2996, SWIFT WBKPPLPP)
+- **Recipient:** Fundacja Lepszy Dom Lepsze Jutro
+- **Reference:** Darowizna (donation)
 
-Darowiznę na cele pożytku publicznego możesz odliczyć od dochodu. [Sprawdź limity i potrzebne dokumenty](/aktualnosci/odliczenie-darowizny-od-podatku).
+Taxpayers in Poland can deduct a donation for public benefit purposes from their income. [See the limits and required documents](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-## Wolontariat
+## Volunteering
 
-Możesz pomóc swoim czasem: przy zbiórkach, pakowaniu darów, transporcie albo organizacji akcji. Zobacz, [jak zgłosić się do wolontariatu](/aktualnosci/wolontariat-jak-sie-zglosic).
+You can help with your time: at collections, packing donations, transport or organising campaigns. See [how to sign up to volunteer](/aktualnosci/wolontariat-jak-sie-zglosic).
 
-## Pomoc firmy
+## Company help
 
-Firmy mogą przekazać darowiznę, zorganizować zbiórkę pracowniczą albo wolontariat zespołu. Opisujemy to na stronie [Dla firm](/dla-firm), a w okresie świątecznym w programie [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+Companies can make a donation, organise an employee collection or team volunteering. We describe this on the [For companies](/dla-firm) page, and at Christmas in the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme.
 
-## O czym pamiętać
+## Things to remember
 
-- **Nie przyjeżdżaj do placówki bez uzgodnienia.** Dzieci mają swój rytm dnia, a placówka musi wiedzieć, kto i po co przychodzi.
-- **Szanuj prywatność dzieci.** Nie publikuj ich zdjęć ani danych, po których można je rozpoznać.
-- **Pytaj o potrzeby, zanim kupisz.** Rzeczy dobrane do bieżących potrzeb pomagają bardziej niż przypadkowe dary.
+- **Don't turn up at a facility without arranging it.** Children have their own daily rhythm, and the facility needs to know who is coming and why.
+- **Respect children's privacy.** Don't publish their photos or details that could identify them.
+- **Ask about needs before you buy.** Items matched to current needs help more than random donations.
 
-## Pytania i odpowiedzi
+## Questions and answers
 
-### Czy mogę przekazać używane rzeczy?
+### Can I give used items?
 
-Zanim je przekażesz, zadzwoń do Fundacji. Ustalimy, czy i gdzie się przydadzą.
+Call the Foundation before handing them over. We will agree whether and where they will be useful.
 
-### Jak pomóc dzieciom z rodzin zastępczych?
+### How can I help children in foster families?
 
-Fundacja wspiera zarówno dzieci z placówek opiekuńczo-wychowawczych, jak i z rodzin zastępczych. Formy pomocy są takie same: dary rzeczowe, wpłaty i wolontariat.
+The Foundation supports children both from care facilities and from foster families. The forms of help are the same: donations of goods, money and volunteering.
 
-### Czy mogę pomóc jednorazowo?
+### Can I help just once?
 
-Tak. Każda forma pomocy jest ważna — także jednorazowa wpłata lub jedna paczka.
+Yes. Every form of help matters — including a one-off donation or a single package.
 
-## Zobacz też
+## See also
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Volunteering in Warsaw — what you can help with](/wolontariat)
+- [Make a donation — bank details](/darowizna)

@@ -1,56 +1,56 @@
 ---
-title: "Pomoc dla domów dziecka w Warszawie i rodzin zastępczych"
-seoTitle: "Domy dziecka w Warszawie — jak pomóc | Lepszy Dom Lepsze Jutro"
-description: "Fundacja z Warszawy wspiera domy dziecka, placówki opiekuńczo-wychowawcze i rodziny zastępcze: dary, wyprawki, paczki świąteczne. Sprawdź, jak możesz pomóc."
-lead: "Fundacja Lepszy Dom Lepsze Jutro działa w Warszawie. Wspieramy dzieci z domów dziecka, placówek opiekuńczo-wychowawczych i rodzin zastępczych — rzeczowo, finansowo i przez zbiórki prowadzone razem z ludźmi i firmami."
-eyebrow: "Domy dziecka · Warszawa"
+title: "Hilfe für Kinderheime und Pflegefamilien in Warschau"
+seoTitle: "Kinderheime in Warschau — so helfen Sie | Lepszy Dom Lepsze Jutro"
+description: "Eine Warschauer Stiftung unterstützt Kinderheime, Betreuungseinrichtungen und Pflegefamilien: Sachspenden, Schulausstattung, Weihnachtspakete. So können Sie helfen."
+lead: "Die Stiftung Lepszy Dom Lepsze Jutro ist in Warschau tätig. Wir unterstützen Kinder aus Kinderheimen, Betreuungseinrichtungen und Pflegefamilien — mit Sachspenden, Geld und Sammlungen gemeinsam mit Menschen und Unternehmen."
+eyebrow: "Kinderheime · Warschau"
 image: "/assets/aktualnosci/zima-w-domu-dziecka-1.webp"
-imageAlt: "Przedpokój w domu dziecka — półka z butami dzieci"
-cta: "Zapytaj o aktualne potrzeby"
+imageAlt: "Flur in einem Kinderheim — ein Regal mit den Schuhen der Kinder"
+cta: "Nach aktuellem Bedarf fragen"
 ctaHref: "/kontakt"
 faq:
-  - q: "Jak pomóc domowi dziecka w Warszawie?"
-    a: "Najprościej przez organizację, która zna placówki i wie, czego brakuje teraz. Możesz przekazać dary po wcześniejszym uzgodnieniu, wpłacić darowiznę na konto Fundacji albo zgłosić się do wolontariatu."
-  - q: "Czy mogę zawieźć dary bezpośrednio do domu dziecka?"
-    a: "Tylko po uzgodnieniu z placówką. Dzieci mają swój rytm dnia, a placówka musi wiedzieć, kto i po co przychodzi. Jeśli przekazujesz dary przez Fundację, zadzwoń wcześniej — ustalimy, gdzie się przydadzą."
-  - q: "Czego najczęściej brakuje w domach dziecka?"
-    a: "Potrzeby zmieniają się w ciągu roku: buty i ubrania na kolejny sezon, wyprawki przed wrześniem, środki czystości, zabawki i rzeczy codziennego użytku. Pełną listę opisujemy w poradniku o potrzebach domów dziecka."
-  - q: "Czy pomagacie też rodzinom zastępczym?"
-    a: "Tak. Fundacja wspiera dzieci zarówno z placówek opiekuńczo-wychowawczych, jak i z rodzin zastępczych. Formy pomocy są takie same: dary, wpłaty i wolontariat."
-  - q: "Co dzieje się z darami, których jest za dużo?"
-    a: "Fundacja ma własny magazyn. Nadwyżki przechowujemy i przekazujemy w ciągu roku kolejnym potrzebującym."
+  - q: "Wie kann ich einem Kinderheim in Warschau helfen?"
+    a: "Am einfachsten über eine Organisation, die die Einrichtungen kennt und weiß, was gerade fehlt. Sie können nach Absprache Sachspenden abgeben, auf das Konto der Stiftung spenden oder sich als Freiwillige(r) melden."
+  - q: "Kann ich Spenden direkt ins Kinderheim bringen?"
+    a: "Nur nach Absprache mit der Einrichtung. Kinder haben ihren Tagesrhythmus, und die Einrichtung muss wissen, wer warum kommt. Wenn Sie über die Stiftung spenden, rufen Sie vorher an — wir klären, wo die Sachen gebraucht werden."
+  - q: "Was fehlt in Kinderheimen am häufigsten?"
+    a: "Der Bedarf ändert sich im Laufe des Jahres: Schuhe und Kleidung für die nächste Saison, Schulausstattung vor September, Reinigungsmittel, Spielzeug und Alltagsdinge. Die vollständige Liste beschreiben wir im Ratgeber zum Bedarf von Kinderheimen."
+  - q: "Helfen Sie auch Pflegefamilien?"
+    a: "Ja. Die Stiftung unterstützt Kinder aus Betreuungseinrichtungen ebenso wie aus Pflegefamilien. Die Formen der Hilfe sind gleich: Sachspenden, Geldspenden und Freiwilligenarbeit."
+  - q: "Was passiert mit überschüssigen Spenden?"
+    a: "Die Stiftung hat ein eigenes Lager. Überschüsse lagern wir und geben sie im Laufe des Jahres an weitere Bedürftige weiter."
 ---
 
-## Gdzie oddać rzeczy dla dzieci w Warszawie?
+## Wo kann man in Warschau Sachen für Kinder abgeben?
 
-Jeśli masz już zabawki lub ubrania, [sprawdź, jak zgłosić dary i uzgodnić miejsce przekazania](/poradniki/przekazanie-rzeczy). W pierwszej wiadomości wystarczą dzielnica, liczba rzeczy i ich stan. Gdy chcesz wesprzeć konkretną potrzebę, zobacz też, [jak przygotować pomoc dla rodziny zastępczej](/poradniki/pomoc-rodzinie-zastepczej).
+Wenn Sie bereits Spielzeug oder Kleidung haben, [lesen Sie, wie Sie Spenden anmelden und einen Übergabeort vereinbaren](/poradniki/przekazanie-rzeczy). In der ersten Nachricht genügen Stadtteil, Anzahl der Sachen und ihr Zustand. Wenn Sie einen konkreten Bedarf decken möchten, lesen Sie auch, [wie man Hilfe für eine Pflegefamilie vorbereitet](/poradniki/pomoc-rodzinie-zastepczej).
 
-## Jak przygotować paczkę dla domu dziecka w Warszawie?
+## Wie bereitet man ein Paket für ein Kinderheim in Warschau vor?
 
-Przed zakupami zadzwoń do Fundacji Lepszy Dom Lepsze Jutro pod numer **570 747 779**. Zapytaj, czego teraz brakuje, ile sztuk potrzeba oraz gdzie i kiedy przekazać paczkę. Jeśli chcesz kupić buty lub ubrania, potwierdź rozmiary.
+Rufen Sie vor dem Einkauf die Stiftung Lepszy Dom Lepsze Jutro unter **+48 570 747 779** an. Fragen Sie, was jetzt fehlt, wie viele Stück gebraucht werden und wo und wann das Paket übergeben wird. Wenn Sie Schuhe oder Kleidung kaufen möchten, bestätigen Sie die Größen.
 
-Przy zbiórce w pracy podziel listę między chętnych. Jeśli potrzeba pięciu plecaków, wpisz każdy z nich w osobnym wierszu i poproś pracowników o zaznaczenie swojego wyboru. Wystarczą opisy rzeczy, bez imion i zdjęć dzieci.
+Bei einer Sammlung am Arbeitsplatz teilen Sie die Liste unter den Freiwilligen auf. Wenn fünf Rucksäcke gebraucht werden, schreiben Sie jeden in eine eigene Zeile und bitten Sie die Mitarbeitenden, ihre Wahl zu markieren. Beschreibungen der Sachen genügen, ohne Namen oder Fotos der Kinder.
 
-## Co robimy dla domów dziecka
+## Was wir für Kinderheime tun
 
-- **Dary rzeczowe.** Zbieramy i przekazujemy m.in. zabawki, wyprawki szkolne, ubrania i środki czystości — zawsze po ustaleniu, czego placówka potrzebuje.
-- **Akcje świąteczne.** W grudniu dzieci piszą [listy do Świętego Mikołaja](/listy-do-swietego-mikolaja), a darczyńcy i firmy spełniają ich marzenia. Zobacz też, [co przygotować do paczki](/aktualnosci/paczka-dla-domu-dziecka).
-- **Wyprawki szkolne.** Przed wrześniem kompletujemy przybory szkolne dla dzieci z placówek i rodzin w kryzysie.
-- **Pomoc przez cały rok.** Dzięki własnemu magazynowi dary nie przepadają — trafiają tam, gdzie są potrzebne, także po Świętach.
+- **Sachspenden.** Wir sammeln und übergeben unter anderem Spielzeug, Schulausstattung, Kleidung und Reinigungsmittel — immer nachdem wir geklärt haben, was die Einrichtung braucht.
+- **Weihnachtsaktionen.** Im Dezember schreiben Kinder [Briefe an den Weihnachtsmann](/listy-do-swietego-mikolaja), und Spender sowie Unternehmen erfüllen ihre Wünsche. Lesen Sie auch, [was in ein Paket gehört](/aktualnosci/paczka-dla-domu-dziecka).
+- **Schulausstattung.** Vor September stellen wir Schulsachen für Kinder aus Einrichtungen und Familien in Krisen zusammen.
+- **Hilfe das ganze Jahr.** Dank unseres eigenen Lagers gehen Spenden nicht verloren — sie kommen dort an, wo sie gebraucht werden, auch nach Weihnachten.
 
-## Jak możesz pomóc
+## So können Sie helfen
 
-1. **Sprawdź potrzeby.** Lista rzeczy, które przydają się przez cały rok: [Czego potrzebują domy dziecka](/aktualnosci/czego-potrzebuja-domy-dziecka).
-2. **Przekaż darowiznę.** Wpłata pozwala kupić dokładnie to, czego brakuje teraz. [Dane do przelewu](/darowizna).
-3. **Zostań wolontariuszem.** Pomagaj przy zbiórkach, pakowaniu i transporcie. [Wolontariat w Warszawie](/wolontariat).
-4. **Zaangażuj firmę.** Zbiórka pracownicza albo wolontariat zespołu: [Dla firm](/dla-firm) i [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+1. **Bedarf prüfen.** Eine Liste von Dingen, die das ganze Jahr nützlich sind: [Was brauchen Kinderheime?](/aktualnosci/czego-potrzebuja-domy-dziecka)
+2. **Spenden.** Eine Geldspende ermöglicht es, genau das zu kaufen, was jetzt fehlt. [Überweisungsdaten](/darowizna).
+3. **Freiwillige(r) werden.** Helfen Sie bei Sammlungen, beim Packen und beim Transport. [Freiwilligenarbeit in Warschau](/wolontariat).
+4. **Unternehmen einbinden.** Mitarbeitersammlung oder Corporate Volunteering: [Für Unternehmen](/dla-firm) und [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
 
-Przed przekazaniem darów zadzwoń: [570 747 779](tel:+48570747779). Ustalimy, co jest potrzebne teraz.
+Rufen Sie vor der Übergabe von Spenden an: [+48 570 747 779](tel:+48570747779). Wir klären, was gerade gebraucht wird.
 
-## Rodziny zastępcze
+## Pflegefamilien
 
-Wiele dzieci wychowuje się w rodzinnej pieczy zastępczej. Jeśli myślisz o tej drodze, przeczytaj [jak zostać rodziną zastępczą](/aktualnosci/jak-zostac-rodzina-zastepcza), [jakie świadczenia przysługują rodzinie zastępczej](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) oraz czym jest [zawodowa rodzina zastępcza](/aktualnosci/rodzina-zastepcza-zawodowa).
+Viele Kinder wachsen in Pflegefamilien auf. Wenn Sie über diesen Weg nachdenken, lesen Sie, [wie man Pflegefamilie wird](/aktualnosci/jak-zostac-rodzina-zastepcza), [welche Leistungen Pflegefamilien erhalten](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) und was eine [professionelle Pflegefamilie](/aktualnosci/rodzina-zastepcza-zawodowa) ist (nach polnischem Recht).
 
-## Pomagamy odpowiedzialnie
+## Wir helfen verantwortungsvoll
 
-Nie publikujemy zdjęć ani danych, po których można rozpoznać dzieci. Nie organizujemy wizyt w placówkach bez ich zgody. Pytamy o potrzeby, zanim cokolwiek kupimy — dzięki temu pomoc trafia tam, gdzie jest najbardziej potrzebna.
+Wir veröffentlichen keine Fotos oder Daten, durch die man Kinder erkennen könnte. Wir organisieren keine Besuche in Einrichtungen ohne deren Zustimmung. Wir fragen nach dem Bedarf, bevor wir etwas kaufen — so kommt die Hilfe dort an, wo sie am dringendsten gebraucht wird.

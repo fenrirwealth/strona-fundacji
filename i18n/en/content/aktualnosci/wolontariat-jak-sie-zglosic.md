@@ -1,57 +1,59 @@
 ---
-title: "Wolontariat w Warszawie: pomoc dzieciom i domom dziecka. Jak się zgłosić?"
+title: "Volunteering in Warsaw: helping children and children's homes. How to sign up?"
 date: "2026-11-26T20:15:00+01:00"
-category: "Wolontariat"
-filters: ["Współprace"]
-excerpt: "Szukasz wolontariatu w Warszawie lub w domu dziecka? Sprawdź, jak napisać do Fundacji, określić swoją dostępność i ustalić formę pomocy dzieciom i rodzinom."
+category: "Volunteering"
+filters: ["Partnerships"]
+excerpt: "Looking for volunteering in Warsaw or at a children's home? See how to write to the Foundation, state your availability and agree how you will help children and families."
 image: "/assets/aktualnosci/przekazanie-darow.webp"
-imageAlt: "Przekazanie darów w ramach działań Fundacji"
+imageAlt: "Handing over donations as part of the Foundation's activities"
 draft: false
 ---
 
-Masz wolną sobotę i samochód. Albo dwie godziny w tygodniu i doświadczenie w organizowaniu zbiórek. W obu przypadkach możesz napisać do Fundacji Lepszy Dom Lepsze Jutro. Najważniejsze pytanie na początek brzmi „Przy którym z obecnych działań przyda się to, co umiem?”.
+You have a free Saturday and a car. Or two hours a week and experience organising collections. Either way, you can write to the Lepszy Dom Lepsze Jutro Foundation. The most important question to start with is: “Which of the current activities could use what I can do?”
 
-## Wolontariat w Warszawie — od czego zacząć?
+> We work in Polish, but you can write to us in English.
 
-Wszystkie formy pomocy opisujemy na stronie [Wolontariat w Warszawie](/wolontariat).
+## Volunteering in Warsaw — where to start?
 
-Zacznij od wyboru formy zaangażowania, którą możesz utrzymać w swoim kalendarzu. Jednorazowa pomoc przy akcji i regularne zadanie wymagają innych ustaleń. Napisz, czy interesuje Cię przygotowanie darów, wsparcie organizacyjne, transport czy wykorzystanie konkretnej umiejętności. Fundacja odpowie, czy propozycja pasuje do aktualnych potrzeb.
+We describe all forms of help on the [Volunteering in Warsaw](/wolontariat) page.
 
-Jeśli szukasz działań w Warszawie, dopisz dzielnicę albo obszar, w którym możesz się przemieszczać. Informacja o dojeździe ułatwia zaplanowanie pomocy. Miejsce siedziby organizacji nie musi być miejscem realizacji każdego zadania — adres i termin ustal z koordynatorem.
+Start by choosing a form of involvement you can fit into your calendar. One-off help at a campaign and a regular task need different arrangements. Write whether you're interested in preparing donations, organisational support, transport or using a specific skill. The Foundation will reply whether your offer fits current needs.
 
-## Co napisać w zgłoszeniu?
+If you're looking for activities in Warsaw, add the district or area you can travel around. Information about getting around makes planning easier. The organisation's registered office doesn't have to be where every task takes place — agree the address and date with the coordinator.
 
-Podaj miejscowość, realną dyspozycyjność i jedną rzecz, którą możesz wziąć na siebie. „W listopadzie i grudniu mogę pomóc w dwie soboty w Warszawie” daje koordynatorowi więcej informacji niż „pomogę we wszystkim”. Jeśli proponujesz transport, podaj orientacyjny obszar przejazdu. Jeśli chcesz zorganizować zbiórkę w pracy, napisz, ile osób rozważa udział i kiedy możecie zacząć.
+## What to write in your application?
 
-Możesz skorzystać z takiej wiadomości:
+Give your town, your real availability and one thing you can take on. “In November and December I can help on two Saturdays in Warsaw” tells the coordinator more than “I'll help with everything”. If you're offering transport, give the approximate area you can cover. If you want to organise a collection at work, write how many people are considering taking part and when you could start.
 
-> Dzień dobry! Mieszkam w Warszawie. W przyszłym miesiącu mam dwa wolne sobotnie przedpołudnia. Lubię porządkować rzeczy i mogę pomóc przy przygotowaniu darów, jeśli jest taka potrzeba. Czy przy którejś z obecnych akcji przyda się taka pomoc? Najłatwiej odpisać mi na ten adres.
+You can use a message like this:
 
-## Czy wolontariat oznacza wizytę w domu dziecka?
+> Hello! I live in Warsaw. Next month I have two free Saturday mornings. I like sorting things and can help prepare donations if needed. Could any of the current campaigns use this kind of help? It's easiest to reply to me at this address.
 
-Zgłoszenie do Fundacji rozpoczyna rozmowę o aktualnych działaniach. Jeżeli interesuje Cię konkretnie praca z dziećmi, napisz o tym wprost i zapytaj o możliwość takiego zaangażowania, zasady oraz przygotowanie. Poczekaj na ustalenie zakresu, miejsca i terminu, zanim zaplanujesz wizytę.
+## Does volunteering mean visiting a children's home?
 
-Pomoc przy samej organizacji akcji również ma konkretny efekt. Dobrze opisana paczka jest łatwiejsza do przekazania właściwemu odbiorcy. Zbiórka zespołowa rozpoczęta od pytania o potrzeby pozwala uniknąć zakupu kilku takich samych rzeczy. Jeśli właśnie w tym czujesz się dobrze, zaznacz to już w pierwszej wiadomości.
+An application to the Foundation starts a conversation about current activities. If you're specifically interested in working with children, say so directly and ask about the possibility of such involvement, the rules and the preparation needed. Wait until the scope, place and date have been agreed before planning a visit.
 
-## Wolontariat pracowniczy i pomoc zespołowa
+Helping with the organisation of a campaign also has a concrete effect. A well-labelled package is easier to hand over to the right recipient. A team collection that starts with asking about needs avoids buying several of the same thing. If this is where you feel comfortable, say so in your first message.
 
-Zgłoszenie może wysłać również osoba koordynująca działania w firmie. Warto podać orientacyjną liczbę uczestników, dostępny czas i rodzaj wsparcia. Pracownicy mogą rozważyć zbiórkę potrzebnych rzeczy, pomoc logistyczną albo pracę zgodną ze swoimi kompetencjami. Zakres i sposób przekazania pomocy ustalamy przed rozpoczęciem akcji. [Zobacz możliwości współpracy dla firm](/dla-firm).
+## Employee volunteering and team help
 
-## O co zapytać przed pierwszym zadaniem?
+A person coordinating activities at a company can also apply. It's worth giving an approximate number of participants, the time available and the type of support. Employees can consider collecting needed items, logistical help or work that matches their skills. We agree the scope and how the help will be handed over before the campaign begins. [See cooperation options for companies](/dla-firm).
 
-- Jakie działanie jest obecnie potrzebne i kto je koordynuje?
-- Ile czasu wymaga zadanie i gdzie będzie realizowane?
-- Jakie przygotowanie oraz zasady obowiązują przy tej formie pomocy?
-- Co zrobić, jeśli zmieni się moja dostępność?
+## What to ask before your first task?
 
-W przypadku bezpośredniego kontaktu z dziećmi najpierw ustala się możliwość udziału, wymagania i zasady organizatora. Nie umawiaj wizyty w placówce samodzielnie na podstawie opisu akcji w internecie. Jeśli pytasz o udział osoby niepełnoletniej, podaj jej wiek i zapytaj o warunki; sam artykuł nie jest potwierdzeniem przyjęcia do wolontariatu.
+- What activity is currently needed and who coordinates it?
+- How much time does the task take and where will it take place?
+- What preparation and rules apply to this form of help?
+- What should I do if my availability changes?
 
-## Gdzie się zgłosić?
+For direct contact with children, the possibility of taking part, requirements and the organiser's rules are agreed first. Don't arrange a visit to a care facility yourself based on a description of a campaign online. If you're asking about a minor taking part, give their age and ask about the conditions; this article alone is not confirmation of acceptance as a volunteer.
 
-W formularzu kontaktowym Fundacji wybierz temat „Wolontariat”. Opisz to, co możesz zaoferować, i zapytaj o następny krok. Jeśli możesz pomóc tylko raz, podaj konkretny dzień. [Napisz do Fundacji w sprawie wolontariatu](/kontakt).
+## Where to sign up?
 
-## Zobacz też
+In the Foundation's contact form, choose the topic “Volunteering”. Describe what you can offer and ask about the next step. If you can only help once, give a specific day. [Write to the Foundation about volunteering](/kontakt?temat=wolontariat#formularz).
 
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
+## See also
+
+- [Volunteering in Warsaw — what you can help with](/wolontariat)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
+- [Make a donation — bank details](/darowizna)

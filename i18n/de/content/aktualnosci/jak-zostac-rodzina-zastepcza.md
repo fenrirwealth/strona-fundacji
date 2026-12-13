@@ -1,135 +1,143 @@
 ---
-title: "Jak zostać rodziną zastępczą? Warunki, etapy i świadczenia"
+title: "Wie wird man Pflegefamilie in Polen? Voraussetzungen, Etappen und Leistungen"
 date: "2026-12-01T13:00:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Kto może stworzyć rodzinę zastępczą, jakie warunki trzeba spełnić, jak wygląda kwalifikacja i szkolenie oraz jakie świadczenia przysługują od 1 czerwca 2026 r."
+category: "Ratgeber"
+filters: ["Kooperationen"]
+excerpt: "Wer eine Pflegefamilie bilden kann, welche Voraussetzungen gelten, wie Qualifizierung und Schulung ablaufen und welche Leistungen ab 1. Juni 2026 zustehen."
 image: "/assets/aktualnosci/zima-w-domu-dziecka-3.webp"
-imageAlt: "Łóżko z pościelą przygotowane dla dziecka"
+imageAlt: "Ein für ein Kind vorbereitetes Bett mit Bettwäsche"
 draft: false
 ---
 
-Aby zostać rodziną zastępczą, zgłoś się do organizatora rodzinnej pieczy zastępczej w swoim powiecie — najczęściej jest to powiatowe centrum pomocy rodzinie (PCPR). Organizator sprawdzi, czy spełniasz warunki ustawowe, i wyda wstępną kwalifikację. Następnie przejdziesz bezpłatne szkolenie, a po nim otrzymasz zaświadczenie kwalifikacyjne. Dziecko zostaje umieszczone w rodzinie zastępczej na podstawie postanowienia sądu.
+> Dieser Ratgeber beschreibt das polnische Pflegekindersystem.
 
-> Artykuł omawia przepisy ustawy z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej (tekst jednolity: Dz.U. z 2026 r. poz. 980) według stanu na 1 grudnia 2026 r. Ma charakter informacyjny. Szczegóły procedury, wymagane dokumenty i terminy szkoleń ustala organizator pieczy w Twoim powiecie.
+Um Pflegefamilie zu werden, wenden Sie sich an den Träger der familiären Pflege in Ihrem Kreis — meist ist das das Kreiszentrum für Familienhilfe (PCPR). Der Träger prüft, ob Sie die gesetzlichen Voraussetzungen erfüllen, und erteilt eine vorläufige Qualifizierung. Danach absolvieren Sie eine kostenlose Schulung und erhalten anschließend eine Qualifizierungsbescheinigung. Ein Kind wird auf Grundlage eines Gerichtsbeschlusses in der Pflegefamilie untergebracht.
 
-## Rodzina zastępcza a adopcja
+**Erster Schritt:** Wenden Sie sich an den Träger der familiären Pflege in Ihrem Kreis und bitten Sie um eine vorläufige Qualifizierung — Sie können mit einem Anruf oder Besuch beginnen. **In Warschau** ist dafür das [Warschauer Zentrum für Familienhilfe](https://www.wcpr.pl) (WCPR) zuständig. Prüfen Sie vor dem Besuch auf der Website des WCPR die aktuelle Adresse und die Sprechzeiten für Bewerber.
 
-Rodzina zastępcza zapewnia dziecku dom na czas, gdy nie może ono wychowywać się z rodzicami. Dziecko zachowuje więź z rodziną biologiczną. Może do niej wrócić, zostać przysposobione albo usamodzielnić się po osiągnięciu pełnoletności. Adopcja tworzy natomiast trwałą, prawną relację rodzic–dziecko. Rodzina zastępcza otrzymuje świadczenia na utrzymanie dziecka, a rodzice adopcyjni — nie.
+Sie können gerade keine Pflegefamilie bilden? [Lesen Sie, wie man eine Pflegefamilie unterstützt](/poradniki/pomoc-rodzinie-zastepczej) — mit dem Kauf eines konkreten Gegenstands — oder [fragen Sie die Stiftung nach dem Bedarf der Familien](/kontakt?temat=biezace-potrzeby#formularz).
 
-## Rodzaje rodzinnej pieczy zastępczej
+> Der Artikel behandelt das Gesetz vom 9. Juni 2011 über Familienunterstützung und das Pflegekindersystem (konsolidierter Text: Gesetzblatt 2026, Pos. 980) mit Stand 1. Dezember 2026. Er dient nur der Information. Einzelheiten des Verfahrens, erforderliche Dokumente und Schulungstermine legt der Träger in Ihrem Kreis fest.
 
-| Forma | Kto ją tworzy | Najważniejsze cechy |
+## Pflegefamilie und Adoption
+
+Eine Pflegefamilie gibt einem Kind ein Zuhause, solange es nicht bei seinen Eltern aufwachsen kann. Das Kind behält die Bindung zur Herkunftsfamilie. Es kann zu ihr zurückkehren, adoptiert werden oder mit Volljährigkeit selbstständig werden. Eine Adoption schafft dagegen eine dauerhafte rechtliche Eltern-Kind-Beziehung. Eine Pflegefamilie erhält Leistungen für den Unterhalt des Kindes, Adoptiveltern nicht.
+
+## Formen der familiären Pflege
+
+| Form | Wer sie bildet | Wichtigste Merkmale |
 |---|---|---|
-| Rodzina zastępcza spokrewniona | Wstępni dziecka (np. dziadkowie) lub rodzeństwo | Szkolenie może odbywać się według indywidualnego programu |
-| Rodzina zastępcza niezawodowa | Osoby niespokrewnione lub dalsza rodzina (np. ciocia, wujek) | Wymagany stały dochód |
-| Rodzina zastępcza zawodowa | Osoby po szkoleniu, które zawierają umowę ze starostą | Wynagrodzenie; także formy specjalistyczne i pogotowie rodzinne |
-| Rodzinny dom dziecka | Osoba lub małżonkowie prowadzący dom na podstawie umowy | Do 8 dzieci jednocześnie |
+| Verwandte Pflegefamilie | Vorfahren des Kindes (z. B. Großeltern) oder Geschwister | Schulung kann nach individuellem Programm erfolgen |
+| Nichtprofessionelle Pflegefamilie | Nicht verwandte Personen oder entferntere Verwandte (z. B. Tante, Onkel) | Festes Einkommen erforderlich |
+| Professionelle Pflegefamilie | Geschulte Personen mit Vertrag mit dem Landrat | Vergütung; auch spezialisierte Formen und Bereitschaftspflege |
+| Familiäres Kinderheim | Eine Person oder ein Ehepaar, die das Heim auf Vertragsbasis führen | Bis zu 8 Kinder gleichzeitig |
 
-W rodzinie zastępczej może przebywać jednocześnie nie więcej niż troje dzieci. Ustawa przewiduje wyjątki, m.in. dla licznego rodzeństwa.
+In einer Pflegefamilie dürfen höchstens drei Kinder gleichzeitig leben. Das Gesetz sieht Ausnahmen vor, unter anderem für große Geschwistergruppen.
 
-## Kto może zostać rodziną zastępczą
+## Wer kann Pflegefamilie werden
 
-Rodzinę zastępczą mogą tworzyć małżonkowie albo osoba, która nie pozostaje w związku małżeńskim. Nie musisz mieć własnych dzieci, a do kwalifikacji przystępują również osoby samotne. Kandydaci muszą:
+Eine Pflegefamilie können Ehepaare oder unverheiratete Personen bilden. Eigene Kinder sind nicht nötig, auch Alleinstehende bewerben sich. Bewerber müssen:
 
-- dawać rękojmię należytego wykonywania zadań rodziny zastępczej;
-- nie być i nigdy nie być pozbawieni władzy rodzicielskiej, a ich władza rodzicielska nie może być ograniczona ani zawieszona;
-- wypełniać obowiązek alimentacyjny, jeśli taki obowiązek wynika z tytułu egzekucyjnego;
-- mieć pełną zdolność do czynności prawnych;
-- przedstawić zaświadczenie lekarza podstawowej opieki zdrowotnej o braku przeciwwskazań zdrowotnych oraz opinię psychologa o predyspozycjach i motywacji;
-- przebywać na terytorium Polski;
-- zapewnić warunki bytowe i mieszkaniowe, które pozwolą zaspokoić indywidualne potrzeby dziecka: rozwój emocjonalny, fizyczny i społeczny, edukację, rozwój zainteresowań oraz wypoczynek;
-- nie figurować w Rejestrze Sprawców Przestępstw na Tle Seksualnym.
+- Gewähr für die ordnungsgemäße Erfüllung der Aufgaben einer Pflegefamilie bieten;
+- die elterliche Sorge nicht entzogen bekommen haben, und ihre elterliche Sorge darf weder eingeschränkt noch ausgesetzt sein;
+- eine Unterhaltspflicht erfüllen, wenn sie sich aus einem Vollstreckungstitel ergibt;
+- voll geschäftsfähig sein;
+- eine Bescheinigung eines Hausarztes über fehlende gesundheitliche Gegenanzeigen sowie ein psychologisches Gutachten über Eignung und Motivation vorlegen;
+- sich in Polen aufhalten;
+- Lebens- und Wohnverhältnisse bieten, die die individuellen Bedürfnisse des Kindes erfüllen: emotionale, körperliche und soziale Entwicklung, Bildung, Interessen und Erholung;
+- nicht im Register der Sexualstraftäter eingetragen sein.
 
-Kandydaci na rodzinę zastępczą **niezawodową lub zawodową** albo do prowadzenia rodzinnego domu dziecka nie mogą być skazani prawomocnym wyrokiem za umyślne przestępstwo lub umyślne przestępstwo skarbowe. Rodzina **niezawodowa** musi też mieć stały dochód.
+Bewerber für eine **nichtprofessionelle oder professionelle** Pflegefamilie oder für die Führung eines familiären Kinderheims dürfen nicht rechtskräftig wegen einer vorsätzlichen Straftat oder vorsätzlichen Steuerstraftat verurteilt sein. Eine **nichtprofessionelle** Familie muss zudem ein festes Einkommen haben.
 
-Przepisy nie wymagają mieszkania na własność. Liczy się to, czy warunki mieszkaniowe pozwalają zapewnić dziecku bezpieczeństwo i odpowiednią przestrzeń. Ocenia je organizator, zwykle podczas wizyty w domu kandydatów.
+Wohneigentum ist nicht vorgeschrieben. Entscheidend ist, ob die Wohnverhältnisse dem Kind Sicherheit und ausreichend Platz bieten. Der Träger beurteilt sie, meist bei einem Hausbesuch.
 
-## Jak zostać rodziną zastępczą — krok po kroku
+## Wie wird man Pflegefamilie — Schritt für Schritt
 
-### 1. Zgłoś się do organizatora rodzinnej pieczy zastępczej
+### 1. Wenden Sie sich an den Träger der familiären Pflege
 
-Organizatorem jest jednostka wskazana przez starostę albo prezydenta miasta na prawach powiatu — najczęściej PCPR. W dużych miastach zadanie to może wykonywać inna jednostka miejska. Najprościej zapytać w urzędzie miasta lub starostwie. Pierwsze spotkanie jest informacyjne i do niczego nie zobowiązuje.
+Träger ist die vom Landrat oder vom Präsidenten einer kreisfreien Stadt benannte Stelle — meist das PCPR. In großen Städten kann eine andere städtische Einheit diese Aufgabe übernehmen. Am einfachsten fragt man im Rathaus oder im Landratsamt. Das erste Treffen dient der Information und verpflichtet zu nichts.
 
-### 2. Złóż wniosek i dokumenty
+### 2. Reichen Sie Antrag und Unterlagen ein
 
-Do wniosku o wstępną kwalifikację zwykle dołącza się:
+Dem Antrag auf vorläufige Qualifizierung werden meist beigefügt:
 
-- zaświadczenie od lekarza podstawowej opieki zdrowotnej;
-- opinię psychologa;
-- oświadczenie lub zaświadczenie o niekaralności;
-- dokumenty potwierdzające dochód (w przypadku rodziny niezawodowej);
-- w przypadku małżonków — odpis aktu małżeństwa.
+- eine Bescheinigung des Hausarztes;
+- ein psychologisches Gutachten;
+- eine Erklärung oder ein Führungszeugnis;
+- Einkommensnachweise (bei einer nichtprofessionellen Familie);
+- bei Ehepaaren — eine Abschrift der Heiratsurkunde.
 
-Pełną listę, wzory dokumentów i ewentualne dodatkowe wymagania podaje organizator.
+Die vollständige Liste, Vorlagen und eventuelle zusätzliche Anforderungen nennt der Träger.
 
-### 3. Wstępna kwalifikacja
+### 3. Vorläufige Qualifizierung
 
-Organizator ocenia, czy kandydaci spełniają warunki ustawowe. Rozmawia z nimi, poznaje ich motywację, odwiedza ich dom i poznaje pozostałych domowników. Wstępna kwalifikacja jest ważna przez 2 lata.
+Der Träger prüft, ob die Bewerber die gesetzlichen Voraussetzungen erfüllen. Er führt Gespräche, lernt ihre Motivation kennen, besucht ihr Zuhause und lernt die übrigen Haushaltsmitglieder kennen. Die vorläufige Qualifizierung gilt 2 Jahre.
 
-### 4. Szkolenie
+### 4. Schulung
 
-Kandydaci z pozytywną kwalifikacją są kierowani na szkolenie prowadzone według programu zatwierdzonego przez ministra właściwego do spraw rodziny. Szkolenie jest bezpłatne, prowadzone metodami warsztatowymi i obejmuje praktyki — w rodzinie zastępczej zawodowej, rodzinnym domu dziecka lub placówce opiekuńczo-wychowawczej. Uczestnicy dowiadują się m.in., jak pracować z dzieckiem po traumie i jak współpracować z jego rodziną biologiczną.
+Bewerber mit positiver Qualifizierung werden zu einer Schulung nach einem vom zuständigen Familienminister genehmigten Programm geschickt. Die Schulung ist kostenlos, arbeitet mit Workshop-Methoden und umfasst Praktika — in einer professionellen Pflegefamilie, einem familiären Kinderheim oder einer Betreuungseinrichtung. Die Teilnehmenden lernen unter anderem, wie man mit einem traumatisierten Kind arbeitet und mit seiner Herkunftsfamilie zusammenarbeitet.
 
-### 5. Świadectwo i zaświadczenie kwalifikacyjne
+### 5. Abschlusszeugnis und Qualifizierungsbescheinigung
 
-Po szkoleniu kandydaci otrzymują świadectwo jego ukończenia. Organizator wydaje też zaświadczenie kwalifikacyjne, które potwierdza możliwość pełnienia funkcji rodziny zastępczej.
+Nach der Schulung erhalten die Bewerber ein Abschlusszeugnis. Der Träger stellt zudem eine Qualifizierungsbescheinigung aus, die die Eignung als Pflegefamilie bestätigt.
 
-### 6. Przyjęcie dziecka
+### 6. Aufnahme eines Kindes
 
-Dziecko zostaje umieszczone w rodzinie zastępczej na podstawie postanowienia sądu. Rodzina otrzymuje wsparcie koordynatora rodzinnej pieczy zastępczej. Może też korzystać z pomocy specjalistów i szkoleń podnoszących kwalifikacje.
+Das Kind wird auf Grundlage eines Gerichtsbeschlusses in der Pflegefamilie untergebracht. Die Familie wird von einem Koordinator der familiären Pflege unterstützt. Sie kann auch fachliche Hilfe und Weiterbildungen nutzen.
 
-## Ile dostaje rodzina zastępcza na dziecko
+## Wie viel bekommt eine Pflegefamilie pro Kind
 
-Od 1 czerwca 2026 r. świadczenie na pokrycie kosztów utrzymania dziecka wynosi co najmniej:
+Ab 1. Juni 2026 beträgt die Leistung zur Deckung der Unterhaltskosten eines Kindes mindestens:
 
-| Rodzaj rodziny | Kwota miesięcznie |
+| Art der Familie | Monatlicher Betrag |
 |---|---|
-| Rodzina zastępcza spokrewniona | 1 075 zł |
-| Rodzina zastępcza niezawodowa, zawodowa i rodzinny dom dziecka | 1 628 zł |
-| Dodatek na dziecko z orzeczeniem o niepełnosprawności albo o znacznym lub umiarkowanym stopniu niepełnosprawności | 328 zł |
+| Verwandte Pflegefamilie | 1.075 PLN |
+| Nichtprofessionelle und professionelle Pflegefamilie sowie familiäres Kinderheim | 1.628 PLN |
+| Zuschlag für ein Kind mit Behinderungsbescheid oder Bescheid über einen erheblichen oder mittleren Behinderungsgrad | 328 PLN |
 
-Kwoty te są co roku waloryzowane od 1 czerwca. Ogłasza je minister właściwy do spraw rodziny w obwieszczeniu — obecne stawki pochodzą z M.P. z 2026 r. poz. 341. To kwoty minimalne. Rada powiatu może uchwalić wyższe świadczenia.
+Diese Beträge werden jedes Jahr zum 1. Juni angepasst. Der zuständige Familienminister gibt sie in einer Bekanntmachung bekannt — die aktuellen Sätze stammen aus Monitor Polski 2026, Pos. 341. Es sind Mindestbeträge. Der Kreisrat kann höhere Leistungen beschließen.
 
-Starosta może też przyznać świadczenia dodatkowe, m.in.:
+Der Landrat kann außerdem Zusatzleistungen gewähren, unter anderem:
 
-- jednorazowe świadczenie na potrzeby dziecka przyjmowanego do rodziny;
-- dofinansowanie do wypoczynku dziecka poza miejscem zamieszkania;
-- świadczenia związane z wydarzeniami losowymi.
+- eine einmalige Leistung für die Bedürfnisse eines aufgenommenen Kindes;
+- einen Zuschuss zur Erholung des Kindes außerhalb des Wohnorts;
+- Leistungen bei unvorhergesehenen Ereignissen.
 
-Rodzina zawodowa i prowadzący rodzinny dom dziecka otrzymują dodatkowo wynagrodzenie na podstawie umowy ze starostą. Mogą też uzyskać środki na utrzymanie lokalu mieszkalnego. Szczegółowe zasady i wysokość świadczeń w Twoim powiecie podaje organizator pieczy. Pełne zestawienie znajdziesz w tekstach [Ile dostaje rodzina zastępcza](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) i [Rodzina zastępcza zawodowa](/aktualnosci/rodzina-zastepcza-zawodowa).
+Professionelle Familien und Betreiber familiärer Kinderheime erhalten zusätzlich eine Vergütung auf Grundlage eines Vertrags mit dem Landrat. Sie können auch Mittel für den Unterhalt der Wohnung erhalten. Detaillierte Regeln und Beträge in Ihrem Kreis nennt der Träger der Pflege. Die vollständige Übersicht finden Sie in den Texten [Wie viel bekommt eine Pflegefamilie](/aktualnosci/swiadczenia-i-przywileje-rodziny-zastepczej) und [Professionelle Pflegefamilie](/aktualnosci/rodzina-zastepcza-zawodowa).
 
-## Najczęstsze pytania
+## Häufige Fragen
 
-**Czy osoba samotna może zostać rodziną zastępczą?**
-Tak. Ustawa dopuszcza osobę, która nie pozostaje w związku małżeńskim, jeśli spełnia pozostałe warunki.
+**Kann eine alleinstehende Person Pflegefamilie werden?**
+Ja. Das Gesetz lässt eine unverheiratete Person zu, wenn sie die übrigen Voraussetzungen erfüllt.
 
-**Czy trzeba mieć własne dzieci?**
-Nie. Rodziną zastępczą mogą zostać zarówno osoby wychowujące własne dzieci, jak i bezdzietne.
+**Braucht man eigene Kinder?**
+Nein. Pflegefamilie können sowohl Menschen mit eigenen Kindern als auch Kinderlose werden.
 
-**Czy dziecko będzie widywać rodziców biologicznych?**
-Często tak. Utrzymywanie więzi z rodziną biologiczną jest jednym z zadań pieczy zastępczej, chyba że sąd postanowi inaczej.
+**Wird das Kind seine leiblichen Eltern sehen?**
+Oft ja. Die Bindung zur Herkunftsfamilie zu erhalten, ist eine Aufgabe der Pflege, sofern das Gericht nichts anderes entscheidet.
 
-**Czy rodzina spokrewniona też przechodzi szkolenie?**
-Tak, ale może je odbyć według programu dostosowanego do jej sytuacji.
+**Durchläuft auch eine verwandte Familie eine Schulung?**
+Ja, sie kann aber nach einem an ihre Situation angepassten Programm erfolgen.
 
-**Czy można zrezygnować na etapie kwalifikacji lub szkolenia?**
-Tak. Udział w procedurze nie zobowiązuje do przyjęcia dziecka.
+**Kann man während der Qualifizierung oder Schulung zurücktreten?**
+Ja. Die Teilnahme am Verfahren verpflichtet nicht zur Aufnahme eines Kindes.
 
-## Jak możesz pomóc, jeśli nie zostaniesz rodziną zastępczą
+## Wie Sie helfen können, wenn Sie keine Pflegefamilie werden
 
-Nie każdy może stworzyć dziecku dom. Każdy może za to wesprzeć rodziny, które to robią. Fundacja Lepszy Dom Lepsze Jutro pomaga dzieciom z domów dziecka i rodzin zastępczych. Sprawdź, [czego najczęściej potrzebują placówki i rodziny](/aktualnosci/czego-potrzebuja-domy-dziecka). Możesz też włączyć się w program [Pierwsza Gwiazdka](/pierwsza-gwiazdka) albo [przekazać darowiznę](/aktualnosci/odliczenie-darowizny-od-podatku).
+Nicht jeder kann einem Kind ein Zuhause geben. Aber jeder kann die Familien unterstützen, die es tun. Die Stiftung Lepszy Dom Lepsze Jutro hilft Kindern aus Kinderheimen und Pflegefamilien. Sehen Sie sich an, [was Einrichtungen und Familien am häufigsten brauchen](/aktualnosci/czego-potrzebuja-domy-dziecka). Sie können [einen Gegenstand kaufen, den eine bestimmte Pflegefamilie braucht](/poradniki/pomoc-rodzinie-zastepczej), [ein Geschenk für ein Kind vorbereiten](/pierwsza-gwiazdka#jak-przygotowac-prezent), Ihr Unternehmen in das Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka) einbinden oder [spenden](/darowizna).
 
-## Źródła
+## Quellen (auf Polnisch)
 
-- Ustawa z 9 czerwca 2011 r. o wspieraniu rodziny i systemie pieczy zastępczej, tekst jednolity: Dz.U. z 2026 r. poz. 980 — [Internetowy System Aktów Prawnych](https://isap.sejm.gov.pl/)
-- [Obwieszczenie w sprawie wysokości kwot świadczeń od 1 czerwca 2026 r. (M.P. z 2026 r. poz. 341)](https://www.infor.pl/akt-prawny/MPO.2026.089.0000341,obwieszczenie-ministra-rodziny-pracy-i-polityki-spolecznej-w-sprawie-wysokosci-kwot-swiadczen-przyslugujacych-rodzinie-zastepczej-i-prowadzacemu-rodzinny-dom-dziecka-wysokosci-pomocy-dla-osoby-usamodz.html)
-- [Świadczenia przysługujące rodzinom zastępczym](https://samorzad.gov.pl/web/pcpr-swiebodzin/swiadczenia-przyslugujace-rodzinom-zastepczym) — PCPR w Świebodzinie
-- [Kandydaci na rodziny zastępcze](https://samorzad.gov.pl/web/pcpr-polkowice/kandydaci-na-rodziny-zastepcze) — PCPR w Polkowicach
+- Gesetz vom 9. Juni 2011 über Familienunterstützung und das Pflegekindersystem, konsolidierter Text: Gesetzblatt 2026, Pos. 980 — [Internet-System der Rechtsakte](https://isap.sejm.gov.pl/)
+- [Bekanntmachung über die Leistungsbeträge ab 1. Juni 2026 (Monitor Polski 2026, Pos. 341)](https://www.infor.pl/akt-prawny/MPO.2026.089.0000341,obwieszczenie-ministra-rodziny-pracy-i-polityki-spolecznej-w-sprawie-wysokosci-kwot-swiadczen-przyslugujacych-rodzinie-zastepczej-i-prowadzacemu-rodzinny-dom-dziecka-wysokosci-pomocy-dla-osoby-usamodz.html)
+- [Leistungen für Pflegefamilien](https://samorzad.gov.pl/web/pcpr-swiebodzin/swiadczenia-przyslugujace-rodzinom-zastepczym) — PCPR Świebodzin
+- [Bewerber um Pflegefamilien](https://samorzad.gov.pl/web/pcpr-polkowice/kandydaci-na-rodziny-zastepcze) — PCPR Polkowice
 
-*Stan prawny na 1 grudnia 2026 r. Kwoty świadczeń zmieniają się co roku od 1 czerwca.*
+*Rechtsstand: 1. Dezember 2026. Die Leistungsbeträge ändern sich jedes Jahr zum 1. Juni.*
 
-## Zobacz też
+## Siehe auch
 
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
-- [Wolontariat w Warszawie — w czym możesz pomóc](/wolontariat)
+- [Professionelle Pflegefamilie — Vergütung, Voraussetzungen, Vertrag](/aktualnosci/rodzina-zastepcza-zawodowa)
+- [Wie man eine Pflegefamilie unterstützt](/poradniki/pomoc-rodzinie-zastepczej)
+- [Hilfe für Kinderheime in Warschau](/domy-dziecka-warszawa)
+- [Freiwilligenarbeit in Warschau — wobei Sie helfen können](/wolontariat)

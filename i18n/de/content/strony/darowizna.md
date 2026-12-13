@@ -1,52 +1,56 @@
 ---
-title: "Przekaż darowiznę na pomoc dzieciom"
-seoTitle: "Darowizna dla dzieci z domów dziecka | Lepszy Dom Lepsze Jutro"
-description: "Wesprzyj dzieci z domów dziecka i rodzin zastępczych. Dane do przelewu dla Fundacji Lepszy Dom Lepsze Jutro, zbiórki na Siepomaga i odliczenie darowizny od podatku."
-lead: "Wpłata daje Fundacji możliwość kupienia dokładnie tego, czego dzieciom brakuje w danej chwili — butów na nowy sezon, wyprawki szkolnej, środków czystości czy prezentu pod choinkę."
-eyebrow: "Darowizna"
+title: "Spenden Sie für Kinder"
+seoTitle: "Spende für Kinder aus Kinderheimen | Lepszy Dom Lepsze Jutro"
+description: "Unterstützen Sie Kinder aus Kinderheimen und Pflegefamilien. Bankdaten der Stiftung Lepszy Dom Lepsze Jutro mit IBAN und SWIFT sowie Spendenaktionen auf Siepomaga."
+lead: "Eine Spende ermöglicht es der Stiftung, genau das zu kaufen, was Kindern gerade fehlt — Schuhe für die neue Saison, Schulausstattung, Reinigungsmittel oder ein Geschenk unter dem Weihnachtsbaum."
+eyebrow: "Spende"
 image: "/assets/aktualnosci/przekazanie-darow.webp"
-imageAlt: "Przekazanie darów w ramach działań Fundacji"
+imageAlt: "Übergabe von Spenden im Rahmen der Arbeit der Stiftung"
 bankAccount: true
-cta: "Zobacz profil na Siepomaga"
+cta: "Profil auf Siepomaga ansehen"
 ctaHref: "https://www.siepomaga.pl/lepszy-dom-lepsze-jutro"
 faq:
-  - q: "Czy darowiznę mogę odliczyć od podatku?"
-    a: "Darowiznę na cele pożytku publicznego możesz odliczyć od dochodu w zeznaniu rocznym, w granicach ustawowych limitów. Potrzebny jest dowód wpłaty na rachunek Fundacji. Szczegóły opisujemy w poradniku o odliczeniu darowizny."
-  - q: "Jaki tytuł przelewu wpisać?"
-    a: "Wystarczy „Darowizna”. Jeśli chcesz wesprzeć konkretną akcję, dopisz jej nazwę, np. „Darowizna — Listy do Mikołaja”."
-  - q: "Czy mogę wpłacić dowolną kwotę?"
-    a: "Tak. Każda kwota ma znaczenie, także jednorazowa i niewielka."
-  - q: "Czy firma może przekazać darowiznę?"
-    a: "Tak. Firmy mogą przekazać darowiznę, zorganizować zbiórkę pracowniczą albo wolontariat zespołu. Zobacz stronę Dla firm lub napisz do nas."
-  - q: "Wolę przekazać rzeczy, nie pieniądze. Co zrobić?"
-    a: "Zadzwoń pod numer 570 747 779 przed przekazaniem darów. Ustalimy, co jest teraz potrzebne, żeby rzeczy trafiły tam, gdzie się przydadzą."
+  - q: "Kann ich aus dem Ausland spenden?"
+    a: "Ja. Nutzen Sie für eine Auslandsüberweisung die IBAN PL51 1090 2590 0000 0001 5074 2996 und den SWIFT/BIC-Code WBKPPLPP (Erste Bank Polska). Ihre Bank kann Gebühren berechnen und die Währung umrechnen."
+  - q: "Kann ich die Spende von der Steuer absetzen?"
+    a: "In Polen kann eine Spende für gemeinnützige Zwecke in der jährlichen Steuererklärung innerhalb gesetzlicher Grenzen vom Einkommen abgezogen werden. In anderen Ländern gelten andere Regeln — bitte klären Sie das mit Ihrer Steuerberatung."
+  - q: "Welchen Verwendungszweck soll ich angeben?"
+    a: "„Darowizna“ (Spende) genügt. Wenn Sie eine bestimmte Aktion unterstützen möchten, ergänzen Sie ihren Namen, z. B. „Darowizna — Listy do Mikołaja“."
+  - q: "Kann ich einen beliebigen Betrag spenden?"
+    a: "Ja. Jeder Betrag zählt, auch einmalige und kleine."
+  - q: "Kann ein Unternehmen spenden?"
+    a: "Ja. Unternehmen können spenden, eine Mitarbeitersammlung oder Corporate Volunteering organisieren. Sehen Sie sich die Seite für Unternehmen an oder schreiben Sie uns."
+  - q: "Ich gebe lieber Sachen als Geld. Was tun?"
+    a: "Rufen Sie vor der Übergabe unter +48 570 747 779 an. Wir klären, was gerade gebraucht wird, damit die Sachen dort ankommen, wo sie nützlich sind."
 ---
 
-## Dane do przelewu
+## Überweisungsdaten
 
-- **Odbiorca:** Fundacja Lepszy Dom Lepsze Jutro, ul. Złota 75A/7, 00-819 Warszawa
+- **Empfänger:** Fundacja Lepszy Dom Lepsze Jutro, ul. Złota 75A/7, 00-819 Warszawa, Polen
 - **Bank:** Erste Bank Polska
-- **Numer konta:** 51 1090 2590 0000 0001 5074 2996
-- **Tytuł:** Darowizna
+- **Kontonummer:** 51 1090 2590 0000 0001 5074 2996
+- **IBAN:** PL51 1090 2590 0000 0001 5074 2996
+- **SWIFT/BIC:** WBKPPLPP
+- **Verwendungszweck:** Darowizna (Spende)
 - **KRS:** 0000971976 · **NIP:** 5273002294
 
-## Zbiórki na Siepomaga
+## Spendenaktionen auf Siepomaga
 
-Fundacja prowadzi zbiórki na portalu [Siepomaga](https://www.siepomaga.pl/lepszy-dom-lepsze-jutro). Możesz tam wpłacić darowiznę kartą, BLIK-iem lub szybkim przelewem.
+Die Stiftung führt Spendenaktionen auf der polnischen Plattform [Siepomaga](https://www.siepomaga.pl/lepszy-dom-lepsze-jutro) durch. Dort können Sie per Karte, BLIK oder Sofortüberweisung spenden.
 
-## Na co przeznaczamy wpłaty
+## Wofür wir Spenden verwenden
 
-- dary dla domów dziecka i rodzin zastępczych dobrane do bieżących potrzeb,
-- wyprawki szkolne przed nowym rokiem szkolnym,
-- świąteczne paczki i prezenty z [listów do Świętego Mikołaja](/listy-do-swietego-mikolaja),
-- pomoc rodzinom w kryzysie.
+- Sachspenden für Kinderheime und Pflegefamilien passend zum aktuellen Bedarf,
+- Schulausstattung vor dem neuen Schuljahr,
+- Weihnachtspakete und Geschenke nach [Briefen an den Weihnachtsmann](/listy-do-swietego-mikolaja),
+- Hilfe für Familien in Krisen.
 
-O tym, jak działamy i rozliczamy pomoc, piszemy na stronie [Przejrzystość](/przejrzystosc).
+Wie wir arbeiten und die Hilfe abrechnen, beschreiben wir auf der Seite [Transparenz](/przejrzystosc).
 
-## Odliczenie darowizny od podatku
+## Spenden von der Steuer absetzen (Polen)
 
-Darowiznę możesz odliczyć w rocznym zeznaniu podatkowym. Sprawdź limity, potrzebne dokumenty i formularz PIT/O w poradniku [Odliczenie darowizny od podatku](/aktualnosci/odliczenie-darowizny-od-podatku).
+In Polen Steuerpflichtige können eine Spende in der jährlichen Steuererklärung absetzen. Grenzen, nötige Dokumente und das Formular PIT/O beschreibt der Ratgeber [Spenden von der Steuer absetzen](/aktualnosci/odliczenie-darowizny-od-podatku).
 
-## Inne formy pomocy
+## Weitere Möglichkeiten zu helfen
 
-Możesz też [zostać wolontariuszem](/wolontariat), przekazać rzeczy z [listy potrzeb domów dziecka](/aktualnosci/czego-potrzebuja-domy-dziecka) albo zaangażować firmę w program [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+Sie können auch [Freiwillige(r) werden](/wolontariat), Sachen von der [Bedarfsliste der Kinderheime](/aktualnosci/czego-potrzebuja-domy-dziecka) abgeben oder Ihr Unternehmen in das Programm [Pierwsza Gwiazdka](/pierwsza-gwiazdka) einbinden.

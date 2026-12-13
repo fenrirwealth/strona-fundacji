@@ -1,90 +1,92 @@
 ---
-title: "Odliczenie darowizny od podatku: limity, dokumenty, PIT/O"
+title: "Deducting a donation from tax in Poland: limits, documents, PIT/O"
 date: "2026-12-01T09:30:00+01:00"
-category: "Poradnik"
-filters: ["Współprace"]
-excerpt: "Ile darowizny odliczysz od podatku w PIT i CIT, jak ją udokumentować i w jakim formularzu wykazać. Limity 6% i 10%, przykład obliczenia i najczęstsze błędy."
+category: "Guide"
+filters: ["Partnerships"]
+excerpt: "How much of a donation you can deduct in Polish PIT and CIT, how to document it and which form to report it on. The 6% and 10% limits, a worked example and common mistakes."
 image: "/assets/aktualnosci/wracamy-z-nowa-energia.webp"
-imageAlt: "Grafika Fundacji Lepszy Dom Lepsze Jutro z numerem rachunku do darowizn"
+imageAlt: "A Lepszy Dom Lepsze Jutro Foundation graphic with the bank account number for donations"
 draft: false
 ---
 
-Darowiznę na cele pożytku publicznego odliczysz od dochodu do **6%** — przy skali podatkowej i ryczałcie (tu od przychodu) — albo do **10% dochodu** w CIT. Organizacja, którą wspierasz, nie musi mieć statusu organizacji pożytku publicznego (OPP). Darowiznę pieniężną dokumentuje dowód wpłaty na rachunek obdarowanego.
+> This guide describes Polish tax law and applies to people and companies taxed in Poland. If you pay tax in another country, check your local rules.
 
-## Kto może odliczyć darowiznę i ile
+You can deduct a donation for public benefit purposes from income up to **6%** — under the progressive tax scale and the lump-sum tax (here from revenue) — or up to **10% of income** in CIT. The organisation you support does not need public benefit organisation (OPP) status. A cash donation is documented by proof of transfer to the recipient's bank account.
 
-| Forma opodatkowania | Limit odliczenia | Gdzie wykazać |
+## Who can deduct a donation and how much
+
+| Form of taxation | Deduction limit | Where to report |
 | --- | --- | --- |
-| Skala podatkowa (PIT-36, PIT-37) | do 6% dochodu | załącznik PIT/O |
-| Ryczałt ewidencjonowany (PIT-28) | do 6% przychodu | załącznik PIT/O |
-| Podatek liniowy | odliczenie nie przysługuje | — |
-| CIT (spółki) | do 10% dochodu | zeznanie roczne CIT |
+| Progressive tax scale (PIT-36, PIT-37) | up to 6% of income | PIT/O attachment |
+| Registered lump-sum tax (PIT-28) | up to 6% of revenue | PIT/O attachment |
+| Flat tax | no deduction | — |
+| CIT (companies) | up to 10% of income | annual CIT return |
 
-Odliczasz kwotę faktycznie przekazanej darowizny, ale nie więcej niż limit. W PIT limit 6% jest wspólny dla kilku rodzajów darowizn — m.in. na cele pożytku publicznego, kultu religijnego, krwiodawstwo i kształcenie zawodowe. W CIT limit 10% łączy się z darowiznami na kształcenie zawodowe i cele kultu religijnego.
+You deduct the amount actually donated, but no more than the limit. In PIT the 6% limit is shared by several kinds of donations — including public benefit, religious purposes, blood donation and vocational training. In CIT the 10% limit is combined with donations for vocational training and religious purposes.
 
-Zasady opisują strony Ministerstwa Finansów: [darowizny na cele pożytku publicznego w PIT](https://www.podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-pozytku-publicznego-pit/) i [darowizny na cele pożytku publicznego w CIT](https://www.podatki.gov.pl/cit/ulgi-i-odliczenia/darowizny/darowizny-cit-na-ppp/).
+The rules are described on the Ministry of Finance websites (in Polish): [public benefit donations in PIT](https://www.podatki.gov.pl/ulgi-i-odliczenia/darowizny-na-cele-pozytku-publicznego-pit/) and [public benefit donations in CIT](https://www.podatki.gov.pl/cit/ulgi-i-odliczenia/darowizny/darowizny-cit-na-ppp/).
 
-## Czy fundacja musi mieć status OPP?
+## Does the foundation need OPP status?
 
-Nie. Darowiznę możesz odliczyć, jeśli przekazujesz ją na cele pożytku publicznego organizacji pozarządowej, która taką działalność prowadzi. Status OPP jest potrzebny do czegoś innego — do przekazania 1,5% podatku. Fundacja Lepszy Dom Lepsze Jutro nie ma statusu OPP, więc tego mechanizmu nie obsługuje. Darowiznę na jej cele statutowe możesz natomiast odliczyć na zasadach opisanych wyżej.
+No. You can deduct a donation if you give it for the public benefit purposes of a non-governmental organisation that carries out such activities. OPP status is needed for something else — receiving 1.5% of income tax. The Lepszy Dom Lepsze Jutro Foundation does not have OPP status, so it does not use that mechanism. You can, however, deduct a donation for its statutory purposes under the rules described above.
 
-## Jak udokumentować darowiznę
+## How to document a donation
 
-- **Darowizna pieniężna.** Dowodem jest potwierdzenie wpłaty na rachunek obdarowanego. Przelew z Twojego konta wystarczy — nie przekazuj gotówki, jeśli chcesz odliczyć darowiznę.
-- **Darowizna rzeczowa.** Potrzebny jest dokument z danymi darczyńcy i wartością darowizny oraz oświadczenie obdarowanego o jej przyjęciu. Fundacja przygotowuje taki protokół.
-- **Wartość rzeczy.** Przy towarach opodatkowanych VAT wartość obejmuje VAT. Podatnik VAT pomniejsza ją o podatek naliczony, który może odliczyć. Wartość nie może przekraczać wartości rynkowej.
+- **Cash donation.** Proof of transfer to the recipient's account is the evidence. A transfer from your account is enough — don't give cash if you want to deduct the donation.
+- **In-kind donation.** You need a document with the donor's details and the value of the donation, plus the recipient's statement that it was accepted. The Foundation prepares such a handover record.
+- **Value of goods.** For goods subject to VAT, the value includes VAT. A VAT payer reduces it by the input VAT they can deduct. The value may not exceed the market value.
 
-## Przykład obliczenia
+## Worked example
 
-Pani Anna rozlicza się na PIT-37. Jej roczny dochód wynosi 60 000 zł, a w grudniu przelała 500 zł na rachunek fundacji.
+Anna files a PIT-37. Her annual income is PLN 60,000, and in December she transferred PLN 500 to the foundation's account.
 
-1. Limit odliczenia to 6% dochodu: 60 000 zł × 6% = 3600 zł.
-2. Darowizna (500 zł) mieści się w limicie, więc odlicza całość.
-3. Dochód do opodatkowania spada z 60 000 zł do 59 500 zł.
-4. Przy stawce 12% podatek jest niższy o 60 zł.
+1. The deduction limit is 6% of income: PLN 60,000 × 6% = PLN 3,600.
+2. The donation (PLN 500) is within the limit, so she deducts all of it.
+3. Taxable income falls from PLN 60,000 to PLN 59,500.
+4. At the 12% rate, her tax is PLN 60 lower.
 
-Darowizna zmniejsza podstawę opodatkowania, a nie sam podatek. Dlatego zwrot to część przekazanej kwoty, zależna od Twojej stawki.
+A donation reduces the tax base, not the tax itself. That's why the refund is a part of the amount donated, depending on your rate.
 
-## Czego nie odliczysz
+## What you can't deduct
 
-- Darowizn na rzecz osób fizycznych.
-- Darowizn, które zostały Ci zwrócone w jakiejkolwiek formie.
-- Darowizn zaliczonych do kosztów uzyskania przychodów.
-- Wartości nieodpłatnie wykonanej pracy lub usług — odliczeniu podlegają pieniądze i rzeczy.
+- Donations to private individuals.
+- Donations that were returned to you in any form.
+- Donations counted as tax-deductible business costs.
+- The value of unpaid work or services — only money and goods can be deducted.
 
-## Dane do zeznania
+## Details for your tax return
 
-Jeśli przekazujesz darowiznę Fundacji Lepszy Dom Lepsze Jutro, w zeznaniu podasz:
+If you donate to the Lepszy Dom Lepsze Jutro Foundation, you will enter in your return:
 
-- **Nazwa:** Fundacja Lepszy Dom Lepsze Jutro
-- **Adres:** ul. Złota 75A/7, 00-819 Warszawa
-- **NIP:** 5273002294
+- **Name:** Fundacja Lepszy Dom Lepsze Jutro
+- **Address:** ul. Złota 75A/7, 00-819 Warszawa, Poland
+- **NIP (tax ID):** 5273002294
 - **KRS:** 0000971976
-- **Rachunek:** Erste Bank Polska, 51 1090 2590 0000 0001 5074 2996, tytuł przelewu: „Darowizna”
+- **Account:** Erste Bank Polska, 51 1090 2590 0000 0001 5074 2996 (IBAN PL51 1090 2590 0000 0001 5074 2996, SWIFT WBKPPLPP), transfer reference: “Darowizna”
 
-Zeznanie PIT za 2026 rok składasz do 30 kwietnia 2027 roku. Darowiznę przekazaną do 31 grudnia 2026 odliczysz już w tym rozliczeniu.
+The PIT return for 2026 is due by 30 April 2027. A donation made by 31 December 2026 can be deducted in that return.
 
-## Pytania i odpowiedzi
+## Questions and answers
 
-### Czy darowiznę odliczam od podatku, czy od dochodu?
+### Do I deduct the donation from tax or from income?
 
-Od dochodu (przy ryczałcie od przychodu). Zmniejsza ona podstawę opodatkowania, więc podatek spada o część darowizny równą Twojej stawce.
+From income (from revenue under the lump-sum tax). It reduces the tax base, so the tax falls by the part of the donation equal to your rate.
 
-### Czy mogę odliczyć darowiznę, jeśli rozliczam się liniowo?
+### Can I deduct a donation if I pay flat tax?
 
-Nie. Ulga przysługuje przy skali podatkowej i ryczałcie ewidencjonowanym.
+No. The relief applies under the progressive tax scale and the registered lump-sum tax.
 
-### Czy firma może przekazać darowiznę rzeczową?
+### Can a company make an in-kind donation?
 
-Tak. Po przekazaniu rzeczy otrzymasz od Fundacji protokół z opisem darowizny, jej wartością i potwierdzeniem przyjęcia. Formy współpracy opisujemy na stronie [Dla firm](/dla-firm).
+Yes. After handing over the goods you will receive a record from the Foundation describing the donation, its value and confirmation of acceptance. We describe forms of cooperation on the [For companies](/dla-firm) page.
 
-### Gdzie mogę przekazać darowiznę?
+### Where can I donate?
 
-Na rachunek Fundacji podany wyżej. Możesz też [przygotować paczkę dla domu dziecka](/aktualnosci/paczka-dla-domu-dziecka) albo zgłosić firmę do programu [Pierwsza Gwiazdka](/pierwsza-gwiazdka).
+To the Foundation's account given above. You can also [prepare a package for a children's home](/aktualnosci/paczka-dla-domu-dziecka) or sign your company up for the [Pierwsza Gwiazdka](/pierwsza-gwiazdka) programme.
 
-*Artykuł ma charakter informacyjny i nie zastępuje porady podatkowej. W razie wątpliwości skonsultuj rozliczenie z księgową lub doradcą podatkowym. Stan prawny na 1 grudnia 2026.*
+*This article is for information only and does not replace tax advice. If in doubt, consult an accountant or tax adviser. Legal status as of 1 December 2026.*
 
-## Zobacz też
+## See also
 
-- [Przekaż darowiznę — dane do przelewu](/darowizna)
-- [Pomoc dla domów dziecka w Warszawie](/domy-dziecka-warszawa)
+- [Make a donation — bank details](/darowizna)
+- [Help for children's homes in Warsaw](/domy-dziecka-warszawa)
