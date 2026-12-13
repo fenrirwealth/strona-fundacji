@@ -93,3 +93,14 @@ test('strona pokazuje bieżące potrzeby i potwierdzenie wysłania', () => {
   assert.match(thankYouPage, /Dziękujemy/);
   assert.match(thankYouPage, /index: false/);
 });
+
+test('każdy temat formularza przechodzi walidację, a sukces wymaga odpowiedzi API', () => {
+  const options = [...interactiveForm.matchAll(/<option[^>]+value="([^"]+)"/g)];
+  assert.equal(options.length, 5);
+  for (const [, topic] of options) {
+    const input = { name: 'Test', email: 'test@example.org', message: 'Test lokalny formularza', consent: 'on', topic };
+    assert.equal(validateContact(input).ok, true, topic);
+  }
+  assert.match(interactiveForm, /name="consent"/);
+  assert.match(interactiveForm, /await fetch\('\/api\/kontakt'[\s\S]+response\.ok && result\?\.ok === true\) \{\s*setIsSubmitted\(true\)/);
+});

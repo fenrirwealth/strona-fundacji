@@ -6,6 +6,9 @@ import { pathToFileURL } from 'node:url';
 import { handleNewsletterConfirmation, handleNewsletterSubscription } from './newsletter.mjs';
 
 const topicLabels = {
+  'wsparcie-zbiorki': 'Wsparcie zbiórki',
+  'przekazanie-darow': 'Przekazanie darów',
+  'wspolpraca-firmy': 'Współpraca z firmą',
   'wyprawka-szkolna': 'Wyprawka szkolna',
   'paczka-swiateczna': 'Paczka świąteczna',
   'biezace-potrzeby': 'Bieżące potrzeby dzieci i rodzin',

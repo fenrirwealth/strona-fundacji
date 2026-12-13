@@ -25,19 +25,42 @@ export function InteractiveForm() {
   const [email, setEmail] = useState('');
   const [topic, setTopic] = useState<Topic>('wsparcie-zbiorki');
   const [message, setMessage] = useState('');
+  const [sending, setSending] = useState(false);
+  const [error, setError] = useState('');
   const [isSubmitted, setIsSubmitted] = useState(false);
 
   useEffect(() => {
     const requestedTopic = new URLSearchParams(window.location.search).get('temat');
-    if (requestedTopic && topicFromQuery[requestedTopic]) {
+    if (requestedTopic && Object.hasOwn(topicFromQuery, requestedTopic)) {
       setTopic(topicFromQuery[requestedTopic]);
     }
   }, []);
 
-  function submitForm(event: FormEvent<HTMLFormElement>): void {
+  async function submitForm(event: FormEvent<HTMLFormElement>) {
     event.preventDefault();
-    if (!event.currentTarget.reportValidity()) return;
-    setIsSubmitted(true);
+    if (sending || !event.currentTarget.reportValidity()) return;
+    const data = Object.fromEntries(new FormData(event.currentTarget));
+    setSending(true);
+    setError('');
+    try {
+      const response = await fetch('/api/kontakt', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify(data),
+        signal: AbortSignal.timeout(20000),
+      });
+      const result = await response.json();
+      if (response.ok && result?.ok === true) {
+        setIsSubmitted(true);
+      } else {
+        setError(typeof result?.message === 'string' && result.message
+          ? result.message : 'Nie udało się potwierdzić wysyłki.');
+      }
+    } catch {
+      setError('Nie udało się potwierdzić wysyłki. Sprawdź połączenie lub skontaktuj się z nami bezpośrednio.');
+    } finally {
+      setSending(false);
+    }
   }
 
   function resetForm(): void {
@@ -94,7 +117,7 @@ export function InteractiveForm() {
             </div>
           ) : (
             <form
-              key="form"
+              key="form" method="post" action="/api/kontakt" aria-busy={sending}
               className="flex w-full min-w-0 max-w-full flex-col"
               onSubmit={submitForm}
             >
@@ -203,6 +226,7 @@ export function InteractiveForm() {
                     id="contact-message"
                     name="message"
                     rows={4}
+                    minLength={10}
                     required
                     maxLength={3000}
                     value={message}
@@ -213,11 +237,20 @@ export function InteractiveForm() {
                 </div>
               </div>
 
+              <input type="text" name="website" hidden tabIndex={-1} autoComplete="off" />
+              <label className="mt-7 flex items-start gap-3 text-sm leading-6 text-white/80">
+                <input type="checkbox" required name="consent" className="mt-1 h-4 w-4 shrink-0 accent-amber-400" />
+                Zgadzam się na kontakt w sprawie mojej wiadomości.
+              </label>
+              {error && <p role="alert" className="mt-5 text-sm leading-6 text-amber-200">
+                {error} <a className="underline" href="tel:+48570747779">Zadzwoń pod numer 570 747 779</a>
+              </p>}
+
               <button
-                type="submit"
+                type="submit" disabled={sending}
                 className="group mt-10 inline-flex min-h-13 w-full max-w-full items-center justify-center gap-3 rounded-full border border-amber-500/40 bg-amber-500/[0.08] px-7 py-3.5 text-xs font-bold uppercase tracking-[0.15em] text-amber-400 shadow-[0_0_0_rgba(245,158,11,0)] transition duration-300 hover:border-amber-400/70 hover:bg-amber-500/[0.12] hover:shadow-[0_0_32px_rgba(245,158,11,0.16)] sm:w-auto"
               >
-                Wyślij wiadomość
+                {sending ? 'Wysyłanie…' : 'Wyślij wiadomość'}
                 <ArrowUpRight
                   className="h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5"
                   aria-hidden="true"
@@ -225,7 +258,7 @@ export function InteractiveForm() {
               </button>
 
               <small className="mt-4 block max-w-full text-center text-[10px] uppercase tracking-widest text-neutral-500">
-                Klikając wyślij, akceptujesz{' '}
+                Przeczytaj{' '}
                 <a
                   href="/polityka-prywatnosci"
                   className="underline decoration-white/20 underline-offset-4 transition hover:text-amber-500"
