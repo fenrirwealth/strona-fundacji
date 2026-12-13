@@ -30,7 +30,7 @@ const pages = [
   ["/archiwum/zebrane-dary", "../archiwum/zebrane-dary/index.html"],
   ["/archiwum/za-kulisami-dzialan", "../archiwum/za-kulisami-dzialan/index.html"]
 ];
-const appRoutes = ["/aktualnosci/swieta-2025", "/aktualnosci/zima-w-domu-dziecka", "/dla-firm", "/pierwsza-gwiazdka", "/wolontariat", "/domy-dziecka-warszawa", "/darowizna"];
+const appRoutes = ["/poradniki", "/poradniki/przekazanie-rzeczy", "/poradniki/pierwszy-wolontariat", "/poradniki/zbiorka-w-zespole", "/poradniki/sprawdzenie-fundacji", "/poradniki/pomoc-rodzinie-zastepczej", "/poradniki/prezent-z-listu", "/aktualnosci/swieta-2025", "/aktualnosci/zima-w-domu-dziecka", "/dla-firm", "/pierwsza-gwiazdka", "/wolontariat", "/domy-dziecka-warszawa", "/darowizna"];
 
 const attr = (source, regex, label) => {
   const match = source.match(regex);

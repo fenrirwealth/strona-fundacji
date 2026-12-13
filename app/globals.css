@@ -187,3 +187,11 @@
 @keyframes partners-loop{to{transform:translateX(-50%)}}
 @media(prefers-reduced-motion:reduce){.partner-belt{animation:none}}
 .partner-window.is-static .partner-belt{animation:none}
+
+@media print {
+  body[data-poster="print"] :not(:has(#poster), #poster, #poster *) {display:none!important}
+  body[data-poster="print"],body[data-poster="print"] :has(#poster) {display:block!important;background:white!important;padding:0!important;margin:0!important;overflow:visible!important;transform:none!important}
+  body[data-poster="print"] #poster {border:3pt solid #101b2d;padding:12mm;color:#101b2d;background:white;font-size:16pt}
+  body[data-poster="print"] #poster h3 {color:#123d32;font-size:32pt}
+  body[data-poster="print"] #poster p {line-height:1.4}
+}
