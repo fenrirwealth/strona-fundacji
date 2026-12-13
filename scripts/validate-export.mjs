@@ -44,3 +44,21 @@ for (const file of [
   'newsletter/potwierdzono.html',
 ]) assert.ok(existsSync('out/' + file), `Missing exported page: ${file}`);
 console.log('Export checked: content, preview labels, local assets and existing routes.');
+
+// Sprawdź również linki w HTML dostępnym bez uruchamiania JavaScriptu.
+const origin = 'https://fundacjalepszydomlepszejutro.pl';
+const routes = new Set([...readFileSync('out/sitemap.xml', 'utf8').matchAll(/<loc>([^<]+)<\/loc>/g)]
+  .map(([, url]) => new URL(url).pathname));
+assert.ok(routes.has('/'));
+const reachable = new Set(['/']);
+for (const path of reachable) {
+  const file = path === '/' ? 'out/index.html' : existsSync('out' + path + '.html')
+    ? 'out' + path + '.html' : 'out' + path + '/index.html';
+  const markup = readFileSync(file, 'utf8').replace(/<script\b[^>]*>.*?<\/script>/gis, '');
+  for (const [, href] of markup.matchAll(/<a\b[^>]*?\shref=["']([^"']+)["']/gi)) {
+    const target = new URL(href, origin + path);
+    if (target.origin === origin && routes.has(target.pathname)) reachable.add(target.pathname);
+  }
+}
+assert.deepEqual([...routes].filter(path => !reachable.has(path)), [], 'Brak ścieżki linków ze strony głównej');
+console.log('Reachable sitemap pages:', reachable.size);
