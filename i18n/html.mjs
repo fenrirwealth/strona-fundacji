@@ -4,7 +4,7 @@
 import { parse } from 'parse5';
 import { norm, prefixPath } from './strings.mjs';
 
-const SKIP = new Set(['script', 'style', 'svg', 'noscript', 'template', 'code', 'pre']);
+const SKIP = new Set(['script', 'style', 'svg', 'noscript', 'template', 'pre']);
 const BLOCK = new Set(['html','body','head','div','p','section','article','header','footer','nav','main','aside','ul','ol','li','dl','dt','dd','h1','h2','h3','h4','h5','h6','table','thead','tbody','tr','td','th','form','fieldset','figure','figcaption','blockquote','details','summary','select','option','textarea','button','picture','video','iframe','title','legend']);
 const ATTRS = ['alt', 'title', 'aria-label', 'placeholder'];
 const META_TEXT = /^(description|twitter:title|twitter:description|og:title|og:description|og:image:alt|og:site_name)$/;
