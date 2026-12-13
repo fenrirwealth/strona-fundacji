@@ -21,6 +21,12 @@ faq:
     a: "Fundacja ma własny magazyn. Nadwyżki przechowujemy i przekazujemy w ciągu roku kolejnym potrzebującym."
 ---
 
+## Jak przygotować paczkę dla domu dziecka w Warszawie?
+
+Przed zakupami zadzwoń do Fundacji Lepszy Dom Lepsze Jutro pod numer **570 747 779**. Zapytaj, czego teraz brakuje, ile sztuk potrzeba oraz gdzie i kiedy przekazać paczkę. Jeśli chcesz kupić buty lub ubrania, potwierdź rozmiary.
+
+Przy zbiórce w pracy podziel listę między chętnych. Jeśli potrzeba pięciu plecaków, wpisz każdy z nich w osobnym wierszu i poproś pracowników o zaznaczenie swojego wyboru. Wystarczą opisy rzeczy, bez imion i zdjęć dzieci.
+
 ## Co robimy dla domów dziecka
 
 - **Dary rzeczowe.** Zbieramy i przekazujemy m.in. zabawki, wyprawki szkolne, ubrania i środki czystości — zawsze po ustaleniu, czego placówka potrzebuje.
