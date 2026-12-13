@@ -4,6 +4,16 @@ import { HybridFilmstrip } from '@/components/archive/HybridFilmstrip';
 import { Footer } from '@/components/footer';
 import { Header } from '@/components/header';
 
+import { news } from '@/lib/content';
+
+const materials = [
+  ['plecak-pelen-odwagi', 'Plecak pełen odwagi'],
+  ['swiateczne-paczki', 'Świąteczne paczki'],
+  ['pomoc-po-powodzi', 'Pomoc po powodzi'],
+  ['zebrane-dary', 'Zebrane dary'],
+  ['za-kulisami-dzialan', 'Za kulisami działań'],
+];
+
 export const metadata: Metadata = {
   title: 'Archiwum działań | Fundacja Lepszy Dom Lepsze Jutro',
   description:
@@ -28,9 +38,31 @@ export default function ArchivePage() {
   return (
     <>
       <Header variant="dark" />
-      <main className="bg-[#050505] min-h-screen text-white overflow-hidden">
+      <main id="main" className="bg-[#050505] min-h-screen text-white overflow-hidden">
         <ArchiveHero />
         <HybridFilmstrip />
+        <section className="mx-auto max-w-6xl px-6 py-20 sm:px-12" aria-labelledby="archive-index">
+          <h2 id="archive-index" className="font-display">Relacje i materiały Fundacji</h2>
+          <div className="mt-12 grid gap-12 md:grid-cols-2">
+            {[
+              { heading: 'Relacje z 2026 roku', entries: news.map(({ href, title }) => ({ href, title })) },
+              { heading: 'Zdjęcia i grafiki z archiwum', entries: materials.map(([slug, title]) => ({ href: '/archiwum/' + slug, title })) },
+            ].map(({ heading, entries }) => (
+              <nav key={heading} aria-label={heading}>
+                <h3 className="eyebrow">{heading}</h3>
+                <ul>
+                  {entries.map(({ href, title }) => (
+                    <li key={href} className="border-t border-white/15">
+                      <a className="flex items-center justify-between gap-5 py-4 hover:text-gold" href={href}>
+                        {title}<span aria-hidden="true" className="text-gold">→</span>
+                      </a>
+                    </li>
+                  ))}
+                </ul>
+              </nav>
+            ))}
+          </div>
+        </section>
       </main>
       <Footer variant="dark" />
     </>
