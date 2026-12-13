@@ -33,7 +33,7 @@ export function GuidesSection() {
           <a href={`/aktualnosci/${guide.slug}`} className="group flex h-full flex-col rounded-3xl border border-white/10 bg-white/[.035] p-7 transition hover:border-gold/40 hover:bg-white/[.06]">
             <span className="text-[11px] font-bold uppercase tracking-[.2em] text-gold/80">{guide.category}</span>
             <h3 className="mt-4 font-display text-2xl font-medium leading-tight text-cream group-hover:text-gold">{guide.title}</h3>
-            {guide.excerpt && <p className="mt-4 line-clamp-3 text-sm leading-7 text-white/60">{guide.excerpt}</p>}
+            {guide.excerpt && <p className="mt-4 text-sm leading-7 text-white/60">{guide.excerpt}</p>}
             <span className="mt-auto pt-6 text-sm font-bold text-gold" aria-hidden="true">Czytaj →</span>
           </a>
         </li>)}

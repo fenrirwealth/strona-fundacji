@@ -180,7 +180,7 @@ export default function BusinessPage() {
         </section>
 
         <section className="px-5 py-20 sm:px-10 lg:px-16 lg:py-28 xl:px-24">
-          <div className="mx-auto grid max-w-content gap-16 lg:grid-cols-[.72fr_1.28fr] lg:gap-24">
+          <div className="mx-auto grid max-w-content gap-16 lg:grid-cols-[.72fr_1.28fr] lg:gap-24 [&>*]:min-w-0">
             <div>
               <span className="grid h-14 w-14 place-items-center rounded-full border border-[#c7bda9] text-[#9a7844]"><ReceiptText className="h-6 w-6" aria-hidden="true" /></span>
               <p className="mb-5 mt-9 text-xs font-bold uppercase tracking-[.24em] text-[#9a7844]">Dokumenty i podatki</p>

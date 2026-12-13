@@ -288,3 +288,4 @@ header nav a[aria-current="page"]{color:#158f98;text-decoration:underline;text-u
 }
 .language-switcher{display:inline-flex;align-items:center;gap:2px;margin-left:4px;padding:3px;border:1px solid rgba(127,127,127,.35);border-radius:999px;font-size:11px;font-weight:700;letter-spacing:.08em}.language-switcher>a,.language-switcher>span{display:inline-grid;place-items:center;min-width:34px;min-height:30px;padding:0 8px;border-radius:999px;text-decoration:none}.language-switcher>a{opacity:.7;transition:opacity .2s,background .2s}.language-switcher>a:hover{opacity:1;background:rgba(216,174,99,.18)}.language-switcher>.is-current{background:#d8ae63;color:#05080f}
 @media(max-width:800px){.language-switcher{margin:14px 0 0}}
+h1,h2,h3,h4{overflow-wrap:break-word}:lang(de) h1,:lang(de) h2,:lang(de) h3,:lang(de) h4{hyphens:auto;-webkit-hyphens:auto}
