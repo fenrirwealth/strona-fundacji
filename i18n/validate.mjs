@@ -1,6 +1,7 @@
 // Sprawdza wersje językowe po scaleniu.
 import { readFileSync, existsSync, readdirSync } from 'node:fs';
 import assert from 'node:assert/strict';
+import { ORIGIN } from './strings.mjs';
 const out = 'out';
 const sitemap = readFileSync(`${out}/sitemap.xml`, 'utf8');
 const locs = [...sitemap.matchAll(/<loc>([^<]+)<\/loc>/g)].map(m => new URL(m[1]).pathname);
@@ -16,5 +17,12 @@ for (const l of ['en', 'de']) if (existsSync(`${out}/${l}`)) {
 for (const p of locs) {
   const file = p.endsWith('/') ? `${out}${p}index.html` : [`${out}${p}.html`, `${out}${p}/index.html`].find(existsSync);
   assert.ok(file && existsSync(file), `brak pliku dla ${p}`);
+  const html = readFileSync(file, 'utf8');
+  const canonical = [...html.matchAll(/<link rel="canonical" href="([^"]+)"/g)].map(m => new URL(m[1]).href);
+  assert.deepEqual(canonical, [new URL(p, ORIGIN).href], `adres kanoniczny niezgodny z mapą dla ${p}`);
+  for (const m of html.matchAll(/(?:href|action)="([^"]+)"/g)) {
+    if (['/en', '/de', ORIGIN + '/en', ORIGIN + '/de'].includes(m[1]))
+      assert.fail(`${p} odsyła do przekierowania ${m[1]}`);
+  }
 }
 console.log(`Wersje językowe sprawdzone: ${locs.length} adresów w mapie.`);

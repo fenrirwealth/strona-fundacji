@@ -76,7 +76,8 @@ export function prefixPath(value, locale, rootAllowed) {
   const [, origin = '', p] = m;
   const seg = p.slice(1).split(/[\/?#]/)[0];
   if (ROUTES.has(seg)) return `${origin}/${locale}${p}`;
-  if (rootAllowed && (p === '/' || p.startsWith('/#') || p.startsWith('/?'))) return `${origin}/${locale}${p === '/' ? '' : p.slice(1)}`.replace(`/${locale}#`, `/${locale}/#`).replace(`/${locale}?`, `/${locale}/?`) || `/${locale}`;
+  // Nginx oraz mapa używają /en/ i /de/ dla stron głównych.
+  if (rootAllowed && (p === '/' || p.startsWith('/#') || p.startsWith('/?'))) return `${origin}/${locale}${p}`;
   return null;
 }
 

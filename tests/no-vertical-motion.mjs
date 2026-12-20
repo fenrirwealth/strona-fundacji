@@ -2,8 +2,9 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import path from 'node:path';
+import { fileURLToPath } from 'node:url';
 
-const root = new URL('../', import.meta.url);
+const root = fileURLToPath(new URL('../', import.meta.url));
 const sourceDirectories = ['app', 'components', 'assets', 'scripts'];
 const checkedExtensions = new Set(['.ts', '.tsx', '.js', '.mjs', '.css']);
 
@@ -35,11 +36,11 @@ test('projekt nie zawiera pionowych animacji ani blokujacych przejsc widokow', (
 
   const failures = [];
   for (const directory of sourceDirectories) {
-    const absoluteDirectory = new URL(`../${directory}/`, import.meta.url);
-    for (const file of collectFiles(absoluteDirectory.pathname)) {
+    const absoluteDirectory = path.join(root, directory);
+    for (const file of collectFiles(absoluteDirectory)) {
       const source = fs.readFileSync(file, 'utf8');
       for (const pattern of forbidden) {
-        if (pattern.test(source)) failures.push(`${path.relative(root.pathname, file)}: ${pattern}`);
+        if (pattern.test(source)) failures.push(`${path.relative(root, file)}: ${pattern}`);
       }
     }
   }

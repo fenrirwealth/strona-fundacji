@@ -132,3 +132,14 @@ test("przełącznik języka jest w nagłówku, a skrypt przekierowania tylko w w
   assert.match(layout, /lang=\{LOCALE\}/);
   assert.match(layout, /LOCALE === 'pl'[\s\S]{0,200}LANGUAGE_REDIRECT_SCRIPT|LANGUAGE_REDIRECT_SCRIPT[\s\S]{0,200}LOCALE === 'pl'/);
 });
+
+test("strony główne EN i DE wskazują bezpośrednio na adres z mapy", () => {
+  for (const locale of ["en", "de"]) {
+    for (const path of ["/", "/#pomoc", "/?lang=1", "/kontakt"]) {
+      for (const base of ["", "https://fundacjalepszydomlepszejutro.pl"]) {
+        assert.equal(prefixPath(base + path, locale, true), `${base}/${locale}${path}`);
+      }
+    }
+    assert.equal(prefixPath("/", locale, false), null);
+  }
+});
