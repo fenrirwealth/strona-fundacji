@@ -32,6 +32,12 @@ jobs:
             sleep 0.5
           done
           curl -fsS http://127.0.0.1:18080/healthz | grep -qx 'ok'
+          for lang in en de; do
+            page="http://127.0.0.1:18080/$lang"
+            query="?utm_source=test&lang=$lang"
+            test "$(curl -sS -o /dev/null -w '%{http_code} %{redirect_url}' "$page$query")" = "301 $page/$query"
+            test "$(curl -sS -o /dev/null -w '%{http_code}' "$page/")" = 200
+          done
           curl -fsS http://127.0.0.1:18080/ > /tmp/index.html
           curl -fsSI http://127.0.0.1:18080/ | tr -d '\r' > /tmp/index.headers
           curl -fsS -H 'Accept-Encoding: gzip' -D /tmp/gzip.headers -o /dev/null http://127.0.0.1:18080/
