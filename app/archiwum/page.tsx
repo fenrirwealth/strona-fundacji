@@ -1,3 +1,4 @@
+import { ChristmasPlacement } from '@/components/christmas-placement';
 import type { Metadata } from 'next';
 import { ArchiveHero } from '@/components/archive/ArchiveHero';
 import { HybridFilmstrip } from '@/components/archive/HybridFilmstrip';
@@ -41,6 +42,7 @@ export default function ArchivePage() {
       <main id="main" className="bg-[#050505] min-h-screen text-white overflow-hidden">
         <ArchiveHero />
         <HybridFilmstrip />
+        <ChristmasPlacement archive />
         <section className="mx-auto max-w-6xl px-6 py-20 sm:px-12" aria-labelledby="archive-index">
           <h2 id="archive-index" className="font-display">Relacje i materiały Fundacji</h2>
           <div className="mt-12 grid gap-12 md:grid-cols-2">
