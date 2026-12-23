@@ -3,6 +3,7 @@ import { Partners } from '@/components/partners';
 import { Footer } from '@/components/footer';
 import { NewsletterSignup } from '@/components/newsletter-signup';
 import { IndependenceDay } from '@/components/independence-day';
+import { ChristmasPlacement } from '@/components/christmas-placement';
 import { Hero } from '@/components/Hero';
 import { ChristmasWorkshop } from '@/components/christmas-workshop';
 import { ChristmasCampaign } from '@/components/christmas-campaign';
@@ -20,6 +21,7 @@ export default function Home() {
     <Header variant="dark" />
     <main id="main" className="cinematic-home relative z-10 overflow-clip">
       <IndependenceDay />
+      <ChristmasPlacement />
       <Hero />
       <ChristmasCampaign />
       <ChristmasHighlight
